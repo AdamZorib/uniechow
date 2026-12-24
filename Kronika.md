@@ -56,6 +56,20 @@ Na większym dzwonie odlano łacińskie zdanie „Słowo Pana trwa na wieki”, 
 
 Opis kościoła i dzwonów w spisie zabytków z 1887 roku. [11](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9)
 
+### Siedmiu z trzydziestu pięciu
+
+W 1664 roku, po wojnie ze Szwedami, wieś opisali urzędnicy króla. „Gburow bywało 35”, zapisali. [Gbur](https://adamzorib.github.io/czarne/slownik.html#gbur) to był bogatszy chłop. Zostało ich siedmiu, a czterech miało po pół gospodarstwa. „Insze gburstwa pusto leżą”. Dwie z trzech karczem były w ruinie. Mieszkał tu krawiec, który musiał szyć dla zamku, kiedy było trzeba. [75](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+### Czyje dziesięć włók?
+
+Dziesięć włók trzymali szlachcice: Karol i Aleksander Ciecholewscy oraz Piotr Bernard Kleist. Mówili, że to ich dziedziczna ziemia. Pokazali poświadczenie z przywilejem króla Zygmunta z 1526 roku. Ludzie księżny, która trzymała starostwo, mówili co innego. Mieli stare spisy, między innymi z 1564 roku. Wynikało z nich, że ziemia jest lemańska, czyli dana za służbę wojskową. [75](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+![„Sprawę tę na sejm przyszły”](assets/lemani1664.webp)
+
+Spór o dziesięć włók w opisie królewskich dóbr, druk z 1938 roku. [75](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
+Dawniej było tych włók dwanaście. Tyle samo dostał w 1445 roku Mertyn, właśnie za służbę konno i w zbroi. To najpewniej ta sama ziemia. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Urzędnicy nie chcieli rozstrzygać. „Sprawę tę na sejm przyszły (…) odsyłamy”, zapisali. Co postanowił sejm, nie wiemy. [75](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
 ### Ryby na pański stół
 
 W 1696 roku Jakub Sampolski ze Strzeczony dostał prawo łowienia na jeziorkach człuchowskim, barkowskim „y Henryxfaldskim na swoy stół”. [12](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Czy ktoś w Uniechowie pamiętał jeszcze, że jezioro miało być wspólne, dokument nie mówi.
@@ -258,6 +272,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1636** — Dzwon z nazwiskami sołtysa, radnego i karczmarza. [11](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9)
 
+**1664** — Z trzydziestu pięciu gburów zostaje siedmiu. Spór o dziesięć włók idzie na sejm. [75](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+
 **1696** — Jakub Sampolski może łowić na jeziorku. [12](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 **23 IV 1712** — Hans Pegelau bierze pustą zagrodę. [13](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
@@ -388,7 +404,7 @@ W niemieckich wykazach szukaj zestawu *Heinrichswalde, Kreis Schlochau*. Uważa
 
 W 1910 roku urząd stanu cywilnego i parafia ewangelicka były w Barkowie. Katolicy mieli parafię na miejscu. [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) Należały do niej także Cierznie i inne okoliczne wsie. [14](https://www.digitale-sammlungen.de/de/view/bsb10014310?page=386) W tym samym spisie zapisano do niej katolików z [Bińcza](https://adamzorib.github.io/bincze/), [Biernatki](https://adamzorib.github.io/biernatka/), [Krzemieniewa](https://adamzorib.github.io/krzemieniewo/) i [Sierpowa](https://adamzorib.github.io/sierpowo/). [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [75](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [76](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -702,7 +718,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 74. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) · DE  
    S. 484–485, nr 40, i s. 488–489, nr 127 „Heinrichswalde”: część królewska 676 osób, szlachecka 116, razem 82 domy; w 1867 roku 653 i 93 osoby. Część szlachecka stoi na obrazie 502. — Odczyt ze skanu · XII 2026
 
-75. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+75. [Opis królewszczyzn w województwach chełmińskim, pomorskim i malborskim w roku 1664, wyd. J. Paczkowski, Toruń 1938](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) · PL  
+   S. 168–169 (obrazy 186–187): „Wieś Henrichsfeld” i spór o dziesięć włók. — Odczyt ze skanu · XII 2026
+
+76. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
