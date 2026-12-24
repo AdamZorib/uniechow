@@ -194,6 +194,10 @@ Wilhelm mieszkał u gospodarza Hahlwega. Mieszkańcy chcieli urządzić mu poch
 
 W 1925 roku gmina razem ze Skowarnkami miała 1004 mieszkańców. [45](http://web.archive.org/web/2016/http://gemeinde.heinrichswalde.kreis-schlochau.de/) W szkole uczyło się 154 dzieci, dokładnie połowa katolików i połowa ewangelików. [46](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n80/mode/1up) W 1930 roku w Berlinie złożono wniosek o budowę kolei z Debrzna przez Uniechów do [Biskupnicy](https://adamzorib.github.io/biskupnica/). [47](https://www.digitale-sammlungen.de/de/view/bsb00000126?page=954) Na mapie z 1935 roku torów przy wsi nie ma. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
 
+### Sześćdziesięciu jeńców
+
+Pod koniec września 1944 roku w okręgu Uniechów było 60 francuskich jeńców. Przysłał ich [obóz w Czarnem](https://adamzorib.github.io/czarne/jency.html), Stalag II B. Okręg mógł obejmować też sąsiednie wsie. U kogo pracowali, wykaz nie podaje. [81](http://stalag2b.free.fr/KO5caen%20063.jpg)
+
 ### 24 lutego 1945 roku
 
 Wieś miał obsadzić batalion francuskich ochotników z dywizji SS „Charlemagne”. Szedł drogą tak rozmiękłą, że koła grzęzły po piasty. Z naprzeciwka jechali uciekinierzy. Około dziewiętnastej okazało się, że Rosjanie są już w środku. Francuzi doszli do połowy wsi, stracili wielu ludzi i w nocy się wycofali. [50](https://archive.org/details/33rd-waffen-grenadier-division) [51](https://archive.org/details/axe-allies-hs-01-des-francais-dans-la-ss) Radzieckie strony tej nocy prawie nie znamy. Wiemy, że wieś zajęła 19. armia, a dzień później Uniechów wymieniono w wojennym komunikacie. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70796)
@@ -307,6 +311,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **9 VII 1916** — Pożar u Henneckego. [44](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_161_169796/page/n1/mode/1up)
 
 **1 V 1927** — 154 uczniów w jednej szkole. [46](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n80/mode/1up)
+
+**IX 1944** — 60 francuskich jeńców w okręgu Uniechów. [81](http://stalag2b.free.fr/KO5caen%20063.jpg)
 
 **24 II 1945** — Walka o wieś. [50](https://archive.org/details/33rd-waffen-grenadier-division)
 
@@ -738,6 +744,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 80. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
+
+81. [Francuski wykaz jeńców Stalagu II B, archiwum w Caen](http://stalag2b.free.fr/KO5caen%20063.jpg) · FR  
+   S. 3: okręgi („Bezirk”), stan na koniec września 1944 roku: Heinrichswalde 60. Skan na stronie rodzin jeńców; ten sam wynik w drugim zestawieniu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
