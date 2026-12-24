@@ -136,7 +136,7 @@ Mapa sztabowa 1∶100 000. [27](http://maps.mapywig.org/m/German_maps/series/100
 
 Jak pisał zarząd szkoły, dzieci ewangelickie i katolickie chodziły w Uniechowie do jednej szkoły. Potem, za sprawą proboszcza, je rozdzielono. Pięćdziesięcioro małych katolików dostało nowy budynek. Dziewięćdziesięcioro ewangelików zostało w starym. [26](https://www.digitale-sammlungen.de/de/view/bsb11022516?page=476)
 
-Zarząd szkoły poskarżył się ministrowi, a potem pruskiemu parlamentowi. Wtedy wyszła na jaw dziwna rzecz. Przed Bożym Narodzeniem 1871 roku dwaj przełożeni szkoły, katolik Brack i ewangelik Schmidt, na prośbę księdza „coś podpisali”. Nikt im tego nie przeczytał. Była to petycja o rozdzielenie szkoły. Obaj oświadczyli potem, że chcą szkoły wspólnej. Komisja już wcześniej poparła skargę zarządu szkoły, sześcioma głosami przeciw trzem. [26](https://www.digitale-sammlungen.de/de/view/bsb11022516?page=476) Jak zdecydowano ostatecznie, nie znaleźliśmy. W 1927 roku szkoła była wspólna. [46](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n80/mode/1up)
+Zarząd szkoły poskarżył się ministrowi, a potem pruskiemu parlamentowi. Wtedy wyszła na jaw dziwna rzecz. Przed Bożym Narodzeniem 1871 roku dwaj przełożeni szkoły, katolik Brack i ewangelik Schmidt, na prośbę księdza „coś podpisali”. Nikt im tego nie przeczytał. Była to petycja o rozdzielenie szkoły. Obaj oświadczyli potem, że chcą szkoły wspólnej. Komisja już wcześniej poparła skargę zarządu szkoły, sześcioma głosami przeciw trzem. [26](https://www.digitale-sammlungen.de/de/view/bsb11022516?page=476) Samej decyzji nie znaleźliśmy, ale wiemy, jak się skończyło. W 1887 roku szkoła była znowu jedna. Ewangelik Wilhelm Mahlke i katolik Lorenz Remer uczyli w niej razem 170 dzieci. [77](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n90/mode/1up) W 1927 roku nadal była wspólna. [46](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n80/mode/1up)
 
 ![„Coś podpisali”](assets/szkola1872.webp)
 
@@ -345,9 +345,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1905 | 793 | 93 domy. [39](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) |
 | 1910 | 814 | 808 osób podało język niemiecki, 5 polski, jedna oba. [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) |
 | 1925 | 1004 | Razem ze Skowarnkami. [45](http://web.archive.org/web/2016/http://gemeinde.heinrichswalde.kreis-schlochau.de/) |
-| 1933 | 928 | Spis powszechny. Cała gmina, najpewniej ze Skowarnkami. W 1925 roku ten wykaz ma 836 osób, najpewniej bez nich. [77](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
-| 1939 | 913 | Spis powszechny. Cała gmina, ze Skowarnkami. [77](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [49](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/pr-friedland) |
-| 2002 | 310 | Spis powszechny. [78](https://www.polskawliczbach.pl/wies_Uniechow) |
+| 1933 | 928 | Spis powszechny. Cała gmina, najpewniej ze Skowarnkami. W 1925 roku ten wykaz ma 836 osób, najpewniej bez nich. [78](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1939 | 913 | Spis powszechny. Cała gmina, ze Skowarnkami. [78](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [49](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/pr-friedland) |
+| 2002 | 310 | Spis powszechny. [79](https://www.polskawliczbach.pl/wies_Uniechow) |
 | 2010 | 348 | Sołectwo z Pokrzywami, według gazety. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82642) |
 | 2021 | 264 | Spis powszechny. [71](https://www.polskawliczbach.pl/wies_Uniechow) |
 
@@ -407,7 +407,7 @@ W niemieckich wykazach szukaj zestawu *Heinrichswalde, Kreis Schlochau*. Uważa
 
 W 1910 roku urząd stanu cywilnego i parafia ewangelicka były w Barkowie. Katolicy mieli parafię na miejscu. [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) Należały do niej także Cierznie i inne okoliczne wsie. [14](https://www.digitale-sammlungen.de/de/view/bsb10014310?page=386) W tym samym spisie zapisano do niej katolików z [Bińcza](https://adamzorib.github.io/bincze/), [Biernatki](https://adamzorib.github.io/biernatka/), [Krzemieniewa](https://adamzorib.github.io/krzemieniewo/) i [Sierpowa](https://adamzorib.github.io/sierpowo/). [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [79](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [80](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -727,13 +727,16 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 76. [Opis królewszczyzn w województwach chełmińskim, pomorskim i malborskim w roku 1664, wyd. J. Paczkowski, Toruń 1938](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) · PL  
    S. 168–169 (obrazy 186–187): „Wieś Henrichsfeld” i spór o dziesięć włók. — Odczyt ze skanu · XII 2026
 
-77. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+77. [Schul-Schematismus der Provinz Westpreußen, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n90/mode/1up) · DE  
+   S. 83, nr 16: szkoła wspólna dla wyznań, 2 klasy, 2 nauczycieli, 170 uczniów; Wilhelm Mahlke i Lorenz Remer. — Odczyt ze skanu · XII 2026
+
+78. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
    Mieszkańcy gminy Heinrichswalde: 1925: 836, 1933: 928, 1939: 913. — Sprawdzono ze źródłem · XII 2026
 
-78. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Uniechow) · PL  
+79. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Uniechow) · PL  
    Mieszkańcy w spisach powszechnych: 310 w 2002 roku i 264 w 2021 roku. — Sprawdzono ze źródłem · XII 2026
 
-79. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+80. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
