@@ -158,7 +158,7 @@ Hahlweg, Hennecke, Lewy i Sauer w spisie centrali w Cierzniach. [43](https://
 
 ### Gość u Hahlwega
 
-We wrześniu 1912 roku pod wsią ćwiczyło wojsko. W drodze z [Bińcza](https://adamzorib.github.io/Bincze/) do Barkowa następca tronu Wilhelm zauważył działa, których nikt nie pilnował od tyłu. Kazał huzarom je zdobyć. Kanonierzy obracali armaty, pomagali im nawet oficerowie. Nie zdążyli. [42](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_215_166713/page/n1/mode/1up)
+We wrześniu 1912 roku pod wsią ćwiczyło wojsko. W drodze z [Bińcza](https://adamzorib.github.io/bincze/) do Barkowa następca tronu Wilhelm zauważył działa, których nikt nie pilnował od tyłu. Kazał huzarom je zdobyć. Kanonierzy obracali armaty, pomagali im nawet oficerowie. Nie zdążyli. [42](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_215_166713/page/n1/mode/1up)
 
 ![Działa bez straży](assets/manewry1912.webp)
 
@@ -428,7 +428,7 @@ Osobny majątek przy szosie, dziś Uniechówek. [48](http://maps.mapywig.org/m/G
 
 Miasto. Uniechów należy do gminy Debrzno. [57](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410)
 
-**Kroniki okolicy** [Barkowo](https://adamzorib.github.io/barkowo/) · [Cierznie](https://adamzorib.github.io/cierznie/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Biernatka](https://adamzorib.github.io/biernatka/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Raciniewo](https://adamzorib.github.io/raciniewo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Barkowo](https://adamzorib.github.io/barkowo/) · [Cierznie](https://adamzorib.github.io/cierznie/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Rozwory](https://adamzorib.github.io/rozwory/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Biernatka](https://adamzorib.github.io/biernatka/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Uniechowie z mapy
 
