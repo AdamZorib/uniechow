@@ -4,25 +4,25 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## Do 1454 · Obietnica zmarłego komtura
 
-Uniechów leży przy dawnej wielkiej szosie z Berlina w stronę Królewca, dziś drodze krajowej numer 22. [46](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg) [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82642) Do 1945 roku nazywał się Heinrichswalde, czyli „las Henryka”. O którego Henryka chodziło, nie wiemy.
+Uniechów leży przy dawnej wielkiej szosie z Berlina w stronę Królewca, dziś drodze krajowej numer 22. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg) [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82642) Do 1945 roku nazywał się Heinrichswalde, czyli „las Henryka”. O którego Henryka chodziło, nie wiemy.
 
 ### Młotek z poroża
 
-Ludzie bywali tu na długo przed wsią. W ziemi znaleziono krzemienną siekierkę i dłuto oraz młotek z poroża jelenia. Młotek podarował muzeum w Królewcu Robert Caspary, botanik, który w 1887 roku badał tutejsze jeziora. [5](https://www.digitale-sammlungen.de/de/view/bsb11470501?page=64) [7](https://www.digitale-sammlungen.de/de/view/bsb11544294?page=365) [6](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=162)
+Ludzie bywali tu na długo przed wsią. W ziemi znaleziono krzemienną siekierkę i dłuto oraz młotek z poroża jelenia. Młotek podarował muzeum w Królewcu Robert Caspary, botanik, który w 1887 roku badał tutejsze jeziora. [5](https://www.digitale-sammlungen.de/de/view/bsb11470501?page=64) [7](https://www.digitale-sammlungen.de/de/view/bsb11544294?page=365) [6](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=162) [33](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101)
 
 ### „Nie z własnej woli”
 
-Najstarszy dokument wsi nie ma daty. Wydawca umieścił go około 1350 roku. Komtur człuchowski Ludolf Hake napisał w nim coś niezwykłego. Daje przywilej „nie z własnej woli”. Obiecał go jego poprzednik, Jan z Barkowa, ale zmarł, zanim wystawił pismo. Obietnicę potwierdzili zakonnicy i „inni zacni ludzie”. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Komtur musiał więc jej dotrzymać.
+Najstarszy dokument wsi nie ma daty. Wydawca umieścił go około 1350 roku. Komtur człuchowski Ludolf Hake wyjaśnił w nim, skąd wzięły się warunki. Nie ustalił ich „z własnej woli”. Obiecał je jego poprzednik, Jan z Barkowa, ale zmarł, zanim wystawił pismo. Co dokładnie obiecał, opowiedzieli zakonnicy i „inni zacni ludzie”. Hake zapisał wszystko tak, jak mu powtórzyli. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-Wieś była ogromna. Dostała 114 [włók](https://adamzorib.github.io/czarne/slownik.html#wloka), z czego dwadzieścia sołtys Henning, a cztery ksiądz. Chłopi mieli oddawać żyto, jęczmień, owies i kury, a do tego odrobić trzy dni pracy. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 1 lutego 1366 roku komtur Henryk von Thaba odnowił przywilej. To pierwsza pewna data w dziejach Uniechowa. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Wieś była ogromna. Dostała 114 [włók](https://adamzorib.github.io/czarne/slownik.html#wloka), z czego dwadzieścia sołtys Henning, a cztery ksiądz. Chłopi mieli oddawać żyto, jęczmień, owies i kury, a do tego przepracować trzy dni przy sianie. Sołtys i ksiądz mogli łowić ryby także w stawie młyna w [Strzeczonie](https://adamzorib.github.io/strzeczona/). Młyn już więc tam stał. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 1 lutego 1366 roku komtur Henryk von Thaba odnowił przywilej. To pierwsza pewna data w dziejach Uniechowa. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ![„Nie z własnej woli”](assets/przywilej1350.webp)
 
-Przywilej komtura Ludolfa Hakego i zdanie o wspólnym jeziorze, druk z 1921 roku. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Tak komtur Ludolf Hake napisał o warunkach, które obiecał jego poprzednik. Dalej zdanie o wspólnym jeziorze, druk z 1921 roku. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ### Jezioro dla wszystkich
 
-Jest tam też zdanie, które brzmi jak dzisiejsze. Jezioro za wsią ma być wspólne dla wszystkich mieszkańców. Nikt nie może drugiemu przeszkadzać w łowieniu ryb. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Za to zboże trzeba było mleć w cudzym młynie, w [Strzeczonie](https://adamzorib.github.io/strzeczona/). [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Jest tam też zdanie, które brzmi jak dzisiejsze. Jezioro za wsią ma być wspólne dla wszystkich mieszkańców. Nikt nie może drugiemu przeszkadzać w łowieniu ryb. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Za to zboże trzeba było mleć w cudzym młynie, w Strzeczonie. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ### Skarga Mertyna
 
@@ -70,17 +70,17 @@ Zamek w Człuchowie, 23 kwietnia 1712 roku. Druk z 1935 roku. [13](https://p
 
 ### Wieża z 1741 roku
 
-W 1741 roku stanął nowy drewniany kościół. W 1758 roku Johannes von Junk namalował do niego cztery obrazy świętych. [11](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) Obrazki Junka z tego samego roku miał też kościół w [Cierzniach](https://adamzorib.github.io/cierznie/). Konserwator zapisał tam jednak imię Baltazar. [53](https://polona.pl/preview/84def1f1-8289-4f22-8222-a096190e556d) Wieża z 1741 roku stoi do dziś. [52](https://polona.pl/preview/d8b1be25-ff1b-44ed-ab09-9727f5fb5e60)
+W 1741 roku stanął nowy drewniany kościół. W 1758 roku Johannes von Junk namalował do niego cztery obrazy świętych. [11](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) Obrazki Junka z tego samego roku miał też kościół w [Cierzniach](https://adamzorib.github.io/cierznie/). Konserwator zapisał tam jednak imię Baltazar. [56](https://polona.pl/preview/84def1f1-8289-4f22-8222-a096190e556d) Wieża z 1741 roku stoi do dziś. [55](https://polona.pl/preview/d8b1be25-ff1b-44ed-ab09-9727f5fb5e60)
 
 ![Wieża, która przetrwała pożar](assets/wieza.webp)
 
-Fot. Gdaniec, Wikimedia Commons, CC BY 3.0. [63](https://commons.wikimedia.org/wiki/File:Uniech%C3%B3w_ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Bart%C5%82omieja,_Aposto%C5%82a_(4).jpg)
+Fot. Gdaniec, Wikimedia Commons, CC BY 3.0. [71](https://commons.wikimedia.org/wiki/File:Uniech%C3%B3w_ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Bart%C5%82omieja,_Aposto%C5%82a_(4).jpg)
 
 ## 1772–1871 · Organmistrz, który sprzedawał młocarnie
 
 ### 33 domy z paleniskiem
 
-W 1789 roku Uniechów był królewską wsią z katolickim kościołem. Miał 33 dymy, czyli domy z paleniskiem. [15](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=223)
+W 1789 roku Uniechów był królewską wsią z katolickim kościołem. Miał 33 dymy, czyli domy z paleniskiem. [15](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=223) Wielką drogą prowadzono też więźniów. Pod wsią uciekł strażnikom 29 kwietnia 1817 roku czeladnik piekarski Christian Brehm. [17](https://www.digitale-sammlungen.de/de/view/bsb10001613?page=256) Latem 1839 roku urząd wydzierżawił owoce z drzew rosnących przy szosie do [Barkowa](https://adamzorib.github.io/barkowo/). [20](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=449)
 
 ![Heinrichswalde na mapie Schroettera](assets/mapa1800.webp)
 
@@ -88,137 +88,159 @@ Wieś na skrzyżowaniu, przy niej jeziorko. [16](http://maps.mapywig.org/m/Germa
 
 ### Noc z 8 na 9 lutego 1834 roku
 
-Złodzieje weszli do kościoła i wynieśli, co się dało. Lista ma piętnaście pozycji. Jest na niej kielich, kilka ornatów, srebrny krzyż i dziewięć funtowych świec. Jest też wielki miedziany kocioł na wodę oraz jedwabne nakrycie ołtarza „zszyte z samych kawałków”. [18](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=93) Ktoś je kiedyś cierpliwie zszywał. Czy złodziei złapano, nie wiemy.
+Złodzieje weszli do kościoła i wynieśli, co się dało. Lista ma piętnaście pozycji. Jest na niej kielich, kilka ornatów, srebrny krzyż i dziewięć funtowych świec. Jest też wielki miedziany kocioł na wodę oraz jedwabne nakrycie ołtarza „zszyte z samych kawałków”. [19](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=93) Ktoś je kiedyś cierpliwie zszywał. Czy złodziei złapano, nie wiemy.
 
 ![Piętnaście skradzionych rzeczy](assets/kradziez1834.webp)
 
-List gończy z wykazem, dodatek do dziennika urzędowego. [18](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=93)
+List gończy z wykazem, dodatek do dziennika urzędowego. [19](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=93)
 
 ### Fabryka maszyn
 
-Ogłoszenie z 8 stycznia 1844 roku wydrukowano w dziennikach urzędowych trzech rejencji. Nowy właściciel majątku w Uniechowie otworzył fabrykę maszyn. Sprzedawał siewniki, młocarnie, maszyny do czyszczenia zboża i do lnu. Podpisał się: „Sauer, budowniczy organów i maszyn”. [20](https://www.digitale-sammlungen.de/de/view/bsb10694676?page=93)
+Ogłoszenie z 8 stycznia 1844 roku wydrukowano w dziennikach urzędowych trzech rejencji. Nowy właściciel majątku w Uniechowie otworzył fabrykę maszyn. Sprzedawał siewniki, młocarnie, maszyny do czyszczenia zboża i do lnu. Podpisał się: „Sauer, budowniczy organów i maszyn”. [21](https://www.digitale-sammlungen.de/de/view/bsb10694676?page=93)
 
 ![Organmistrz poleca młocarnie](assets/fabryka1844.webp)
 
-Ogłoszenie Ernsta Sauera z 8 stycznia 1844 roku. [20](https://www.digitale-sammlungen.de/de/view/bsb10694676?page=93)
+Ogłoszenie Ernsta Sauera z 8 stycznia 1844 roku. [21](https://www.digitale-sammlungen.de/de/view/bsb10694676?page=93)
 
-Ernst Sauer był kowalem i sam nauczył się budować organy. Fabryka nie przetrwała długo. Już w maju chciał podzielić ziemię na działki i sprzedać, a w 1845 roku przeniósł się do Wałcza. [21](https://www.digitale-sammlungen.de/de/view/bsb10795754?page=353) [22](https://de.wikipedia.org/wiki/Ernst_Sauer_(Orgelbauer)) Jego syn Wilhelm miał wtedy kilkanaście lat. Został jednym z najsłynniejszych organmistrzów w Niemczech. [22](https://de.wikipedia.org/wiki/Ernst_Sauer_(Orgelbauer)) Czy mieszkał z ojcem w Uniechowie, źródło nie mówi.
+Ernst Sauer był kowalem i sam nauczył się budować organy. Taką samą fabrykę miał już od lat we Friedlandzie w Meklemburgii. [23](https://de.wikipedia.org/wiki/Ernst_Sauer_(Orgelbauer)) [21](https://www.digitale-sammlungen.de/de/view/bsb10694676?page=93) W Uniechowie nie został długo. W maju wystawił na sprzedaż dwieście mórg nieuprawianej ziemi w małych działkach, a w 1845 roku przeniósł się z fabryką do Wałcza. [22](https://www.digitale-sammlungen.de/de/view/bsb10795754?page=353) [23](https://de.wikipedia.org/wiki/Ernst_Sauer_(Orgelbauer)) Jego syn Wilhelm miał wtedy kilkanaście lat. Został jednym z najsłynniejszych organmistrzów w Niemczech. [23](https://de.wikipedia.org/wiki/Ernst_Sauer_(Orgelbauer)) Czy mieszkał z ojcem w Uniechowie, źródło nie mówi.
 
 ### Ratunek
 
-15 sierpnia 1847 roku parobek Gottfried Pinski poszedł się kąpać i zaczął tonąć. Uratował go chłopak z sąsiedztwa, Franz Schwanz, choć sam ryzykował życie. Urząd wydrukował mu za to pochwałę. [23](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=738)
+15 sierpnia 1847 roku parobek Gottfried Pinski poszedł się kąpać i zaczął tonąć. Uratował go wiejski chłopak, Franz Schwanz, choć sam ryzykował życie. Urząd wydrukował mu za to pochwałę. [24](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=738)
 
 ### 689 mieszkańców
 
-W 1821 roku wieś i majątek miały razem 286 mieszkańców. W 1868 roku podręcznik podał już 689. [17](https://www.digitale-sammlungen.de/de/view/bsb10000946?page=170) [24](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n217/mode/1up) Nie wszyscy mieszkali przy wiejskiej ulicy. Mapa z pomiaru w 1874 roku pokazuje w polach wokół Uniechowa mnóstwo samotnych zagród. [26](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._nnvmklZ_BN_Sygn.ZZK_S-4_547.jpg)
+W 1821 roku wieś i majątek miały razem 286 mieszkańców. W 1868 roku podręcznik podał już 689. [18](https://www.digitale-sammlungen.de/de/view/bsb10000946?page=170) [25](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n217/mode/1up) Nie wszyscy mieszkali przy wiejskiej ulicy. Mapa z pomiaru w 1874 roku pokazuje w polach wokół Uniechowa mnóstwo samotnych zagród. [27](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._nnvmklZ_BN_Sygn.ZZK_S-4_547.jpg)
 
 ![Wieś i samotne zagrody](assets/kdr160.webp)
 
-Mapa sztabowa 1∶100 000. [26](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._nnvmklZ_BN_Sygn.ZZK_S-4_547.jpg)
+Mapa sztabowa 1∶100 000. [27](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._nnvmklZ_BN_Sygn.ZZK_S-4_547.jpg)
 
 ## 1871–1918 · Trzy soprany i jedna owca
 
 ### Podpisali „coś”
 
-Dzieci ewangelickie i katolickie chodziły w Uniechowie do jednej szkoły. Potem, za sprawą proboszcza, je rozdzielono. Pięćdziesięcioro małych katolików dostało nowy budynek. Dziewięćdziesięcioro ewangelików zostało w starym. [25](https://www.digitale-sammlungen.de/de/view/bsb11022516?page=476)
+Jak pisał zarząd szkoły, dzieci ewangelickie i katolickie chodziły w Uniechowie do jednej szkoły. Potem, za sprawą proboszcza, je rozdzielono. Pięćdziesięcioro małych katolików dostało nowy budynek. Dziewięćdziesięcioro ewangelików zostało w starym. [26](https://www.digitale-sammlungen.de/de/view/bsb11022516?page=476)
 
-Zarząd szkoły poskarżył się ministrowi, a potem pruskiemu parlamentowi. Wtedy wyszła na jaw dziwna rzecz. Przed Bożym Narodzeniem 1871 roku dwaj przełożeni szkoły, katolik Brack i ewangelik Schmidt, na prośbę księdza „coś podpisali”. Nikt im tego nie przeczytał. Była to petycja o rozdzielenie szkoły. Obaj oświadczyli potem, że chcą szkoły wspólnej. Komisja poparła ich sześcioma głosami przeciw trzem. [25](https://www.digitale-sammlungen.de/de/view/bsb11022516?page=476) Jak zdecydowano ostatecznie, nie znaleźliśmy. W 1927 roku szkoła była wspólna. [44](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n80/mode/1up)
+Zarząd szkoły poskarżył się ministrowi, a potem pruskiemu parlamentowi. Wtedy wyszła na jaw dziwna rzecz. Przed Bożym Narodzeniem 1871 roku dwaj przełożeni szkoły, katolik Brack i ewangelik Schmidt, na prośbę księdza „coś podpisali”. Nikt im tego nie przeczytał. Była to petycja o rozdzielenie szkoły. Obaj oświadczyli potem, że chcą szkoły wspólnej. Komisja już wcześniej poparła skargę zarządu szkoły, sześcioma głosami przeciw trzem. [26](https://www.digitale-sammlungen.de/de/view/bsb11022516?page=476) Jak zdecydowano ostatecznie, nie znaleźliśmy. W 1927 roku szkoła była wspólna. [46](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n80/mode/1up)
 
 ![„Coś podpisali”](assets/szkola1872.webp)
 
-Oświadczenie Bracka i Schmidta w druku pruskiej Izby Posłów. [25](https://www.digitale-sammlungen.de/de/view/bsb11022516?page=476)
+Oświadczenie Bracka i Schmidta w druku pruskiej Izby Posłów. [26](https://www.digitale-sammlungen.de/de/view/bsb11022516?page=476)
 
 ### Kryzys w chórze
 
-Katolicki chór prowadził nauczyciel Lorenz Remer. W 1873 roku śpiewało osiemnaście osób, wiele z nich pracowało na służbie. [27](https://www.digitale-sammlungen.de/de/view/bsb11034526?page=56) A służba często zmieniała miejsce. Rok później Remer pisał o kryzysie, jakich było już wiele. „Trzy najlepsze sopranistki się wyprowadziły”. Odeszli też trzej chłopcy śpiewający altem. On sam chorował na gardło. Mimo to pojechał w czerwcu na zjazd chórów do Pelplina. [28](https://www.digitale-sammlungen.de/de/view/bsb11179855?page=44)
+Katolicki chór prowadził nauczyciel Lorenz Remer. W 1873 roku śpiewało osiemnaście osób, wiele z nich pracowało na służbie. Za nuty i światło Remer płacił z własnej kieszeni. [28](https://www.digitale-sammlungen.de/de/view/bsb11034526?page=56) A służba często zmieniała miejsce. Rok później Remer pisał o kryzysie, jakich było już wiele. „Trzy najlepsze sopranistki się wyprowadziły”. Odeszli też trzej chłopcy śpiewający altem. On sam chorował na gardło. Mimo to pojechał w czerwcu na zjazd chórów do Pelplina. [29](https://www.digitale-sammlungen.de/de/view/bsb11179855?page=44)
 
 ![Kryzys w chórze](assets/chor1874.webp)
 
-Sprawozdanie organisty Remera w piśmie o muzyce kościelnej. [28](https://www.digitale-sammlungen.de/de/view/bsb11179855?page=44)
+Sprawozdanie organisty Remera w piśmie o muzyce kościelnej. [29](https://www.digitale-sammlungen.de/de/view/bsb11179855?page=44)
 
 ### Parafia bez księdza
 
-Zimą 1877 roku parafia była „osierocona”. Rząd pruski walczył wtedy z Kościołem katolickim i zakazywał księżom zastępstw. Chora kobieta z Cierzni kazała się zawieźć po sakramenty aż do [Chrząstowa](https://adamzorib.github.io/chrzastowo/). Pisano o tym w Bawarii. [29](https://www.digitale-sammlungen.de/de/view/bsb11351371?page=21)
+Zimą 1877 roku parafia była „osierocona”. Rząd pruski walczył wtedy z Kościołem katolickim i zakazywał księżom zastępstw. Stara, ciężko chora kobieta z Cierzni kazała się zawieźć wozem po sakramenty aż do [Chrząstowa](https://adamzorib.github.io/chrzastowo/). Zapytano ją, po co się tak męczy. Odpowiedziała, że bez sakramentów umrzeć nie może. A księdza do siebie nie wezwie, bo zostałby za to ukarany. Pisano o tym w Bawarii. [30](https://www.digitale-sammlungen.de/de/view/bsb11351371?page=21)
 
 ### Pożar i piorun
 
-W 1894 roku drewniany kościół spłonął, ale wieża ocalała. Wiemy o tym tylko z gazety z 2010 roku. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82603) Rok później do starej wieży dobudowano nową ceglaną nawę. [52](https://polona.pl/preview/d8b1be25-ff1b-44ed-ab09-9727f5fb5e60) We wrześniu 1899 roku w wieżę uderzył piorun. Tym razem obyło się bez ognia, choć szkoda była spora. [33](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_215_259460)
+W 1894 roku drewniany kościół spłonął, ale wieża ocalała. Wiemy o tym tylko z gazety z 2010 roku. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82603) Rok później do starej wieży dobudowano nową ceglaną nawę. [55](https://polona.pl/preview/d8b1be25-ff1b-44ed-ab09-9727f5fb5e60) We wrześniu 1899 roku w wieżę uderzył piorun. Tym razem obyło się bez ognia, choć szkoda była spora. [35](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_215_259460)
 
 ### Koń z daleka
 
-W nocy na 9 października, najpewniej 1899 roku, robotnik Paul Wolf ukradł swojemu gospodarzowi konia. Było to pod Sztumem, za Wisłą. Koń był wart ponad 400 marek. Wolf ujechał na nim ponad sto kilometrów i dopiero w Uniechowie go złapano. Żandarmom podał fałszywe nazwisko. Miał za sobą 21 wyroków. Dostał następne pięć lat i trzy miesiące. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_057_260156)
+W nocy na 9 października, najpewniej 1899 roku, robotnik Paul Wolf ukradł swojemu gospodarzowi konia. Było to pod Sztumem, za Wisłą. Koń był wart ponad 400 marek. Wolf ujechał na nim ponad sto kilometrów i dopiero w Uniechowie go złapano. Żandarmom podał fałszywe nazwisko. Miał za sobą 21 wyroków. Dostał następne pięć lat i trzy miesiące. [36](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_057_260156)
 
 ### Karczma, sklep i matura
 
-W 1900 roku Johann Schöneberg sprzedawał karczmę, którą prowadził trzydzieści lat. Zachwalał, że stoi tuż przy mleczarni, „gdzie codziennie jest duży ruch”. [35](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_186_260861) W 1895 roku mieszkało tu piętnastu Żydów, w 1910 roku już tylko sześciu. [32](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) [38](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) Syn jednego z kupców, Salli Hirsch, zdał w 1904 roku maturę w Chojnicach i chciał zostać prawnikiem. [36](https://archive.org/details/kpbc.umk.pl.589_konitz_konigliches_1904_001_211685)
+W 1900 roku Johann Schöneberg sprzedawał karczmę, którą prowadził trzydzieści lat. Zachwalał, że stoi tuż przy mleczarni, „gdzie codziennie jest duży ruch”. [37](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_186_260861) W 1895 roku mieszkało tu piętnastu Żydów, w 1910 roku już tylko sześciu. [34](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) Syn jednego z kupców, Salli Hirsch, zdał w 1904 roku maturę w Chojnicach i chciał zostać prawnikiem. [38](https://archive.org/details/kpbc.umk.pl.589_konitz_konigliches_1904_001_211685)
 
 ![Cztery telefony](assets/telefony1914.webp)
 
-Hahlweg, Hennecke, Lewy i Sauer w spisie centrali w Cierzniach. [41](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n227/mode/1up)
+Hahlweg, Hennecke, Lewy i Sauer w spisie centrali w Cierzniach. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n227/mode/1up)
 
 ### Gość u Hahlwega
 
-We wrześniu 1912 roku pod wsią ćwiczyło wojsko. Następca tronu Wilhelm zamieszkał u gospodarza Hahlwega. Mieszkańcy chcieli urządzić mu pochód z pochodniami. Podziękował i stanowczo odmówił. [39](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_213_166711) Rodzinie zostawił portret z podpisem, a pannie Rehmer złotą broszkę. [40](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_215_166713/page/n1/mode/1up)
+We wrześniu 1912 roku pod wsią ćwiczyło wojsko. W drodze z [Bińcza](https://adamzorib.github.io/Bincze/) do Barkowa następca tronu Wilhelm zauważył działa, których nikt nie pilnował od tyłu. Kazał huzarom je zdobyć. Kanonierzy obracali armaty, pomagali im nawet oficerowie. Nie zdążyli. [42](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_215_166713/page/n1/mode/1up)
+
+![Działa bez straży](assets/manewry1912.webp)
+
+„Die Presse” o manewrach i kwaterze następcy tronu. [42](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_215_166713/page/n1/mode/1up)
+
+Wilhelm mieszkał u gospodarza Hahlwega. Mieszkańcy chcieli urządzić mu pochód z pochodniami. Podziękował i stanowczo odmówił. [41](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_213_166711) Rodzinie zostawił portret z podpisem, a pannie Rehmer złotą broszkę. Służba kuchenna dostała po dwadzieścia marek. [42](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_215_166713/page/n1/mode/1up)
 
 ### Jedna owca
 
-9 lipca 1916 roku, krótko po pierwszej w nocy, wybuchł pożar w majątku Henneckego. Paliło się w czterech miejscach naraz. Spłonęły owczarnia, wozownia i stodoła, a w nich około dwustu owiec. „Uratowano tylko jedną owcę”. Podejrzewano zbiegłego więźnia, który w poprzednich dniach włamywał się w okolicy. [42](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_161_169796/page/n1/mode/1up) Czy to był on, gazeta nie rozstrzyga.
+9 lipca 1916 roku, krótko po pierwszej w nocy, wybuchł pożar w majątku Henneckego. Paliło się w czterech miejscach naraz. Spłonęły owczarnia, wozownia i stodoła, a w nich około dwustu owiec. „Uratowano tylko jedną owcę”. Podejrzewano zbiegłego więźnia, który w poprzednich dniach włamywał się w okolicy. [44](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_161_169796/page/n1/mode/1up) Czy to był on, gazeta nie rozstrzyga.
 
 ![„Ocalono tylko jedną owcę”](assets/pozar1916.webp)
 
-„Die Presse” z Torunia, lipiec 1916 roku. [42](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_161_169796/page/n1/mode/1up)
+„Die Presse” z Torunia, lipiec 1916 roku. [44](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_161_169796/page/n1/mode/1up)
 
 ## 1918–1945 · Droga pełna wozów
 
 ### Kolej, której nie było
 
-W 1925 roku gmina razem ze Skowarnkami miała 1004 mieszkańców. [43](http://web.archive.org/web/2016/http://gemeinde.heinrichswalde.kreis-schlochau.de/) W szkole uczyło się 154 dzieci, dokładnie połowa katolików i połowa ewangelików. [44](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n80/mode/1up) W 1930 roku w Berlinie złożono wniosek o budowę kolei z Debrzna przez Uniechów do [Biskupnicy](https://adamzorib.github.io/biskupnica/). [45](https://www.digitale-sammlungen.de/de/view/bsb00000126?page=954) Na mapie z 1935 roku torów przy wsi nie ma. [46](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
+W 1925 roku gmina razem ze Skowarnkami miała 1004 mieszkańców. [45](http://web.archive.org/web/2016/http://gemeinde.heinrichswalde.kreis-schlochau.de/) W szkole uczyło się 154 dzieci, dokładnie połowa katolików i połowa ewangelików. [46](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n80/mode/1up) W 1930 roku w Berlinie złożono wniosek o budowę kolei z Debrzna przez Uniechów do [Biskupnicy](https://adamzorib.github.io/biskupnica/). [47](https://www.digitale-sammlungen.de/de/view/bsb00000126?page=954) Na mapie z 1935 roku torów przy wsi nie ma. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
 
 ### 24 lutego 1945 roku
 
-Wieś miał obsadzić batalion francuskich ochotników z dywizji SS „Charlemagne”. Szedł drogą tak rozmiękłą, że koła grzęzły po piasty. Z naprzeciwka jechali uciekinierzy. Około dziewiętnastej okazało się, że Rosjanie są już w środku. Francuzi doszli do połowy wsi, stracili wielu ludzi i w nocy się wycofali. [47](https://archive.org/details/33rd-waffen-grenadier-division) [48](https://archive.org/details/axe-allies-hs-01-des-francais-dans-la-ss) Znamy tylko ich relacje, radzieckiej nie znaleźliśmy.
+Wieś miał obsadzić batalion francuskich ochotników z dywizji SS „Charlemagne”. Szedł drogą tak rozmiękłą, że koła grzęzły po piasty. Z naprzeciwka jechali uciekinierzy. Około dziewiętnastej okazało się, że Rosjanie są już w środku. Francuzi doszli do połowy wsi, stracili wielu ludzi i w nocy się wycofali. [49](https://archive.org/details/33rd-waffen-grenadier-division) [50](https://archive.org/details/axe-allies-hs-01-des-francais-dans-la-ss) Radzieckie strony tej nocy prawie nie znamy. Wiemy, że wieś zajęła 19. armia, a dzień później Uniechów wymieniono w wojennym komunikacie. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70796)
 
 ### Tabor z Uniechowa
 
-Mieszkańcy uciekali wozami. Według gazety z 1967 roku ich kolumnę stratowały niemieckie czołgi. [49](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66928) Kiedy dokładnie, gdzie i ilu ludzi zginęło, gazeta nie podała.
+Mieszkańcy uciekali wozami. Według gazety z 1967 roku ich kolumnę stratowały niemieckie czołgi. [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66928) Kiedy dokładnie, gdzie i ilu ludzi zginęło, gazeta nie podała.
 
 ## Od 1945 · Majster aż z Grudziądza
 
 ### Uniechów
 
-27 maja 1947 roku ogłoszono urzędową nazwę: Uniechów, nie „Uniechowo”. [50](https://archive.org/details/jbc.bj.uj.edu.pl.0008_NDIGCZAS038538_106406089) Od 1971 roku wieś należy do Debrzna. [54](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410)
+27 maja 1947 roku ogłoszono urzędową nazwę: Uniechów. [53](https://archive.org/details/jbc.bj.uj.edu.pl.0008_NDIGCZAS038538_106406089) Od 1971 roku wieś należy do Debrzna. [57](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410)
+
+### Sto sześćdziesiąt sześć rodzin
+
+We wrześniu 1947 roku mieszkało tu 114 rodzin polskich i 52 ukraińskie. Ukraińców wojsko wysiedliło z południowego wschodu Polski w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [73](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Dwie społeczności zamieszkały obok siebie i zostały. W 2010 roku proboszcz mówił, że grekokatolicy są związani z tutejszym kościołem, bo przez lata przyjmowali w nim sakramenty. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82603)
 
 ### Ogłoszenie z 1948 roku
 
-Nowi mieszkańcy przywieźli ze sobą to, co przeżyli. Józef Kopacki, rolnik z Uniechowa, poprosił sąd o uznanie za zmarłą Anastazji Kopackiej z Wołynia, urodzonej w 1923 roku. „Miała zostać zamordowana w środę — trzeci dzień po Wielkanocy w 1943 r. przez banderowców ukraińskich”. [51](https://polona.pl/preview/31f129d2-2d07-428f-abcb-45283e9ef640) Kim dla niego była, ogłoszenie nie mówi.
+Ludzie przywieźli ze sobą to, co przeżyli. Józef Kopacki, rolnik z Uniechowa, poprosił sąd o uznanie za zmarłą Anastazji Kopackiej z Wołynia, urodzonej w 1923 roku. „Miała zostać zamordowana w środę — trzeci dzień po Wielkanocy w 1943 r. przez banderowców ukraińskich”. [54](https://polona.pl/preview/31f129d2-2d07-428f-abcb-45283e9ef640) Kim dla niego była, ogłoszenie nie mówi.
 
 ![Ogłoszenie sądu](assets/zaginiona1948.webp)
 
-Sprawa Anastazji Kopackiej w „Obwieszczeniach Publicznych”. [51](https://polona.pl/preview/31f129d2-2d07-428f-abcb-45283e9ef640)
+Sprawa Anastazji Kopackiej w „Obwieszczeniach Publicznych”. [54](https://polona.pl/preview/31f129d2-2d07-428f-abcb-45283e9ef640)
 
 ### Szkoła w rok
 
-Dzieci uczyły się w dwóch małych izbach. Delegacja pojechała do Człuchowa i usłyszała, że na nową szkołę nie ma pieniędzy. Wieś zbudowała ją więc sama, w rok. Wszyscy zwozili materiały i pomagali murarzom. Najtrudniej było o fachowców. Po ludzi od centralnego ogrzewania kierownik szkoły Stanisław Puś jeździł aż do Grudziądza. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69799)
+Dzieci uczyły się w dwóch małych izbach. Przychodziły także z pegeerów w Skowarnkach, Pokrzywach i Uniechówku. Delegacja pojechała do Człuchowa i usłyszała, że na nową szkołę nie ma pieniędzy. Można było dostać tylko pomoc z funduszu czynów społecznych. Wieś zbudowała więc szkołę własnymi rękami, w rok. Wszyscy zwozili materiały i pomagali murarzom, a pegeer dał ciągniki. Najtrudniej było o fachowców. Po ludzi od centralnego ogrzewania kierownik szkoły Stanisław Puś jeździł aż do Grudziądza. Reszta materiałów poszła na remizę i klub. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69799) Jesienią uczniowie wzięli pod opiekę niewidomych ze wsi. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70103)
 
-W kwietniu 1969 roku Uniechów wygrał wojewódzki konkurs na najgospodarniejszą wieś. Dostał 150 tysięcy złotych i postanowił powiększyć świetlicę. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69762) [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69799)
+W kwietniu 1969 roku Uniechów wygrał wojewódzki konkurs na najgospodarniejszą wieś. Dostał 150 tysięcy złotych i postanowił powiększyć świetlicę. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69762) [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69799)
 
 ### Sołtys i ulgi
 
-Sołtys Konstanty Czerniak miał jedenaście hektarów i sprawował urząd od kilkunastu lat. Zbierał też podatki, a od nich zależały jego zarobki. Tyle że niemal wszyscy we wsi budowali się i korzystali z ulg. „Zmniejszyły się przez to moje zarobki, jako sołtysa i inkasenta podatków, ale za to wzrosły przywileje”, powiedział gazecie. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69799) Nad jeziorem wyrosła wtedy cała kolonia domów pod czerwoną dachówką. Brakowało w niej tylko prądu. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69799)
+Sołtys Konstanty Czerniak miał jedenaście hektarów i sprawował urząd od kilkunastu lat. Zbierał też podatki, a od nich zależały jego zarobki. Tyle że niemal wszyscy we wsi budowali się i korzystali z ulg. „Zmniejszyły się przez to moje zarobki, jako sołtysa i inkasenta podatków, ale za to wzrosły przywileje”, powiedział gazecie. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69799) Nad jeziorem wyrosła wtedy cała kolonia domów pod czerwoną dachówką. Brakowało w niej tylko prądu. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69799)
+
+### Żubrem na zabawę
+
+W kwietniu 1970 roku kierowca z Człuchowa przywiózł znajomych na zabawę do Uniechowa. Służbową ciężarówką marki Żubr. Wracał po alkoholu i uderzył w drzewo. Jedna osoba była ranna, a on dostał dwa lata więzienia. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70644)
 
 ### Niedziela pod napięciem
 
-Prądu bywało też za dużo. W niedzielę na przełomie maja i czerwca 2004 roku w Uniechowie, Cierzniach i sąsiednich wsiach zaczęły dymić telewizory, a żarówki „dosłownie strzelały”. Kto był szybszy, wynosił sprzęt przed dom. Napięcie w sieci było zbyt wysokie. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78234)
+Prądu bywało też za dużo. W niedzielę 30 maja 2004 roku w Uniechowie, Cierzniach i sąsiednich wsiach zaczęły dymić telewizory, a żarówki „dosłownie strzelały”. Kto był ostrożniejszy, wynosił sprzęt przed dom. Napięcie w sieci było zbyt wysokie. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78234)
+
+### Cztery lampy
+
+Rok później spierano się o światło. Na wybudowaniach w stronę Skowarnek stanęły cztery latarnie. Wszystkie na odcinku stu pięćdziesięciu metrów. „Miały być 4 lampy, ale koło poszczególnych gospodarstw”, mówił jeden z mieszkańców. Burmistrz odpowiadał, że lamp nie stawia się przy każdym samotnym domu. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81764)
+
+### Szkoła z ostoją
+
+W 2001 roku szkole groziło zamknięcie. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67571) Dwa lata później uczyło się w niej stu dwóch uczniów, wielu dowożonych z Cierzni, Barkowa, Uniechówka i Skowarnek. Za szkołą rodzice pomogli posadzić drzewa i krzewy. Nazwali to miejsce ostoją przyrody. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74543)
 
 ### Przyjaźń z Weinbach
 
-Około 1992 roku gmina Debrzno podpisała umowę o partnerstwie z niemiecką gminą Weinbach. Według gazety zaczęło się od mieszkańca tamtej gminy, który pochodził z Uniechowa i zaproponował Polakom współpracę. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67440)
+Około 1992 roku gmina Debrzno podpisała umowę o partnerstwie z niemiecką gminą Weinbach. Według gazety zaczęło się od mieszkańca tamtej gminy, który pochodził z Uniechowa i zaproponował Polakom współpracę. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67440)
 
 ### „Nasz największy atut”
 
-W 2010 roku mieszkańcy opowiadali gazecie o swoich planach. Najważniejsze było jezioro w środku wsi. Miało znowu tętnić życiem, z boiskiem i aleją do spacerów. Właścicielem był wtedy Polski Związek Wędkarski. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82642) Od zdania „jezioro jest wspólne dla wszystkich” minęło ponad sześćset czterdzieści lat.
+W 2010 roku mieszkańcy opowiadali gazecie o swoich planach. Najważniejsze było jezioro w środku wsi. Miało znowu tętnić życiem, z boiskiem i aleją do spacerów. Właścicielem był wtedy Polski Związek Wędkarski. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82642) Od zdania „jezioro jest wspólne dla wszystkich” minęło ponad sześćset czterdzieści lat.
 
-W 2021 roku w Uniechowie mieszkały 264 osoby. [62](https://www.polskawliczbach.pl/wies_Uniechow)
+W 2021 roku w Uniechowie mieszkały 264 osoby. [70](https://www.polskawliczbach.pl/wies_Uniechow)
 
 ## Kalendarium
 
@@ -244,45 +266,51 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1789** — Królewska wieś, 33 dymy. [15](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=223)
 
-**8/9 II 1834** — Kradzież w kościele. [18](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=93)
+**29 IV 1817** — Ucieczka czeladnika piekarskiego z transportu. [17](https://www.digitale-sammlungen.de/de/view/bsb10001613?page=256)
 
-**8 I 1844** — Ogłoszenie fabryki maszyn Ernsta Sauera. [20](https://www.digitale-sammlungen.de/de/view/bsb10694676?page=93)
+**8/9 II 1834** — Kradzież w kościele. [19](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=93)
 
-**15 VIII 1847** — Franz Schwanz ratuje tonącego. [23](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=738)
+**8 I 1844** — Ogłoszenie fabryki maszyn Ernsta Sauera. [21](https://www.digitale-sammlungen.de/de/view/bsb10694676?page=93)
 
-**27 II 1872** — Brack i Schmidt odwołują podpisy. [25](https://www.digitale-sammlungen.de/de/view/bsb11022516?page=476)
+**15 VIII 1847** — Franz Schwanz ratuje tonącego. [24](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=738)
 
-**1874** — Chór traci trzy sopranistki. [28](https://www.digitale-sammlungen.de/de/view/bsb11179855?page=44)
+**27 II 1872** — Brack i Schmidt odwołują podpisy. [26](https://www.digitale-sammlungen.de/de/view/bsb11022516?page=476)
 
-**15 XI 1886** — We wsi działa telegraf. [31](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=561)
+**1874** — Chór traci trzy sopranistki. [29](https://www.digitale-sammlungen.de/de/view/bsb11179855?page=44)
 
-**1894–1895** — Pożar kościoła i nowa nawa. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82603) [52](https://polona.pl/preview/d8b1be25-ff1b-44ed-ab09-9727f5fb5e60)
+**15 XI 1886** — We wsi działa telegraf. [32](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=561)
 
-**IX 1899** — Piorun uderza w wieżę. [33](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_215_259460)
+**1894–1895** — Pożar kościoła i nowa nawa. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82603) [55](https://polona.pl/preview/d8b1be25-ff1b-44ed-ab09-9727f5fb5e60)
 
-**8 III 1900** — Wyrok na koniokrada. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_057_260156)
+**IX 1899** — Piorun uderza w wieżę. [35](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_215_259460)
 
-**IX 1912** — Następca tronu mieszka u Hahlwega. [39](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_213_166711)
+**8 III 1900** — Wyrok na koniokrada. [36](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_057_260156)
 
-**9 VII 1916** — Pożar u Henneckego. [42](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_161_169796/page/n1/mode/1up)
+**IX 1912** — Następca tronu mieszka u Hahlwega. [41](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_213_166711)
 
-**1 V 1927** — 154 uczniów w jednej szkole. [44](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n80/mode/1up)
+**9 VII 1916** — Pożar u Henneckego. [44](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_161_169796/page/n1/mode/1up)
 
-**24 II 1945** — Walka o wieś. [47](https://archive.org/details/33rd-waffen-grenadier-division)
+**1 V 1927** — 154 uczniów w jednej szkole. [46](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n80/mode/1up)
 
-**27 V 1947** — Urzędowa nazwa Uniechów. [50](https://archive.org/details/jbc.bj.uj.edu.pl.0008_NDIGCZAS038538_106406089)
+**24 II 1945** — Walka o wieś. [49](https://archive.org/details/33rd-waffen-grenadier-division)
 
-**12 II 1948** — Ogłoszenie w sprawie Anastazji Kopackiej. [51](https://polona.pl/preview/31f129d2-2d07-428f-abcb-45283e9ef640)
+**25 II 1945** — Uniechów w radzieckim komunikacie wojennym. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70796)
 
-**20 XII 1965** — Wieża w rejestrze zabytków. [52](https://polona.pl/preview/d8b1be25-ff1b-44ed-ab09-9727f5fb5e60)
+**27 V 1947** — Urzędowa nazwa Uniechów. [53](https://archive.org/details/jbc.bj.uj.edu.pl.0008_NDIGCZAS038538_106406089)
 
-**IV 1969** — Pierwsze miejsce w konkursie województwa. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69762)
+**14 IX 1947** — 114 rodzin polskich i 52 ukraińskie. [73](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
-**1971** — Wieś przechodzi do Debrzna. [54](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410)
+**12 II 1948** — Ogłoszenie w sprawie Anastazji Kopackiej. [54](https://polona.pl/preview/31f129d2-2d07-428f-abcb-45283e9ef640)
 
-**2004** — Awaria sieci: dymią telewizory. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78234)
+**20 XII 1965** — Wieża w rejestrze zabytków. [55](https://polona.pl/preview/d8b1be25-ff1b-44ed-ab09-9727f5fb5e60)
 
-**VIII 2010** — Gazeta pyta o plany na jezioro. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82642)
+**IV 1969** — Pierwsze miejsce w konkursie województwa. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69762)
+
+**1971** — Wieś przechodzi do Debrzna. [57](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410)
+
+**2004** — Awaria sieci: dymią telewizory. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78234)
+
+**VIII 2010** — Gazeta pyta o plany na jezioro. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82642)
 
 ## Liczby, nazwy, osoby
 
@@ -292,15 +320,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 | Rok | Osoby | Co policzono |
 |---|---|---|
-| 1821 | 286 | Wieś 268, majątek 18. [17](https://www.digitale-sammlungen.de/de/view/bsb10000946?page=170) |
-| 1868 | 689 | Wieś i majątek razem. W druku ich wiersze są najpewniej zamienione. [24](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n217/mode/1up) |
-| 1885 | 722 | 81 domów. 440 ewangelików, 270 katolików, 12 Żydów. [30](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) |
-| 1895 | 768 | 86 domów. [32](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) |
-| 1905 | 793 | 93 domy. [37](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) |
-| 1910 | 814 | 808 osób podało język niemiecki, 5 polski, jedna oba. [38](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) |
-| 1925 | 1004 | Razem ze Skowarnkami. [43](http://web.archive.org/web/2016/http://gemeinde.heinrichswalde.kreis-schlochau.de/) |
-| 2010 | 348 | Sołectwo z Pokrzywami, według gazety. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82642) |
-| 2021 | 264 | Spis powszechny. [62](https://www.polskawliczbach.pl/wies_Uniechow) |
+| 1821 | 286 | Wieś 268, majątek 18. [18](https://www.digitale-sammlungen.de/de/view/bsb10000946?page=170) |
+| 1868 | 689 | Wieś i majątek razem. W druku ich wiersze są najpewniej zamienione. [25](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n217/mode/1up) |
+| 1885 | 722 | 81 domów. 440 ewangelików, 270 katolików, 12 Żydów. [31](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) |
+| 1895 | 768 | 86 domów. [34](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) |
+| 1905 | 793 | 93 domy. [39](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) |
+| 1910 | 814 | 808 osób podało język niemiecki, 5 polski, jedna oba. [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) |
+| 1925 | 1004 | Razem ze Skowarnkami. [45](http://web.archive.org/web/2016/http://gemeinde.heinrichswalde.kreis-schlochau.de/) |
+| 2010 | 348 | Sołectwo z Pokrzywami, według gazety. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82642) |
+| 2021 | 264 | Spis powszechny. [70](https://www.polskawliczbach.pl/wies_Uniechow) |
 
 ### Imiona i nazwiska
 
@@ -356,9 +384,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 W niemieckich wykazach szukaj zestawu *Heinrichswalde, Kreis Schlochau*. Uważaj na pomyłkę. Drugie Heinrichswalde, siedziba powiatu, leżało w Prusach Wschodnich. Dzisiejszego Uniechowa nie należy też mylić z Unichowem pod Bytowem.
 
-W 1910 roku urząd stanu cywilnego i parafia ewangelicka były w Barkowie. Katolicy mieli parafię na miejscu. [38](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) Należały do niej także Cierznie i inne okoliczne wsie. [14](https://www.digitale-sammlungen.de/de/view/bsb10014310?page=386) W tym samym spisie zapisano do niej katolików z [Bińcza](https://adamzorib.github.io/bincze/), [Biernatki](https://adamzorib.github.io/biernatka/), [Krzemieniewa](https://adamzorib.github.io/krzemieniewo/) i [Sierpowa](https://adamzorib.github.io/sierpowo/). [38](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up)
+W 1910 roku urząd stanu cywilnego i parafia ewangelicka były w Barkowie. Katolicy mieli parafię na miejscu. [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) Należały do niej także Cierznie i inne okoliczne wsie. [14](https://www.digitale-sammlungen.de/de/view/bsb10014310?page=386) W tym samym spisie zapisano do niej katolików z [Bińcza](https://adamzorib.github.io/bincze/), [Biernatki](https://adamzorib.github.io/biernatka/), [Krzemieniewa](https://adamzorib.github.io/krzemieniewo/) i [Sierpowa](https://adamzorib.github.io/sierpowo/). [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [64](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [74](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -370,15 +398,15 @@ Dotknij punktu na mapie, aby poznać jego związek z Uniechowem. Możesz przeł
 
 ### Uniechów (Heinrichswalde)
 
-Wieś przy szosie, z jeziorem tuż za domami. [46](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
+Wieś przy szosie, z jeziorem tuż za domami. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
 
 ### Barkowo (Barkenfelde)
 
-W 1910 roku był tu urząd stanu cywilnego i parafia ewangelicka dla Uniechowa. Ma własną kronikę. [38](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up)
+W 1910 roku był tu urząd stanu cywilnego i parafia ewangelicka dla Uniechowa. Ma własną kronikę. [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up)
 
 ### Chrząstowo (Christfelde)
 
-W 1877 roku chora kobieta jechała tu z Cierzni po sakramenty, bo Uniechów nie miał księdza. [29](https://www.digitale-sammlungen.de/de/view/bsb11351371?page=21)
+W 1877 roku chora kobieta jechała tu z Cierzni po sakramenty, bo Uniechów nie miał księdza. [30](https://www.digitale-sammlungen.de/de/view/bsb11351371?page=21)
 
 ### Strzeczona (Stretzin)
 
@@ -386,19 +414,19 @@ Mieszkańcy Uniechowa musieli mleć zboże w tutejszym młynie. [3](https://pol
 
 ### Cierznie (Peterswalde)
 
-Od 1617 roku w parafii Uniechów. Tu była centrala z czterema uniechowskimi telefonami. [10](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327) [41](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n227/mode/1up)
+Od 1617 roku w parafii Uniechów. Tu była centrala z czterema uniechowskimi telefonami. [10](https://archive.org/details/dlibra.bibliotekaelblaska.pl.Heft74.25892327) [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n227/mode/1up)
 
 ### Skowarnki (Schönwerder)
 
-Stąd przyszedł Hans Pegelau. Około 1999 roku Skowarnki odłączyły się od sołectwa Uniechów. [13](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81628)
+Stąd przyszedł Hans Pegelau. Około 1999 roku Skowarnki odłączyły się od sołectwa Uniechów. [13](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81628)
 
 ### Uniechówek (Heinrichswalde, Gut)
 
-Osobny majątek przy szosie, dziś Uniechówek. [46](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
+Osobny majątek przy szosie, dziś Uniechówek. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
 
 ### Debrzno (Preußisch Friedland)
 
-Miasto. Uniechów należy do gminy Debrzno. [54](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410)
+Miasto. Uniechów należy do gminy Debrzno. [57](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410)
 
 **Kroniki okolicy** [Barkowo](https://adamzorib.github.io/barkowo/) · [Cierznie](https://adamzorib.github.io/cierznie/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Biernatka](https://adamzorib.github.io/biernatka/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Raciniewo](https://adamzorib.github.io/raciniewo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
@@ -408,11 +436,11 @@ Mapa pokazuje wieś w 1935 roku. Zaczynamy przy kościele, obchodzimy jezioro 
 
 ### Kościół (Kirche)
 
-Drewniana wieża jest z 1741 roku, ceglana nawa z 1895. [46](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg) [52](https://polona.pl/preview/d8b1be25-ff1b-44ed-ab09-9727f5fb5e60)
+Drewniana wieża jest z 1741 roku, ceglana nawa z 1895. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg) [55](https://polona.pl/preview/d8b1be25-ff1b-44ed-ab09-9727f5fb5e60)
 
 ### Rozstaje (Dorfmitte)
 
-Tu schodzą się wiejskie ulice. Już na mapie z około 1800 roku wieś leżała na skrzyżowaniu. [46](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg) [16](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
+Tu schodzą się wiejskie ulice. Już na mapie z około 1800 roku wieś leżała na skrzyżowaniu. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg) [16](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
 
 ### Jezioro (Dorfsee)
 
@@ -420,31 +448,31 @@ Według przywileju wspólne dla wszystkich mieszkańców. [1](https://polona.pl/
 
 ### Cmentarz (Friedhof)
 
-Mapa zaznacza krzyżami cmentarz nad strugą, która wypływa z jeziora. [46](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
+Mapa zaznacza krzyżami cmentarz nad strugą, która wypływa z jeziora. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
 
 ### Folwark na wzgórzu (Alfredshöh)
 
-Obok mapa podaje wysokość 179,5 metra, najwięcej na tym wycinku. [46](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
+Obok mapa podaje wysokość 179,5 metra, najwięcej na tym wycinku. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
 
 ### Wielka szosa (Reichsstraße 1)
 
-Na mapie ma numer 1. W 1839 roku urząd wydzierżawiał owoce z drzew, które rosły przy niej od Barkowa do Uniechowa. [46](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg) [19](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=449)
+Na mapie ma numer 1. W 1839 roku urząd wydzierżawiał owoce z drzew, które rosły przy niej od Barkowa do Uniechowa. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg) [20](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=449)
 
 ### Uniechówek (Gut Heinrichswalde)
 
-Majątek na skraju mapy. [46](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
+Majątek na skraju mapy. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
 
 ## Heinrichswalde im Kreis Schlochau
 
-Uniechów, bis 1945 Heinrichswalde, liegt an der alten Reichsstraße 1 zwischen Barkenfelde und Peterswalde. Die älteste Handfeste ist undatiert, der Herausgeber setzt sie um 1350 an. Der Komtur Ludolf Hake erteilte sie „nicht aus eigenem Willen“, sondern weil sein verstorbener Vorgänger sie versprochen hatte. Der See sollte allen Einwohnern gemeinsam gehören. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Uniechów, bis 1945 Heinrichswalde, liegt an der alten Reichsstraße 1 zwischen Barkenfelde und Peterswalde. Die älteste Handfeste ist undatiert, der Herausgeber setzt sie um 1350 an. Der Komtur Ludolf Hake setzte die Bedingungen „nicht aus eigenem Willen“ fest, sondern so, wie sie sein verstorbener Vorgänger versprochen hatte. Der See sollte allen Einwohnern gemeinsam gehören. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 1445 bat der Schulze Mertyn um eine neue Urkunde, weil die alte im Krieg verbrannt war. 1636 wurden Schulze, Ratmann und Krüger auf der Glocke verewigt. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [11](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9)
 
-1844 gründete der Orgelbauer Ernst Sauer, Vater von Wilhelm Sauer, auf dem Gut eine Maschinenfabrik. Im September 1912 wohnte der Kronprinz beim Besitzer Hahlweg. [20](https://www.digitale-sammlungen.de/de/view/bsb10694676?page=93) [22](https://de.wikipedia.org/wiki/Ernst_Sauer_(Orgelbauer)) [40](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_215_166713/page/n1/mode/1up)
+1844 gründete der Orgelbauer Ernst Sauer, Vater von Wilhelm Sauer, auf dem Gut eine Maschinenfabrik. Im September 1912 wohnte der Kronprinz beim Besitzer Hahlweg. [21](https://www.digitale-sammlungen.de/de/view/bsb10694676?page=93) [23](https://de.wikipedia.org/wiki/Ernst_Sauer_(Orgelbauer)) [42](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_215_166713/page/n1/mode/1up)
 
-Einwohner: 722 im Jahr 1885, 768 im Jahr 1895, 814 im Jahr 1910. [30](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) [32](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) [38](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up)
+Einwohner: 722 im Jahr 1885, 768 im Jahr 1895, 814 im Jahr 1910. [31](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) [34](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up)
 
-Zur Familienforschung: 1910 Standesamt und evangelische Pfarrei Barkenfelde, katholische Pfarrei Heinrichswalde. [38](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up)
+Zur Familienforschung: 1910 Standesamt und evangelische Pfarrei Barkenfelde, katholische Pfarrei Heinrichswalde. [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up)
 
 ## Źródła i opracowania
 
@@ -498,148 +526,178 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 16. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · MAPA  
    Mapa 1∶150 000 z pomiarów w latach 1796–1802. Uniechów, jeziorko, młyn strzeczoński, trąbka pocztowa w Cierzniach. Zbiór Davida Rumseya, serwis Mapster. — Odczyt ze skanu · XII 2026
 
-17. [A. A. Mützell, Neues topographisch-statistisch-geographisches Wörterbuch des Preussischen Staats, t. 2, 1821](https://www.digitale-sammlungen.de/de/view/bsb10000946?page=170) · DE  
+17. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1817](https://www.digitale-sammlungen.de/de/view/bsb10001613?page=256) · DE  
+   List gończy: czeladnik piekarski Christian Brehm uciekł 29 IV 1817 pod Uniechowem w czasie transportu. — Tekst rozpoznany maszynowo · XII 2026
+
+18. [A. A. Mützell, Neues topographisch-statistisch-geographisches Wörterbuch des Preussischen Staats, t. 2, 1821](https://www.digitale-sammlungen.de/de/view/bsb10000946?page=170) · DE  
    Nr 1985 i 1986: wieś 268 mieszkańców, majątek główny 18. — Odczyt ze skanu · XII 2026
 
-18. [Oeffentlicher Anzeiger, dodatek do Amtsblatt der Kgl. Regierung zu Marienwerder, 1834](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=93) · DE  
+19. [Oeffentlicher Anzeiger, dodatek do Amtsblatt der Kgl. Regierung zu Marienwerder, 1834](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=93) · DE  
    S. 39–40: kradzież w kościele w nocy z 8 na 9 II 1834, spis piętnastu pozycji. — Odczyt ze skanu · XII 2026
 
-19. [Oeffentlicher Anzeiger, dodatek do Amtsblatt der Kgl. Regierung zu Marienwerder, 1839](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=449) · DE  
+20. [Oeffentlicher Anzeiger, dodatek do Amtsblatt der Kgl. Regierung zu Marienwerder, 1839](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=449) · DE  
    Dzierżawa owoców z drzew przy szosie, także na odcinku z Barkowa do Uniechowa. — Tekst rozpoznany maszynowo · XII 2026
 
-20. [Dodatek ogłoszeniowy do Amtsblatt der Regierung zu Danzig, 1844](https://www.digitale-sammlungen.de/de/view/bsb10694676?page=93) · DE  
+21. [Dodatek ogłoszeniowy do Amtsblatt der Regierung zu Danzig, 1844](https://www.digitale-sammlungen.de/de/view/bsb10694676?page=93) · DE  
    S. 39, nr 107, ogłoszenie z 8 I 1844: fabryka maszyn rolniczych w majątku Uniechów, podpis „Orgel- und Maschinenbauer”. To samo ogłoszenie w dziennikach Koszalina i Kwidzyna. — Odczyt ze skanu · XII 2026
 
-21. [Dodatek ogłoszeniowy do Amts-Blatt der Regierung zu Köslin, 1844](https://www.digitale-sammlungen.de/de/view/bsb10795754?page=353) · DE  
+22. [Dodatek ogłoszeniowy do Amts-Blatt der Regierung zu Köslin, 1844](https://www.digitale-sammlungen.de/de/view/bsb10795754?page=353) · DE  
    S. 353–354 pliku, ogłoszenie z 13 V 1844: grunty majątku Uniechów w parcelach po 5 mórg; termin 17 VI we wsi. — Tekst rozpoznany maszynowo · XII 2026
 
-22. [Ernst Sauer (Orgelbauer), Wikipedia niemiecka](https://de.wikipedia.org/wiki/Ernst_Sauer_(Orgelbauer)) · DE  
+23. [Ernst Sauer (Orgelbauer), Wikipedia niemiecka](https://de.wikipedia.org/wiki/Ernst_Sauer_(Orgelbauer)) · DE  
    Kupno majątku w 1843 r., przeprowadzka do Wałcza w 1845 r., syn Wilhelm Sauer. — Opracowanie wtórne · odczyt XII 2026
 
-23. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1847](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=738) · DE  
+24. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1847](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=738) · DE  
    Pochwała dla Franza Schwanza za uratowanie tonącego parobka Gottfrieda Pinskiego, 15 VIII 1847. — Tekst rozpoznany maszynowo · XII 2026
 
-24. [J. Jacobson, Topographisch-statistisches Handbuch für den Regierungsbezirk Marienwerder, 1868](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n217/mode/1up) · DE  
+25. [J. Jacobson, Topographisch-statistisches Handbuch für den Regierungsbezirk Marienwerder, 1868](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n217/mode/1up) · DE  
    S. 134–135, nr 123 i 124: majątek i wieś – grunty, budynki, ludność, wyznania. — Odczyt ze skanu · XII 2026
 
-25. [Pruska Izba Posłów, druk nr 303, 1872 – sprawozdanie komisji o petycji ze szkoły w Uniechowie](https://www.digitale-sammlungen.de/de/view/bsb11022516?page=476) · DE  
+26. [Pruska Izba Posłów, druk nr 303, 1872 – sprawozdanie komisji o petycji ze szkoły w Uniechowie](https://www.digitale-sammlungen.de/de/view/bsb11022516?page=476) · DE  
    S. 1664–1665: spór o podział szkoły, liczby dzieci, odmowa ministra, oświadczenie Bracka i Schmidta. — Odczyt ze skanu · XII 2026
 
-26. [Karte des Deutschen Reiches 1∶100 000, arkusz 160 Friedland i. Westpr.](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._nnvmklZ_BN_Sygn.ZZK_S-4_547.jpg) · MAPA  
+27. [Karte des Deutschen Reiches 1∶100 000, arkusz 160 Friedland i. Westpr.](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._nnvmklZ_BN_Sygn.ZZK_S-4_547.jpg) · MAPA  
    Pomiar z 1874 r. z późniejszymi uzupełnieniami, druk bez daty. Biblioteka Narodowa, ZZK S-4 547, serwis Mapster. — Odczyt ze skanu · XII 2026
 
-27. [Fliegende Blätter für katholische Kirchen-Musik, 1873](https://www.digitale-sammlungen.de/de/view/bsb11034526?page=56) · DE  
+28. [Fliegende Blätter für katholische Kirchen-Musik, 1873](https://www.digitale-sammlungen.de/de/view/bsb11034526?page=56) · DE  
    Chór w Uniechowie: 18 śpiewaków, wielu ze służby. — Tekst rozpoznany maszynowo · XII 2026
 
-28. [Fliegende Blätter für katholische Kirchen-Musik, 1874](https://www.digitale-sammlungen.de/de/view/bsb11179855?page=44) · DE  
+29. [Fliegende Blätter für katholische Kirchen-Musik, 1874](https://www.digitale-sammlungen.de/de/view/bsb11179855?page=44) · DE  
    S. 36, pkt 5: kryzys chóru, repertuar, podpis L. Remera. — Odczyt ze skanu · XII 2026
 
-29. [Bamberger Volksblatt z 8 I 1877](https://www.digitale-sammlungen.de/de/view/bsb11351371?page=21) · DE  
+30. [Bamberger Volksblatt z 8 I 1877](https://www.digitale-sammlungen.de/de/view/bsb11351371?page=21) · DE  
    Chora z Cierzni każe się wieźć po sakramenty do Chrząstowa; „verwaiste Pfarrei Heinrichswalde”. — Tekst rozpoznany maszynowo · XII 2026
 
-30. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1885](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) · DE  
+31. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1885](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) · DE  
    S. 160–161, nr 39: ludność, wyznania, domy, użytki rolne. — Odczyt ze skanu · XII 2026
 
-31. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1886](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=561) · DE  
+32. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1886](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=561) · DE  
    Telegraf w Uniechowie od 15 XI 1886. — Tekst rozpoznany maszynowo · XII 2026
 
-32. [Gemeindelexikon für die Provinz Westpreußen, spis z 2 XII 1895](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) · DE  
+33. [R. Caspary, sprawozdanie z badania jezior powiatu człuchowskiego w 1887 r.](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101) · DE  
+   18 VIII 1887: „Dorfsee von Heinrichswalde” – sama nazwa, bez spisu roślin. — Odczyt ze skanu · XII 2026
+
+34. [Gemeindelexikon für die Provinz Westpreußen, spis z 2 XII 1895](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) · DE  
    Uniechów: ludność, wyznania, domy. — Odczyt ze skanu · XII 2026
 
-33. [Der Gesellige (Grudziądz) nr 215 z 13 IX 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_215_259460) · DE  
+35. [Der Gesellige (Grudziądz) nr 215 z 13 IX 1899](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_215_259460) · DE  
    Piorun uszkodził wieżę kościoła w Uniechowie. — Tekst rozpoznany maszynowo · XII 2026
 
-34. [Der Gesellige (Grudziądz) nr 57 z 9 III 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_057_260156) · DE  
+36. [Der Gesellige (Grudziądz) nr 57 z 9 III 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_057_260156) · DE  
    Paul Wolf ukradł konia pod Sztumem i dojechał na nim do Uniechowa. — Tekst rozpoznany maszynowo · XII 2026
 
-35. [Der Gesellige (Grudziądz) nr 186 z 11 VIII 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_186_260861) · DE  
+37. [Der Gesellige (Grudziądz) nr 186 z 11 VIII 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_186_260861) · DE  
    Johann Schöneberg sprzedaje karczmę obok mleczarni. — Tekst rozpoznany maszynowo · XII 2026
 
-36. [Program królewskiego gimnazjum w Chojnicach, 1904](https://archive.org/details/kpbc.umk.pl.589_konitz_konigliches_1904_001_211685) · DE  
+38. [Program królewskiego gimnazjum w Chojnicach, 1904](https://archive.org/details/kpbc.umk.pl.589_konitz_konigliches_1904_001_211685) · DE  
    Maturzysta Salli Hirsch z Uniechowa, syn zmarłego kupca. — Tekst rozpoznany maszynowo · XII 2026
 
-37. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1905](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) · DE  
+39. [Gemeindelexikon für die Provinz Westpreußen, spis z 1 XII 1905](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) · DE  
    S. 112–113, nr 40: ludność, wyznania, język. — Odczyt ze skanu · XII 2026
 
-38. [Gemeindelexikon, Regierungsbezirk Marienwerder, spis z 1 XII 1910](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) · DE  
+40. [Gemeindelexikon, Regierungsbezirk Marienwerder, spis z 1 XII 1910](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) · DE  
    Nr 40: ludność, język, wyznania. — Odczyt ze skanu · XII 2026
 
-39. [Die Presse (Toruń) nr 213 z 11 IX 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_213_166711) · DE  
+41. [Die Presse (Toruń) nr 213 z 11 IX 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_213_166711) · DE  
    Następca tronu na kwaterze na wybudowaniu w Uniechowie, u gospodarza O. Hahlwega; odmowa pochodu z pochodniami. — Tekst rozpoznany maszynowo · XII 2026
 
-40. [Die Presse (Toruń) nr 215 z 13 IX 1912, „Vom Manöver in Westpreußen”](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_215_166713/page/n1/mode/1up) · DE  
+42. [Die Presse (Toruń) nr 215 z 13 IX 1912, „Vom Manöver in Westpreußen”](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_215_166713/page/n1/mode/1up) · DE  
    Kwatera u rodziny Ed. Hahlwega, portret z podpisem, złota broszka dla panny Rehmer. — Odczyt ze skanu · XII 2026
 
-41. [Gesamt-Verzeichnis der Teilnehmer an den Fernsprechnetzen, 1914](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n227/mode/1up) · DE  
+43. [Gesamt-Verzeichnis der Teilnehmer an den Fernsprechnetzen, 1914](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n227/mode/1up) · DE  
    S. 184, centrala Peterswalde: czterech abonentów z Uniechowa; s. 7, centrala Bärenwalde: J. K. Treue. — Odczyt ze skanu · XII 2026
 
-42. [Die Presse (Toruń) nr 161 z VII 1916, drugi arkusz](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_161_169796/page/n1/mode/1up) · DE  
+44. [Die Presse (Toruń) nr 161 z VII 1916, drugi arkusz](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_161_169796/page/n1/mode/1up) · DE  
    Pożar u Henneckego 9 VII 1916, około 200 spalonych owiec, podejrzany Ernst Zander. — Odczyt ze skanu · XII 2026
 
-43. [G. Stübs, Die Gemeinde Heinrichswalde im ehemaligen Kreis Schlochau (kopia z 2016 r.)](http://web.archive.org/web/2016/http://gemeinde.heinrichswalde.kreis-schlochau.de/) · DE  
+45. [G. Stübs, Die Gemeinde Heinrichswalde im ehemaligen Kreis Schlochau (kopia z 2016 r.)](http://web.archive.org/web/2016/http://gemeinde.heinrichswalde.kreis-schlochau.de/) · DE  
    Dane spisu z 16 VI 1925: 1004 mieszkańców, wyznania, 112 domów, pięć miejsc zamieszkania, w tym Schönwerder. — Opracowanie wtórne · odczyt XII 2026
 
-44. [Statystyka szkół ludowych, stan z 1 V 1927](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n80/mode/1up) · DE  
+46. [Statystyka szkół ludowych, stan z 1 V 1927](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n80/mode/1up) · DE  
    S. 73, nr 158: szkoła symultanna, 4 klasy, 154 dzieci, 3 nauczycieli. — Odczyt ze skanu · XII 2026
 
-45. [Sejm Rzeszy, 1930 – wniosek o budowę kolei](https://www.digitale-sammlungen.de/de/view/bsb00000126?page=954) · DE  
+47. [Sejm Rzeszy, 1930 – wniosek o budowę kolei](https://www.digitale-sammlungen.de/de/view/bsb00000126?page=954) · DE  
    Linia Linde–Debrzno–Uniechów–Biskupnica. — Tekst rozpoznany maszynowo · XII 2026
 
-46. [Meßtischblatt 1∶25 000, arkusz 2468 Peterswalde, 1935](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg) · MAPA  
+48. [Meßtischblatt 1∶25 000, arkusz 2468 Peterswalde, 1935](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg) · MAPA  
    Wieś, jezioro, majątki Heinrichswalde i Alfredshöh, Lindenhof, szosa nr 1. Wycinek złożono z arkuszem 2368 Ruthenberg. Serwis Mapster. — Odczyt ze skanu · XII 2026
 
-47. [33rd Waffen Grenadier Division – opracowanie o dywizji „Charlemagne” (po angielsku)](https://archive.org/details/33rd-waffen-grenadier-division) · DE  
+49. [33rd Waffen Grenadier Division – opracowanie o dywizji „Charlemagne” (po angielsku)](https://archive.org/details/33rd-waffen-grenadier-division) · DE  
    Walka o Uniechów wieczorem 24 II 1945. — Tekst rozpoznany maszynowo · XII 2026
 
-48. [Axe et Alliés, wydanie specjalne 1: Des Français dans la SS (po francusku)](https://archive.org/details/axe-allies-hs-01-des-francais-dans-la-ss) · DE  
+50. [Axe et Alliés, wydanie specjalne 1: Des Français dans la SS (po francusku)](https://archive.org/details/axe-allies-hs-01-des-francais-dans-la-ss) · DE  
    Druga relacja o walce batalionu Feneta pod Uniechowem. — Tekst rozpoznany maszynowo · XII 2026
 
-49. [Głos Koszaliński, 14 XII 1967](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66928) · PL  
+51. [Głos Koszaliński, 14 XII 1967](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66928) · PL  
    Kolumna niemieckich czołgów stratowała tabor uciekinierów z Uniechowa. — Tekst rozpoznany maszynowo · XII 2026
 
-50. [Szczeciński Dziennik Wojewódzki nr 8 z 27 V 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0008_NDIGCZAS038538_106406089) · PL  
+52. [Głos Koszaliński, 26 II 1971](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70796) · PL  
+   Komunikat wojenny z 25 II 1945 wymienia Uniechów. — Tekst rozpoznany maszynowo · XII 2026
+
+53. [Szczeciński Dziennik Wojewódzki nr 8 z 27 V 1947](https://archive.org/details/jbc.bj.uj.edu.pl.0008_NDIGCZAS038538_106406089) · PL  
    „Uniechów, -owa, uniechowski, człuchowski, Heinrichswalde”. — Tekst rozpoznany maszynowo · XII 2026
 
-51. [Obwieszczenia Publiczne nr 6 z 12 II 1948](https://polona.pl/preview/31f129d2-2d07-428f-abcb-45283e9ef640) · PL  
+54. [Obwieszczenia Publiczne nr 6 z 12 II 1948](https://polona.pl/preview/31f129d2-2d07-428f-abcb-45283e9ef640) · PL  
    Józef Kopacki, rolnik w Uniechowie, wnosi o uznanie za zmarłą Anastazji Kopackiej z powiatu sarneńskiego. — Odczyt ze skanu · XII 2026
 
-52. [Decyzje konserwatora zabytków w Koszalinie, 1965](https://polona.pl/preview/d8b1be25-ff1b-44ed-ab09-9727f5fb5e60) · PL  
+55. [Decyzje konserwatora zabytków w Koszalinie, 1965](https://polona.pl/preview/d8b1be25-ff1b-44ed-ab09-9727f5fb5e60) · PL  
    Nr 517 z 20 XII 1965: wieża z 1741 r., nawa przebudowana w 1895 r. — Tekst rozpoznany maszynowo · XII 2026
 
-53. [Decyzje konserwatora zabytków w Koszalinie, 1971](https://polona.pl/preview/84def1f1-8289-4f22-8222-a096190e556d) · PL  
+56. [Decyzje konserwatora zabytków w Koszalinie, 1971](https://polona.pl/preview/84def1f1-8289-4f22-8222-a096190e556d) · PL  
    18 II 1971: w Cierzniach „obrazki rokokowe Baltazara Junka z 1758 r.”. — Tekst rozpoznany maszynowo · XII 2026
 
-54. [Uchwały WRN w Koszalinie z 29 IX 1971 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410) · PL  
+57. [Uchwały WRN w Koszalinie z 29 IX 1971 r.](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410) · PL  
    Gromada Barkowo zniesiona, Uniechów do Debrzna. — Tekst rozpoznany maszynowo · XII 2026
 
-55. [Głos Koszaliński, 19 IV 1969](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69762) · PL  
+58. [Głos Koszaliński, 19 IV 1969](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69762) · PL  
    Uniechów najgospodarniejszą wsią województwa za 1968 r., 150 tysięcy złotych. — Tekst rozpoznany maszynowo · XII 2026
 
-56. [Głos Słupski nr 100 z 24 IV 1969, „Zza biurka sołtysa”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69799) · PL  
+59. [Głos Słupski nr 100 z 24 IV 1969, „Zza biurka sołtysa”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69799) · PL  
    Sylwetka sołtysa Konstantego Czerniaka; szkoła zbudowana w rok. — Tekst rozpoznany maszynowo · XII 2026
 
-57. [Dziennik Bałtycki, wydanie człuchowskie, 6 XII 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67440) · PL  
+60. [Głos Koszaliński, 31 X 1969](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70103) · PL  
+   Szkoła w Uniechowie opiekuje się niewidomymi. — Tekst rozpoznany maszynowo · XII 2026
+
+61. [Głos Koszaliński, 1 XII 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70644) · PL  
+   Wypadek „żubra” PKS wiozącego ludzi na zabawę. — Tekst rozpoznany maszynowo · XII 2026
+
+62. [Dziennik Bałtycki, wydanie człuchowskie, 2 II 2001](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67571) · PL  
+   Szkoła zagrożona zamknięciem, 3344 zł na ucznia. — Tekst rozpoznany maszynowo · XII 2026
+
+63. [Dziennik Bałtycki, wydanie człuchowskie, 6 XII 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67440) · PL  
    Partnerstwo Debrzna z gminą Weinbach zaczęło się od osoby pochodzącej z Uniechowa. — Tekst rozpoznany maszynowo · XII 2026
 
-58. [Dziennik Człuchowski nr 23 z 4 VI 2004, „Pod napięciem”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78234) · PL  
+64. [Dziennik Człuchowski, 28 III 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74543) · PL  
+   Szkoła: 102 uczniów, inkubator. — Tekst rozpoznany maszynowo · XII 2026
+
+65. [Dziennik Człuchowski nr 23 z 4 VI 2004, „Pod napięciem”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78234) · PL  
    Zbyt wysokie napięcie w sieci pali telewizory w Uniechowie, Cierzniach i okolicy. — Tekst rozpoznany maszynowo · XII 2026
 
-59. [Dziennik Bałtycki, wydanie człuchowskie, 11 VIII 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81628) · PL  
+66. [Dziennik Człuchowski nr 1 z 7 I 2005, „Gdzie są lampy?”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81764) · PL  
+   Spór o cztery latarnie na wybudowaniach. — Tekst rozpoznany maszynowo · XII 2026
+
+67. [Dziennik Bałtycki, wydanie człuchowskie, 11 VIII 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81628) · PL  
    Skowarnki od siedmiu lat osobno, wcześniej w sołectwie Uniechów. — Tekst rozpoznany maszynowo · XII 2026
 
-60. [Dziennik Bałtycki, wydanie człuchowskie, 15 I 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82603) · PL  
+68. [Dziennik Bałtycki, wydanie człuchowskie, 15 I 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82603) · PL  
    Parafia św. Bartłomieja: dzieje, proboszczowie od 1946 r., pożar z 1894 r. — Tekst rozpoznany maszynowo · XII 2026
 
-61. [Dziennik Bałtycki, wydanie człuchowskie, 27 VIII 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82642) · PL  
+69. [Dziennik Bałtycki, wydanie człuchowskie, 27 VIII 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82642) · PL  
    „Jezioro to nasz największy atut”; 348 mieszkańców, dożynki. — Tekst rozpoznany maszynowo · XII 2026
 
-62. [Wieś Uniechów w liczbach (dane GUS)](https://www.polskawliczbach.pl/wies_Uniechow) · PL  
+70. [Wieś Uniechów w liczbach (dane GUS)](https://www.polskawliczbach.pl/wies_Uniechow) · PL  
    264 mieszkańców w spisie z 2021 r.; 80 gospodarstw domowych w 2002 r.; położenie. — Sprawdzono ze źródłem · XII 2026
 
-63. [Wieża kościoła w Uniechowie, fot. Gdaniec](https://commons.wikimedia.org/wiki/File:Uniech%C3%B3w_ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Bart%C5%82omieja,_Aposto%C5%82a_(4).jpg) · PL  
+71. [Wieża kościoła w Uniechowie, fot. Gdaniec](https://commons.wikimedia.org/wiki/File:Uniech%C3%B3w_ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Bart%C5%82omieja,_Aposto%C5%82a_(4).jpg) · PL  
    Wikimedia Commons, licencja CC BY 3.0. — Sprawdzono ze źródłem · XII 2026
 
-64. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+72. [Głos Słupski, nr 55 z 24 II 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
+   Kalendarz walk z 1945 roku: miejscowości i dni ich zajęcia. — Tekst rozpoznany maszynowo · XII 2026
+
+73. [R. Drozd, artykuł o ludności ukraińskiej, Słupskie Studia Historyczne 5, 1997](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) · PL  
+   S. 236–238, tabela 1, za sprawozdaniem starostwa w Człuchowie: Uniechów: 114 rodzin polskich i 52 ukraińskie. — Odczyt ze skanu · XII 2026
+
+74. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
