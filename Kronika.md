@@ -345,6 +345,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1905 | 793 | 93 domy. [39](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) |
 | 1910 | 814 | 808 osób podało język niemiecki, 5 polski, jedna oba. [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) |
 | 1925 | 1004 | Razem ze Skowarnkami. [45](http://web.archive.org/web/2016/http://gemeinde.heinrichswalde.kreis-schlochau.de/) |
+| 1933 | 928 | Spis powszechny. Ten sam wykaz podaje na 1925 rok 836 osób, czyli najpewniej samą wieś. [76](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1939 | 913 | Spis powszechny. Cała gmina. [76](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 2010 | 348 | Sołectwo z Pokrzywami, według gazety. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82642) |
 | 2021 | 264 | Spis powszechny. [70](https://www.polskawliczbach.pl/wies_Uniechow) |
 
@@ -404,7 +406,7 @@ W niemieckich wykazach szukaj zestawu *Heinrichswalde, Kreis Schlochau*. Uważa
 
 W 1910 roku urząd stanu cywilnego i parafia ewangelicka były w Barkowie. Katolicy mieli parafię na miejscu. [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) Należały do niej także Cierznie i inne okoliczne wsie. [14](https://www.digitale-sammlungen.de/de/view/bsb10014310?page=386) W tym samym spisie zapisano do niej katolików z [Bińcza](https://adamzorib.github.io/bincze/), [Biernatki](https://adamzorib.github.io/biernatka/), [Krzemieniewa](https://adamzorib.github.io/krzemieniewo/) i [Sierpowa](https://adamzorib.github.io/sierpowo/). [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [76](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [77](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -721,7 +723,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 75. [Opis królewszczyzn w województwach chełmińskim, pomorskim i malborskim w roku 1664, wyd. J. Paczkowski, Toruń 1938](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) · PL  
    S. 168–169 (obrazy 186–187): „Wieś Henrichsfeld” i spór o dziesięć włók. — Odczyt ze skanu · XII 2026
 
-76. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+76. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+   Mieszkańcy gminy Heinrichswalde: 1925: 836, 1933: 928, 1939: 913. — Sprawdzono ze źródłem · XII 2026
+
+77. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
