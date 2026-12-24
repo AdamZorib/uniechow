@@ -22,7 +22,7 @@ Przywilej komtura Ludolfa Hakego i zdanie o wspólnym jeziorze, druk z 1921 
 
 ### Jezioro dla wszystkich
 
-Jest tam też zdanie, które brzmi jak dzisiejsze. Jezioro za wsią ma być wspólne dla wszystkich mieszkańców. Nikt nie może drugiemu przeszkadzać w łowieniu ryb. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Za to zboże trzeba było mleć w cudzym młynie, w Strzeczonie. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Jest tam też zdanie, które brzmi jak dzisiejsze. Jezioro za wsią ma być wspólne dla wszystkich mieszkańców. Nikt nie może drugiemu przeszkadzać w łowieniu ryb. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Za to zboże trzeba było mleć w cudzym młynie, w [Strzeczonie](https://adamzorib.github.io/strzeczona/). [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ### Skarga Mertyna
 
@@ -70,7 +70,7 @@ Zamek w Człuchowie, 23 kwietnia 1712 roku. Druk z 1935 roku. [13](https://p
 
 ### Wieża z 1741 roku
 
-W 1741 roku stanął nowy drewniany kościół. W 1758 roku Johannes von Junk namalował do niego cztery obrazy świętych. [11](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) Obrazki Junka z tego samego roku miał też kościół w Cierzniach. Konserwator zapisał tam jednak imię Baltazar. [53](https://polona.pl/preview/84def1f1-8289-4f22-8222-a096190e556d) Wieża z 1741 roku stoi do dziś. [52](https://polona.pl/preview/d8b1be25-ff1b-44ed-ab09-9727f5fb5e60)
+W 1741 roku stanął nowy drewniany kościół. W 1758 roku Johannes von Junk namalował do niego cztery obrazy świętych. [11](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) Obrazki Junka z tego samego roku miał też kościół w [Cierzniach](https://adamzorib.github.io/cierznie/). Konserwator zapisał tam jednak imię Baltazar. [53](https://polona.pl/preview/84def1f1-8289-4f22-8222-a096190e556d) Wieża z 1741 roku stoi do dziś. [52](https://polona.pl/preview/d8b1be25-ff1b-44ed-ab09-9727f5fb5e60)
 
 ![Wieża, która przetrwała pożar](assets/wieza.webp)
 
@@ -138,7 +138,7 @@ Sprawozdanie organisty Remera w piśmie o muzyce kościelnej. [28](https://www
 
 ### Parafia bez księdza
 
-Zimą 1877 roku parafia była „osierocona”. Rząd pruski walczył wtedy z Kościołem katolickim i zakazywał księżom zastępstw. Chora kobieta z Cierzni kazała się zawieźć po sakramenty aż do Chrząstowa. Pisano o tym w Bawarii. [29](https://www.digitale-sammlungen.de/de/view/bsb11351371?page=21)
+Zimą 1877 roku parafia była „osierocona”. Rząd pruski walczył wtedy z Kościołem katolickim i zakazywał księżom zastępstw. Chora kobieta z Cierzni kazała się zawieźć po sakramenty aż do [Chrząstowa](https://adamzorib.github.io/chrzastowo/). Pisano o tym w Bawarii. [29](https://www.digitale-sammlungen.de/de/view/bsb11351371?page=21)
 
 ### Pożar i piorun
 
@@ -400,7 +400,7 @@ Osobny majątek przy szosie, dziś Uniechówek. [46](http://maps.mapywig.org/m/G
 
 Miasto. Uniechów należy do gminy Debrzno. [54](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410)
 
-**Kroniki okolicy** [Biernatka](https://adamzorib.github.io/biernatka/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Łoża](https://adamzorib.github.io/loza/) · [Raciniewo](https://adamzorib.github.io/raciniewo/) · [Wyczechy](https://adamzorib.github.io/wyczechy/) · [Nadziejewo](https://adamzorib.github.io/nadziejewo/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Sokole](https://adamzorib.github.io/sokole/) · [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) · [Sierpowo](https://adamzorib.github.io/sierpowo/) · [Kijno](https://adamzorib.github.io/kijno/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/)
+**Kroniki okolicy** [Barkowo](https://adamzorib.github.io/barkowo/) · [Cierznie](https://adamzorib.github.io/cierznie/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Biernatka](https://adamzorib.github.io/biernatka/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Raciniewo](https://adamzorib.github.io/raciniewo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Uniechowie z mapy
 
