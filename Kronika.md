@@ -152,7 +152,7 @@ Sprawozdanie organisty Remera w piśmie o muzyce kościelnej. [29](https://www
 
 ### Parafia bez księdza
 
-Zimą 1877 roku parafia była „osierocona”. Rząd pruski walczył wtedy z Kościołem katolickim i zakazywał księżom zastępstw. Stara, ciężko chora kobieta z Cierzni kazała się zawieźć wozem po sakramenty aż do [Chrząstowa](https://adamzorib.github.io/chrzastowo/). Zapytano ją, po co się tak męczy. Odpowiedziała, że bez sakramentów umrzeć nie może. A księdza do siebie nie wezwie, bo zostałby za to ukarany. Pisano o tym w Bawarii. [30](https://www.digitale-sammlungen.de/de/view/bsb11351371?page=21)
+Zimą 1876/77 parafia była „osierocona”. Rząd pruski walczył wtedy z Kościołem katolickim i zakazywał księżom zastępstw. Stara, ciężko chora kobieta z Cierzni kazała się zawieźć wozem po sakramenty aż do [Chrząstowa](https://adamzorib.github.io/chrzastowo/). Zapytano ją, po co się tak męczy. Odpowiedziała, że bez sakramentów umrzeć nie może. A księdza do siebie nie wezwie, bo zostałby za to ukarany. Pisano o tym w Bawarii. [30](https://www.digitale-sammlungen.de/de/view/bsb11351371?page=21)
 
 ### Pożar i piorun
 
@@ -200,7 +200,7 @@ Pod koniec września 1944 roku w okręgu Uniechów było 60 francuskich jeńc�
 
 ### 24 lutego 1945 roku
 
-Wieś miał obsadzić batalion francuskich ochotników z dywizji SS „Charlemagne”. Szedł drogą tak rozmiękłą, że koła grzęzły po piasty. Z naprzeciwka jechali uciekinierzy. Około dziewiętnastej okazało się, że Rosjanie są już w środku. Francuzi doszli do połowy wsi, stracili wielu ludzi i w nocy się wycofali. [50](https://archive.org/details/33rd-waffen-grenadier-division) [51](https://archive.org/details/axe-allies-hs-01-des-francais-dans-la-ss) Radzieckie strony tej nocy prawie nie znamy. Wiemy, że wieś zajęła 19. armia, a dzień później Uniechów wymieniono w wojennym komunikacie. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70796)
+Wieś miał obsadzić batalion francuskich ochotników z dywizji SS „Charlemagne”. Szedł drogą tak rozmiękłą, że koła grzęzły po piasty. Z naprzeciwka jechali uciekinierzy. Około dziewiętnastej okazało się, że Rosjanie są już w środku. Francuzi doszli do połowy wsi, stracili wielu ludzi i w nocy się wycofali. [50](https://archive.org/details/33rd-waffen-grenadier-division) [51](https://archive.org/details/axe-allies-hs-01-des-francais-dans-la-ss) Radzieckiej strony tej nocy prawie nie znamy. Wiemy, że wieś zajęła 19. armia, a dzień później Uniechów wymieniono w wojennym komunikacie. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70796)
 
 ### Tabor z Uniechowa
 
@@ -244,7 +244,7 @@ Prądu bywało też za dużo. W niedzielę 30 maja 2004 roku w Uniechowie, Ci
 
 ### Cztery lampy
 
-Rok później spierano się o światło. Na wybudowaniach w stronę Skowarnek stanęły cztery latarnie. Wszystkie na odcinku stu pięćdziesięciu metrów. „Miały być 4 lampy, ale koło poszczególnych gospodarstw”, mówił jeden z mieszkańców. Burmistrz odpowiadał, że lamp nie stawia się przy każdym samotnym domu. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81764)
+W 2005 roku spierano się o światło. Na wybudowaniach w stronę Skowarnek stanęły cztery latarnie. Wszystkie na odcinku stu pięćdziesięciu metrów. „Miały być 4 lampy, ale koło poszczególnych gospodarstw”, mówił jeden z mieszkańców. Burmistrz odpowiadał, że lamp nie stawia się przy każdym samotnym domu. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81764)
 
 ### Szkoła z ostoją
 
@@ -433,7 +433,7 @@ W 1910 roku był tu urząd stanu cywilnego i parafia ewangelicka dla Uniechow
 
 ### Chrząstowo (Christfelde)
 
-W 1877 roku chora kobieta jechała tu z Cierzni po sakramenty, bo Uniechów nie miał księdza. [30](https://www.digitale-sammlungen.de/de/view/bsb11351371?page=21)
+Zimą 1876/77 chora kobieta jechała tu z Cierzni po sakramenty, bo Uniechów nie miał księdza. [30](https://www.digitale-sammlungen.de/de/view/bsb11351371?page=21)
 
 ### Strzeczona (Stretzin)
 
