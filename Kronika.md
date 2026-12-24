@@ -76,7 +76,7 @@ W 1696 roku Jakub Sampolski ze Strzeczony dostał prawo łowienia na jeziorkac
 
 ### Pusta zagroda
 
-Na początku osiemnastego wieku przez okolicę ciągnęły wojska. W Uniechowie wiele zagród stało pustych „z powodu codziennych ciężkich kontrybucji i wojennych utrapień”. 23 kwietnia 1712 roku Hans Pegelau, wolny człowiek ze Skowarnek, zgodził się wziąć gospodarstwo zmarłego Jürgena Dolckena. Stało puste od lat. Dom miał odbudować za własne pieniądze. Zapisał sobie w umowie, że wolno mu będzie odejść i zagrodę sprzedać. [13](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+Na początku osiemnastego wieku przez okolicę ciągnęły wojska. W Uniechowie wiele zagród stało pustych „z powodu codziennych ciężkich kontrybucji i wojennych utrapień”. 23 kwietnia 1712 roku Hans Pegelau, wolny człowiek ze [Skowarnek](https://adamzorib.github.io/skowarnki/), zgodził się wziąć gospodarstwo zmarłego Jürgena Dolckena. Stało puste od lat. Dom miał odbudować za własne pieniądze. Zapisał sobie w umowie, że wolno mu będzie odejść i zagrodę sprzedać. [13](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 ![Umowa na pustą zagrodę](assets/zagroda1712.webp)
 
@@ -455,7 +455,7 @@ Osobny majątek przy szosie, dziś Uniechówek. [48](http://maps.mapywig.org/m/G
 
 Miasto. Uniechów należy do gminy Debrzno. [58](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410)
 
-**Kroniki okolicy** [Barkowo](https://adamzorib.github.io/barkowo/) · [Cierznie](https://adamzorib.github.io/cierznie/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Rozwory](https://adamzorib.github.io/rozwory/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Biernatka](https://adamzorib.github.io/biernatka/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Skowarnki](https://adamzorib.github.io/skowarnki/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Cierznie](https://adamzorib.github.io/cierznie/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Rozwory](https://adamzorib.github.io/rozwory/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Chrząstowo](https://adamzorib.github.io/chrzastowo/) · [Biernatka](https://adamzorib.github.io/biernatka/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Uniechowie z mapy
 
