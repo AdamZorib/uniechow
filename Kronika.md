@@ -108,9 +108,9 @@ Ernst Sauer był kowalem i sam nauczył się budować organy. Taką samą fabry
 
 15 sierpnia 1847 roku parobek Gottfried Pinski poszedł się kąpać i zaczął tonąć. Uratował go wiejski chłopak, Franz Schwanz, choć sam ryzykował życie. Urząd wydrukował mu za to pochwałę. [24](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=738)
 
-### 689 mieszkańców
+### Wieś i samotne zagrody
 
-W 1821 roku wieś i majątek miały razem 286 mieszkańców. W 1868 roku podręcznik podał już 689. [18](https://www.digitale-sammlungen.de/de/view/bsb10000946?page=170) [25](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n217/mode/1up) Nie wszyscy mieszkali przy wiejskiej ulicy. Mapa z pomiaru w 1874 roku pokazuje w polach wokół Uniechowa mnóstwo samotnych zagród. [27](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._nnvmklZ_BN_Sygn.ZZK_S-4_547.jpg)
+W 1821 roku wieś i majątek miały razem 286 mieszkańców. W grudniu 1867 roku było ich już 746, a cztery lata później 792. [18](https://www.digitale-sammlungen.de/de/view/bsb10000946?page=170) [74](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) Nie wszyscy mieszkali przy wiejskiej ulicy. Mapa z pomiaru w 1874 roku pokazuje w polach wokół Uniechowa mnóstwo samotnych zagród. [27](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._nnvmklZ_BN_Sygn.ZZK_S-4_547.jpg)
 
 ![Wieś i samotne zagrody](assets/kdr160.webp)
 
@@ -321,7 +321,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | Rok | Osoby | Co policzono |
 |---|---|---|
 | 1821 | 286 | Wieś 268, majątek 18. [18](https://www.digitale-sammlungen.de/de/view/bsb10000946?page=170) |
-| 1868 | 689 | Wieś i majątek razem. W druku ich wiersze są najpewniej zamienione. [25](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n217/mode/1up) |
+| przed 1867 | 689 | Wieś i majątek razem. W druku ich wiersze są najpewniej zamienione. Druk z 1868 roku. [25](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n217/mode/1up) |
+| 1867 | 746 | Wieś 653, majątek 93. [74](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
+| 1871 | 792 | 82 domy. Wieś 676, z leśniczówką Schönwerder, majątek 116. 540 ewangelików, 240 katolików, 12 Żydów. [74](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1885 | 722 | 81 domów. 440 ewangelików, 270 katolików, 12 Żydów. [31](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) |
 | 1895 | 768 | 86 domów. [34](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) |
 | 1905 | 793 | 93 domy. [39](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) |
@@ -386,7 +388,7 @@ W niemieckich wykazach szukaj zestawu *Heinrichswalde, Kreis Schlochau*. Uważa
 
 W 1910 roku urząd stanu cywilnego i parafia ewangelicka były w Barkowie. Katolicy mieli parafię na miejscu. [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) Należały do niej także Cierznie i inne okoliczne wsie. [14](https://www.digitale-sammlungen.de/de/view/bsb10014310?page=386) W tym samym spisie zapisano do niej katolików z [Bińcza](https://adamzorib.github.io/bincze/), [Biernatki](https://adamzorib.github.io/biernatka/), [Krzemieniewa](https://adamzorib.github.io/krzemieniewo/) i [Sierpowa](https://adamzorib.github.io/sierpowo/). [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [74](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [75](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -697,7 +699,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 73. [R. Drozd, artykuł o ludności ukraińskiej, Słupskie Studia Historyczne 5, 1997](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) · PL  
    S. 236–238, tabela 1, za sprawozdaniem starostwa w Człuchowie: Uniechów: 114 rodzin polskich i 52 ukraińskie. — Odczyt ze skanu · XII 2026
 
-74. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+74. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) · DE  
+   S. 484–485, nr 40, i s. 488–489, nr 127 „Heinrichswalde”: część królewska 676 osób, szlachecka 116, razem 82 domy; w 1867 roku 653 i 93 osoby. Część szlachecka stoi na obrazie 502. — Odczyt ze skanu · XII 2026
+
+75. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
