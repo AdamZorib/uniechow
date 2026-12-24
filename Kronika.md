@@ -22,7 +22,7 @@ Przywilej komtura Ludolfa Hakego i zdanie o wspólnym jeziorze, druk z 1921 
 
 ### Jezioro dla wszystkich
 
-Jest tam też zdanie, które brzmi jak dzisiejsze. Jezioro za wsią ma być wspólne dla wszystkich mieszkańców. Nikt nie może drugiemu przeszkadzać w łowieniu ryb. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Za to zboże trzeba było mleć w cudzym młynie, w wiatraku w Strzeczonie. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Jest tam też zdanie, które brzmi jak dzisiejsze. Jezioro za wsią ma być wspólne dla wszystkich mieszkańców. Nikt nie może drugiemu przeszkadzać w łowieniu ryb. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Za to zboże trzeba było mleć w cudzym młynie, w Strzeczonie. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ### Skarga Mertyna
 
@@ -382,7 +382,7 @@ W 1877 roku chora kobieta jechała tu z Cierzni po sakramenty, bo Uniechów n
 
 ### Strzeczona (Stretzin)
 
-Mieszkańcy Uniechowa musieli mleć zboże w tutejszym wiatraku. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Mieszkańcy Uniechowa musieli mleć zboże w tutejszym młynie. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ### Cierznie (Peterswalde)
 
