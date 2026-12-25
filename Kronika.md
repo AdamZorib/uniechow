@@ -50,7 +50,7 @@ Według późniejszego opracowania w 1612 roku chłopi z Uniechowa i czterec
 
 ### Dzwon z 1636 roku
 
-Na większym dzwonie odlano łacińskie zdanie „Słowo Pana trwa na wieki”, a pod nim trzy nazwiska: Jacob Schmit, Georgius Schmit i Andreas Hoppe. Byli to sołtys, radny i karczmarz. [11](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) Schmitowie i Hoppowie płacili tu podatek już w 1570 roku. [8](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n241/mode/1up) To najpewniej te same rodziny. Mniejszy dzwon był jeszcze starszy, z piętnastego wieku. Co się stało z oboma, nie wiemy.
+Na większym dzwonie odlano łacińskie zdanie „Słowo Pana trwa na wieki”, a pod nim trzy nazwiska: Jacob Schmit, Georgius Schmit i Andreas Hoppe. Byli to sołtys, radny i karczmarz. [11](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) Schmitowie i Hoppowie płacili tu podatek już w 1570 roku. [8](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n241/mode/1up) To najpewniej te same rodziny. Mniejszy dzwon był jeszcze starszy. Konserwator zapisał w 1887 roku, że jest z piętnastego wieku. [11](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) Książka z 1938 roku wymienia jednak w Uniechowie dzwon z 1524 roku z napisem po dolnoniemiecku: „help svntte anna syllef drvdde”. To prośba o pomoc do świętej Anny, przedstawianej z Marią i Jezusem. [81](https://polona.pl/preview/d8f149d5-cb39-4520-860b-a1205d5c8030) Pewnie chodzi o ten sam dzwon. Co się stało z oboma, nie wiemy.
 
 ![Trzy nazwiska na dzwonie](assets/dzwon1636.webp)
 
@@ -744,6 +744,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 80. [Francuski wykaz jeńców Stalagu II B, archiwum w Caen](http://stalag2b.free.fr/KO5caen%20063.jpg) · FR  
    S. 3: okręgi („Bezirk”), stan na koniec września 1944 roku: Heinrichswalde 60. Skan na stronie rodzin jeńców; ten sam wynik w drugim zestawieniu. — Odczyt ze skanu · XII 2026
+
+81. [Das Bauernhaus der nördlichen Grenzmark, 1938](https://polona.pl/preview/d8f149d5-cb39-4520-860b-a1205d5c8030) · DE  
+   S. 5: napisy na dzwonach w powiecie człuchowskim, między innymi „in Heinrichswalde 1524”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
