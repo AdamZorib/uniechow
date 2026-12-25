@@ -14,7 +14,7 @@ Ludzie bywali tu na długo przed wsią. W ziemi znaleziono krzemienną siekierk
 
 Najstarszy dokument wsi nie ma daty. Wydawca umieścił go około 1350 roku. Komtur człuchowski Ludolf Hake wyjaśnił w nim, skąd wzięły się warunki. Nie ustalił ich „z własnej woli”. Obiecał je jego poprzednik, Jan z Barkowa, ale zmarł, zanim wystawił pismo. Co dokładnie obiecał, opowiedzieli zakonnicy i „inni zacni ludzie”. Hake zapisał wszystko tak, jak mu powtórzyli. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-Wieś była ogromna. Dostała 114 [włók](https://adamzorib.github.io/czarne/slownik.html#wloka), z czego dwadzieścia sołtys Henning, a cztery ksiądz. Chłopi mieli oddawać żyto, jęczmień, owies i kury, a do tego przepracować trzy dni przy sianie. Sołtys i ksiądz mogli łowić ryby także w stawie młyna w [Strzeczonie](https://adamzorib.github.io/strzeczona/). Młyn już więc tam stał. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 1 lutego 1366 roku komtur Henryk von Thaba odnowił przywilej. To pierwsza pewna data w dziejach Uniechowa. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Wieś była ogromna. Dostała 114 [włók](https://adamzorib.github.io/czarne/slownik.html#wloka), z czego dwadzieścia sołtys Henning, a cztery ksiądz. Chłopi mieli oddawać żyto, jęczmień, owies i kury, a do tego przepracować trzy dni przy sianie. Sołtys i ksiądz mogli łowić ryby także w stawie młyna w Strzeczonie. Młyn już więc tam stał. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 1 lutego 1366 roku komtur Henryk von Thaba odnowił przywilej. To pierwsza pewna data w dziejach Uniechowa. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ![„Nie z własnej woli”](assets/przywilej1350.webp)
 
@@ -184,6 +184,10 @@ Syn nauczyciela, Johannes Remer, urodził się w Uniechowie 18 maja 1879 roku.
 
 Zimą 1876/77 parafia była „osierocona”. Rząd pruski walczył wtedy z Kościołem katolickim i zakazywał księżom zastępstw. Stara, ciężko chora kobieta z Cierzni kazała się zawieźć wozem po sakramenty aż do [Chrząstowa](https://adamzorib.github.io/chrzastowo/). Zapytano ją, po co się tak męczy. Odpowiedziała, że bez sakramentów umrzeć nie może. A księdza do siebie nie wezwie, bo zostałby za to ukarany. Pisano o tym w Bawarii. [30](https://www.digitale-sammlungen.de/de/view/bsb11351371?page=21)
 
+### Bitwa za wsią
+
+11 września 1891 roku za Uniechowem były wojskowe manewry. Ćwiczyły piechota, artyleria i ułani, czyli konni z lancami. Następnego dnia o świcie pułk miał iść do [Dębnicy](https://adamzorib.github.io/debnica/). [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_214_245786/page/n1)
+
 ### Pożar i piorun
 
 W 1894 roku drewniany kościół spłonął, ale wieża ocalała. Wiemy o tym tylko z gazety z 2010 roku. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82603) Rok później do starej wieży dobudowano nową ceglaną nawę. [56](https://polona.pl/preview/d8b1be25-ff1b-44ed-ab09-9727f5fb5e60) We wrześniu 1899 roku w wieżę uderzył piorun. Tym razem obyło się bez ognia, choć szkoda była spora. [35](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_215_259460)
@@ -191,6 +195,14 @@ W 1894 roku drewniany kościół spłonął, ale wieża ocalała. Wiemy o tym
 ### Dwaj z czternastu
 
 Latem 1895 roku komisja objechała powiat i oceniła czternaście gospodarstw. Dwa z nich były w Uniechowie, u Remera i u Mielkego. Nagród nie zdobyli, ale każdy miał dostać od dwudziestu do trzydziestu marek na porządną gnojownię. Komisja martwiła się, że gnojówka spływa z podwórzy, a potem gospodarze za tysiące marek kupują nawozy. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9)
+
+### Telefon na poczcie
+
+Telegraf działał we wsi od 1886 roku. [32](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=561) W 1898 roku z poczty w Uniechowie można już było także zadzwonić, na przykład do Debrzna albo Człuchowa. Trzy minuty kosztowały 25 fenigów. Drugie tyle płaciło się za to, że ktoś poszedł po rozmówcę i przyprowadził go do aparatu. [97](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
+
+### Dwie koleje na papierze
+
+W 1898 roku w Uniechowie miały się spotkać dwie małe koleje. Jedna miała iść z Człuchowa przez [Barkowo](https://adamzorib.github.io/barkowo/) i Uniechów do [Lędyczka](https://adamzorib.github.io/ledyczek/) i dalej do Jastrowia. Druga miała się tu zaczynać i prowadzić przez [Strzeczonę](https://adamzorib.github.io/strzeczona/) i [Debrzno](https://adamzorib.github.io/debrzno/) do Lipki. Drugą minister już zatwierdził. Pierwszą też, ale wtedy miała się kończyć w Okonku. Kiedy zmieniono cel na Jastrowie, trzeba było prosić o zgodę jeszcze raz. [98](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302/page/n4) Nic z tego nie wyszło. Na mapie z 1935 roku torów przy wsi nie ma. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
 
 ### Koń z daleka
 
@@ -240,7 +252,7 @@ Dlaczego właśnie tutaj? Jego matka Klara była z domu Hennecke. [93](https://
 
 ### Kolej, której nie było
 
-W 1925 roku gmina razem ze Skowarnkami miała 1004 mieszkańców. [45](http://web.archive.org/web/2016/http://gemeinde.heinrichswalde.kreis-schlochau.de/) W szkole uczyło się 154 dzieci, dokładnie połowa katolików i połowa ewangelików. [46](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n80/mode/1up) W 1930 roku w Berlinie złożono wniosek o budowę kolei z [Debrzna](https://adamzorib.github.io/debrzno/) przez Uniechów do [Biskupnicy](https://adamzorib.github.io/biskupnica/). [47](https://www.digitale-sammlungen.de/de/view/bsb00000126?page=954) Na mapie z 1935 roku torów przy wsi nie ma. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
+W 1925 roku gmina razem ze Skowarnkami miała 1004 mieszkańców. [45](http://web.archive.org/web/2016/http://gemeinde.heinrichswalde.kreis-schlochau.de/) W szkole uczyło się 154 dzieci, dokładnie połowa katolików i połowa ewangelików. [46](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n80/mode/1up) W 1930 roku w Berlinie złożono wniosek o budowę kolei z Debrzna przez Uniechów do [Biskupnicy](https://adamzorib.github.io/biskupnica/). [47](https://www.digitale-sammlungen.de/de/view/bsb00000126?page=954) Tej linii też nie zbudowano. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
 
 ### Doktor z zegarkiem
 
@@ -371,6 +383,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1874** — Chór traci trzy sopranistki. [29](https://www.digitale-sammlungen.de/de/view/bsb11179855?page=44)
 
 **15 XI 1886** — We wsi działa telegraf. [32](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=561)
+
+**11 IX 1891** — Wojskowe manewry za wsią. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_214_245786/page/n1)
 
 **1894–1895** — Pożar kościoła i nowa nawa. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82603) [56](https://polona.pl/preview/d8b1be25-ff1b-44ed-ab09-9727f5fb5e60)
 
@@ -876,6 +890,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 96. [„Der Gesellige”, Grudziądz, nr 229, 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9) · DE  
    Sprawozdanie z konkursu gospodarstw w powiecie człuchowskim, komisja z lipca i sierpnia 1895 — Odczyt ze skanu · XII 2026
+
+97. [„Der Gesellige”, Grudziądz, nr 229, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1) · DE  
+   Wiadomość z września 1898: telefon na wsiach, okręg człuchowski — Odczyt ze skanu · XII 2026
+
+98. [„Der Gesellige”, Grudziądz, nr 241, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_241_259302/page/n4) · DE  
+   Wiadomość z Lędyczka z 11 października: plan dwóch małych kolei — Odczyt ze skanu · XII 2026
+
+99. [„Der Gesellige”, Grudziądz, nr 214, 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_214_245786/page/n1) · DE  
+   Wiadomość z Debrzna z 11 września: manewry za wsią — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
