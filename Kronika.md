@@ -48,6 +48,12 @@ Poborca naliczył siedemdziesiąt zamieszkanych włók i trzy karczmy. Podatek 
 
 Według późniejszego opracowania w 1612 roku chłopi z Uniechowa i czterech sąsiednich wsi napadli na żołnierzy, którzy rabowali okolicę. [9](http://web.archive.org/web/2020/https://ugczluchow.pl/rys-historyczny-barkowo.html) Źródła z tamtych lat nie znaleźliśmy. Więcej o tym jest w [kronice Barkowa](https://adamzorib.github.io/barkowo/).
 
+### Zasadzka jako opowiadanie
+
+W 1936 roku kalendarz powiatu wałeckiego zrobił z zasadzki z 1612 roku opowiadanie. Żołnierze plądrują w nocy zagrody w Uniechowie. Potem sołtys z Uniechowa bije się razem z innymi przy młynie. Na końcu sąd uniewinnia chłopów. [95](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1936_300.173371465/page/n61)
+
+To literatura, nie dowód. Rozmowy i większość postaci autor najpewniej wymyślił. Pisał w czasach nazizmu i winni są u niego głównie Polacy.
+
 ### Dzwon z 1636 roku
 
 Na większym dzwonie odlano łacińskie zdanie „Słowo Pana trwa na wieki”, a pod nim trzy nazwiska: Jacob Schmit, Georgius Schmit i Andreas Hoppe. Byli to sołtys, radny i karczmarz. [11](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) Schmitowie i Hoppowie płacili tu podatek już w 1570 roku. [8](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n241/mode/1up) To najpewniej te same rodziny. Mniejszy dzwon był jeszcze starszy. Konserwator zapisał w 1887 roku, że jest z piętnastego wieku. [11](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) Książka z 1938 roku wymienia jednak w Uniechowie dzwon z 1524 roku z napisem po dolnoniemiecku: „help svntte anna syllef drvdde”. To prośba o pomoc do świętej Anny, przedstawianej z Marią i Jezusem. [81](https://polona.pl/preview/d8f149d5-cb39-4520-860b-a1205d5c8030) Pewnie chodzi o ten sam dzwon. Co się stało z oboma, nie wiemy.
@@ -99,6 +105,12 @@ W 1789 roku Uniechów był królewską wsią z katolickim kościołem. Miał 
 ![Heinrichswalde na mapie Schroettera](assets/mapa1800.webp)
 
 Wieś na skrzyżowaniu, przy niej jeziorko. [16](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
+
+### Książka z Królewca
+
+W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki jest lista tych, którzy ją zamówili. Stoi na niej „Die Dorfschule zu Heinrichswalde”, najpewniej szkoła wiejska w Uniechowie. [91](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35) To najstarszy ślad szkoły we wsi, jaki mamy.
+
+Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [91](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
 
 ### Noc z 8 na 9 lutego 1834 roku
 
@@ -210,11 +222,41 @@ Wilhelm mieszkał u gospodarza Hahlwega. Mieszkańcy chcieli urządzić mu poch
 
 „Die Presse” z Torunia, lipiec 1916 roku. [44](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_161_169796/page/n1/mode/1up)
 
+### Ostatnia droga porucznika
+
+Rudolf von Ingersleben miał być prawnikiem, jak ojciec. W czasie wojny dowodził baterią armat. Zginął 29 kwietnia 1917 roku we Francji, nad rzeką Aisne. Miał 25 lat. Pochowano go w miasteczku Asfeld. Później przewieziono go do Uniechowa. [93](https://archive.org/details/von-schoenermarck-helden-gedenkmappe-des-deutschen-adels-1921/page/n158)
+
+![Pochowany dwa razy](assets/u_ingersleben1917.webp)
+
+Wpis o poruczniku von Ingerslebenie. W czwartym wierszu: „nach Heinrichswalde, Westpr., überführt”, czyli przewieziony do Uniechowa. [93](https://archive.org/details/von-schoenermarck-helden-gedenkmappe-des-deutschen-adels-1921/page/n158)
+
+Dlaczego właśnie tutaj? Jego matka Klara była z domu Hennecke. [93](https://archive.org/details/von-schoenermarck-helden-gedenkmappe-des-deutschen-adels-1921/page/n158) Tak samo nazywał się właściciel tutejszego majątku. [44](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_161_169796/page/n1/mode/1up) Najpewniej spoczął więc u rodziny matki. Był jedynym synem. Ojciec zmarł dwa lata przed nim. [93](https://archive.org/details/von-schoenermarck-helden-gedenkmappe-des-deutschen-adels-1921/page/n158) Czy jego grób jeszcze istnieje, nie wiemy.
+
 ## 1918–1945 · Droga pełna wozów
 
 ### Kolej, której nie było
 
 W 1925 roku gmina razem ze Skowarnkami miała 1004 mieszkańców. [45](http://web.archive.org/web/2016/http://gemeinde.heinrichswalde.kreis-schlochau.de/) W szkole uczyło się 154 dzieci, dokładnie połowa katolików i połowa ewangelików. [46](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n80/mode/1up) W 1930 roku w Berlinie złożono wniosek o budowę kolei z [Debrzna](https://adamzorib.github.io/debrzno/) przez Uniechów do [Biskupnicy](https://adamzorib.github.io/biskupnica/). [47](https://www.digitale-sammlungen.de/de/view/bsb00000126?page=954) Na mapie z 1935 roku torów przy wsi nie ma. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
+
+### Doktor z zegarkiem
+
+W 1925 roku w Uniechowie leczył zwierzęta doktor Metschies. Sprawdzał nowy zastrzyk na kolkę, czyli groźny ból brzucha u koni. 25 maja koń jednego z gospodarzy nagle rzucił się na ziemię w czasie pracy w polu. Doktor zrobił zastrzyk. Koniowi masowano brzuch i trochę go przegoniono. Po godzinie zwierzę było zdrowe. [94](https://archive.org/details/dtw-35/page/n860)
+
+![Koń, który padł w polu](assets/u_konie1925.webp)
+
+Początek artykułu doktora Metschiesa z Uniechowa. [94](https://archive.org/details/dtw-35/page/n860)
+
+Dwa tygodnie później zachorował koń z powozu, kiedy jego pani była w gościach. Tym razem Metschies patrzył na zegarek. Zastrzyk zadziałał po dziewięciu minutach. Koń wrócił do domu, około sześciu kilometrów, z jeźdźcem na grzbiecie. Nie zawsze się udawało. Pewien właściciel sam podawał klaczy lekarstwo łyżką, a po doktora posłał dopiero po sześciu godzinach. Było za późno. Metschies opisał dziewiętnaście takich koni w piśmie dla weterynarzy. [94](https://archive.org/details/dtw-35/page/n860)
+
+### Brzozy przy murze
+
+Kalendarz powiatu wałeckiego na 1930 rok wydrukował wiersz „Cztery groby w Zaduszki”. Napisał go Gregor Remer. Uniechów był jego rodzinną wsią, ale on mieszkał już daleko, pod Düsseldorfem. [92](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1930_300.169168254/page/n33) Pochodził najpewniej z rodziny nauczyciela Remera, tego od chóru.
+
+Wspominał tutejszy cmentarz. „W jasnych rzędach przy murze stoją brzozy potargane przez burze”, zaczynał. Dalej są ciemne jodły, białe i czerwone astry, ostatnie róże. Leżą tam jego rodzice, a obok nich dwaj bracia. Jeden z nich, jeszcze młody, „właśnie chciał podnieść kotwicę życia” i nigdy nie wypłynął z portu. Dzieci było dużo i rozjechały się po świecie. Światełka w Zaduszki miały powiedzieć zmarłym, że ktoś daleko o nich pamięta. [92](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1930_300.169168254/page/n33)
+
+![Cztery groby w Zaduszki](assets/u_remer1930p.webp)
+
+Pierwsza zwrotka wiersza Gregora Remera, wydrukowana w kalendarzu na 1930 rok. [92](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1930_300.169168254/page/n33)
 
 ### Sześćdziesięciu jeńców
 
@@ -310,6 +352,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **29 IV 1817** — Ucieczka czeladnika piekarskiego z transportu. [17](https://www.digitale-sammlungen.de/de/view/bsb10001613?page=256)
 
+**1823** — Szkoła w Uniechowie zamawia kronikę wydaną w Królewcu. [91](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35)
+
 **8/9 II 1834** — Kradzież w kościele. [19](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=93)
 
 **8 I 1844** — Ogłoszenie fabryki maszyn Ernsta Sauera. [21](https://www.digitale-sammlungen.de/de/view/bsb10694676?page=93)
@@ -334,7 +378,11 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **9 VII 1916** — Pożar u Henneckego. [44](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_161_169796/page/n1/mode/1up)
 
+**29 IV 1917** — Ginie porucznik von Ingersleben, później pochowany w Uniechowie. [93](https://archive.org/details/von-schoenermarck-helden-gedenkmappe-des-deutschen-adels-1921/page/n158)
+
 **1 V 1927** — 154 uczniów w jednej szkole. [46](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n80/mode/1up)
+
+**1930** — Wiersz o cmentarzu w Uniechowie. [92](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1930_300.169168254/page/n33)
 
 **IX 1944** — 60 francuskich jeńców w okręgu Uniechów. [80](http://stalag2b.free.fr/KO5caen%20063.jpg)
 
@@ -422,6 +470,12 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Johann Schöneberg** — karczmarz przez trzydzieści lat
 
 **Salli Hirsch** — maturzysta z 1904 roku
+
+**Rudolf von Ingersleben** — porucznik, poległ w 1917 roku
+
+**dr Metschies** — weterynarz, 1925 rok
+
+**Gregor Remer** — autor wiersza z 1930 roku
 
 **Hahlweg** — gospodarz, u którego mieszkał następca tronu
 
@@ -800,6 +854,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 90. [Verhandlungen des Hauses der Abgeordneten, II. Session 1875, druk nr 246, s. 4](https://www.digitale-sammlungen.de/de/view/bsb11309219?page=844) · DE  
    Sprawozdanie o wyborach z 1873 roku w powiatach chojnickim i człuchowskim. W Heinrichswalde nie ogłoszono, że lista wyborców jest wyłożona. — Odczyt ze skanu · XII 2026
+
+91. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35) · DE  
+   S. XXIX: „Die Dorfschule zu Heinrichswalde”. — Odczyt ze skanu · XII 2026
+
+92. [„Heimat-Kalender für den Kreis Dt. Krone 1930”, s. 4](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1930_300.169168254/page/n33) · DE  
+   Wiersz Gregora Remera „Vier Allerseelengräber” o cmentarzu w rodzinnym Uniechowie. — Odczyt ze skanu · XII 2026
+
+93. [Alexis von Schoenermarck, Helden-Gedenkmappe des deutschen Adels, 1921, s. 143](https://archive.org/details/von-schoenermarck-helden-gedenkmappe-des-deutschen-adels-1921/page/n158) · DE  
+   Porucznik Rudolf von Ingersleben, syn Klary z domu Hennecke. Zginął w 1917 roku we Francji, przewieziono go do Uniechowa. — Odczyt ze skanu · XII 2026
+
+94. [„Deutsche Tierärztliche Wochenschrift”, nr 44, 31 października 1925, s. 725–726](https://archive.org/details/dtw-35/page/n860) · DE  
+   Dr Metschies z Uniechowa opisuje leczenie dziewiętnastu koni z kolką. — Odczyt ze skanu · XII 2026
+
+95. [Bruno Giersche, Die letzte Hilfe, „Heimatkalender für den Kreis Dt. Krone 1936”, od s. 60](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1936_300.173371465/page/n61) · DE  
+   Opowiadanie o zasadzce z 1612 roku. Literatura z czasów nazizmu, nie dowód. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
