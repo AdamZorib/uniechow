@@ -26,7 +26,7 @@ Jest tam też zdanie, które brzmi jak dzisiejsze. Jezioro za wsią ma być wsp�
 
 ### Skarga Mertyna
 
-1 czerwca 1445 roku do wielkiego mistrza Konrada von Erlichshausena przyszedł w Człuchowie sołtys Mertyn. Skarżył się „ze smutkiem w sercu”. Jego dziadek Clauke oddał kiedyś zakonowi całą wieś Remmen, czterdzieści włók, a w zamian dostał dwanaście włók w Uniechowie. Ojciec Mertyna miał na to dokument, ale w czasie ostatnich wojen pismo spłonęło. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+1 czerwca 1445 roku do wielkiego mistrza Konrada von Erlichshausena przyszedł w [Człuchowie](https://adamzorib.github.io/czluchow/) sołtys Mertyn. Skarżył się „ze smutkiem w sercu”. Jego dziadek Clauke oddał kiedyś zakonowi całą wieś Remmen, czterdzieści włók, a w zamian dostał dwanaście włók w Uniechowie. Ojciec Mertyna miał na to dokument, ale w czasie ostatnich wojen pismo spłonęło. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 Wielki mistrz uwierzył i wystawił nowe. Mertyn miał za to stawać na wojnę konno i w zbroi. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Nazwa Remmen przetrwała koło [Sierpowa](https://adamzorib.github.io/sierpowo/). Nosiła ją tam jeszcze w dziewiętnastym wieku leśniczówka. To najpewniej ślad tamtej wsi.
 
