@@ -100,7 +100,7 @@ Fot. Gdaniec, Wikimedia Commons, CC BY 3.0. [71](https://commons.wikimedia.org/w
 
 ### 33 domy z paleniskiem
 
-W 1789 roku Uniechów był królewską wsią z katolickim kościołem. Miał 33 dymy, czyli domy z paleniskiem. [15](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=223) Wielką drogą prowadzono też więźniów. Pod wsią uciekł strażnikom 29 kwietnia 1817 roku czeladnik piekarski Christian Brehm. [17](https://www.digitale-sammlungen.de/de/view/bsb10001613?page=256) Latem 1839 roku urząd wydzierżawił owoce z drzew rosnących przy szosie do [Barkowa](https://adamzorib.github.io/barkowo/). [20](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=449)
+W 1789 roku Uniechów był królewską wsią z katolickim kościołem. Miał 33 dymy, czyli domy z paleniskiem. [15](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=223) Wielką drogą prowadzono też więźniów. Pod wsią uciekł 29 kwietnia 1817 roku czeladnik piekarski Christian Brehm. Miał 28 lat i był podejrzany o kradzież. Prowadzono go z Grudziądza do Czarnego. Szukano blondyna w niebieskim surducie, ale nagrody za niego nie wyznaczono. [17](https://www.digitale-sammlungen.de/de/view/bsb10001613?page=256) Latem 1839 roku urząd wydzierżawił owoce z drzew rosnących przy szosie do [Barkowa](https://adamzorib.github.io/barkowo/). [20](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=449)
 
 ![Heinrichswalde na mapie Schroettera](assets/mapa1800.webp)
 
