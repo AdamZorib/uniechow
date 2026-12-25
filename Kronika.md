@@ -192,7 +192,7 @@ Wilhelm mieszkał u gospodarza Hahlwega. Mieszkańcy chcieli urządzić mu poch
 
 ### Kolej, której nie było
 
-W 1925 roku gmina razem ze Skowarnkami miała 1004 mieszkańców. [45](http://web.archive.org/web/2016/http://gemeinde.heinrichswalde.kreis-schlochau.de/) W szkole uczyło się 154 dzieci, dokładnie połowa katolików i połowa ewangelików. [46](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n80/mode/1up) W 1930 roku w Berlinie złożono wniosek o budowę kolei z Debrzna przez Uniechów do [Biskupnicy](https://adamzorib.github.io/biskupnica/). [47](https://www.digitale-sammlungen.de/de/view/bsb00000126?page=954) Na mapie z 1935 roku torów przy wsi nie ma. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
+W 1925 roku gmina razem ze Skowarnkami miała 1004 mieszkańców. [45](http://web.archive.org/web/2016/http://gemeinde.heinrichswalde.kreis-schlochau.de/) W szkole uczyło się 154 dzieci, dokładnie połowa katolików i połowa ewangelików. [46](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n80/mode/1up) W 1930 roku w Berlinie złożono wniosek o budowę kolei z [Debrzna](https://adamzorib.github.io/debrzno/) przez Uniechów do [Biskupnicy](https://adamzorib.github.io/biskupnica/). [47](https://www.digitale-sammlungen.de/de/view/bsb00000126?page=954) Na mapie z 1935 roku torów przy wsi nie ma. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
 
 ### Sześćdziesięciu jeńców
 
