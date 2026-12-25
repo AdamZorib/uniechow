@@ -188,6 +188,10 @@ Zimą 1876/77 parafia była „osierocona”. Rząd pruski walczył wtedy z Ko�
 
 W 1894 roku drewniany kościół spłonął, ale wieża ocalała. Wiemy o tym tylko z gazety z 2010 roku. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82603) Rok później do starej wieży dobudowano nową ceglaną nawę. [56](https://polona.pl/preview/d8b1be25-ff1b-44ed-ab09-9727f5fb5e60) We wrześniu 1899 roku w wieżę uderzył piorun. Tym razem obyło się bez ognia, choć szkoda była spora. [35](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_215_259460)
 
+### Dwaj z czternastu
+
+Latem 1895 roku komisja objechała powiat i oceniła czternaście gospodarstw. Dwa z nich były w Uniechowie, u Remera i u Mielkego. Nagród nie zdobyli, ale każdy miał dostać od dwudziestu do trzydziestu marek na porządną gnojownię. Komisja martwiła się, że gnojówka spływa z podwórzy, a potem gospodarze za tysiące marek kupują nawozy. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9)
+
 ### Koń z daleka
 
 W nocy na 9 października, najpewniej 1899 roku, robotnik Paul Wolf ukradł swojemu gospodarzowi konia. Było to pod Sztumem, za Wisłą. Koń był wart ponad 400 marek. Wolf ujechał na nim ponad sto kilometrów i dopiero w Uniechowie go złapano. Żandarmom podał fałszywe nazwisko. Miał za sobą 21 wyroków. Dostał następne pięć lat i trzy miesiące. [36](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_057_260156)
@@ -869,6 +873,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 95. [Bruno Giersche, Die letzte Hilfe, „Heimatkalender für den Kreis Dt. Krone 1936”, od s. 60](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1936_300.173371465/page/n61) · DE  
    Opowiadanie o zasadzce z 1612 roku. Literatura z czasów nazizmu, nie dowód. — Odczyt ze skanu · XII 2026
+
+96. [„Der Gesellige”, Grudziądz, nr 229, 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9) · DE  
+   Sprawozdanie z konkursu gospodarstw w powiecie człuchowskim, komisja z lipca i sierpnia 1895 — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
