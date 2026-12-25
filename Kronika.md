@@ -146,6 +146,18 @@ Zarząd szkoły poskarżył się ministrowi, a potem pruskiemu parlamentowi. Wt
 
 Oświadczenie Bracka i Schmidta w druku pruskiej Izby Posłów. [26](https://www.digitale-sammlungen.de/de/view/bsb11022516?page=476)
 
+### Lista, której nie ogłoszono
+
+Przed wyborami do pruskiego sejmu w 1873 roku każda wieś musiała wyłożyć listę wyborców i ogłosić, że można ją sprawdzić. W Uniechowie sołtys Korn i gospodarz Wiese podpisali, że tak się stało. Po wyborach ktoś poskarżył się, że niczego nie ogłoszono. Dziesięciu ludzi pominięto na liście i nie mogli się o to upomnieć. [90](https://www.digitale-sammlungen.de/de/view/bsb11309219?page=844)
+
+Skarga trafiła do Berlina i zaczęto pytać świadków. Hoppe, służący gromadzki, powiedział, że niczego we wsi nie ogłaszał. Nauczyciel Laude twierdził, że mu to zlecił. Hoppe zaprzeczył. A sołtys i Wiese przyznali, że podpisali pod listą to, co ułożył nauczyciel. Czy naprawdę coś ogłoszono, sami nie wiedzieli. [90](https://www.digitale-sammlungen.de/de/view/bsb11309219?page=844)
+
+![Kto komu kazał](assets/lista-1875.webp)
+
+Sprawozdanie komisji sejmowej. Rozstrzelonym drukiem nazwiska: Hartwig, Korn, Wiese, nauczyciel Laude i służący gromadzki Hoppe. [90](https://www.digitale-sammlungen.de/de/view/bsb11309219?page=844)
+
+Komisja sejmowa uznała skargę za „w pełni uzasadnioną”. [90](https://www.digitale-sammlungen.de/de/view/bsb11309219?page=844) 23 kwietnia 1875 roku sejm unieważnił wybór elektora Streitza, którego dotyczyła, i zażądał nowych wyborów. [89](https://www.digitale-sammlungen.de/de/view/bsb11309225?page=22) Z podpisami był tu już kłopot niecałe dwa lata wcześniej. Dwaj inni mieszkańcy podpisali petycję w sprawie szkoły, której nikt im nie przeczytał.
+
 ### Kryzys w chórze
 
 Katolicki chór prowadził nauczyciel Lorenz Remer. W 1873 roku śpiewało osiemnaście osób, wiele z nich pracowało na służbie. Za nuty i światło Remer płacił z własnej kieszeni. [28](https://www.digitale-sammlungen.de/de/view/bsb11034526?page=56) A służba często zmieniała miejsce. Rok później Remer pisał o kryzysie, jakich było już wiele. „Trzy najlepsze sopranistki się wyprowadziły”. Odeszli też trzej chłopcy śpiewający altem. On sam chorował na gardło. Mimo to pojechał w czerwcu na zjazd chórów do Pelplina. [29](https://www.digitale-sammlungen.de/de/view/bsb11179855?page=44)
@@ -306,6 +318,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **27 II 1872** — Brack i Schmidt odwołują podpisy. [26](https://www.digitale-sammlungen.de/de/view/bsb11022516?page=476)
 
+**28 X 1873** — Wybory bez ogłoszonej listy wyborców. [90](https://www.digitale-sammlungen.de/de/view/bsb11309219?page=844)
+
 **1874** — Chór traci trzy sopranistki. [29](https://www.digitale-sammlungen.de/de/view/bsb11179855?page=44)
 
 **15 XI 1886** — We wsi działa telegraf. [32](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=561)
@@ -398,6 +412,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Franz Schwanz, Gottfried Pinski** — ratownik i uratowany, 1847 rok
 
 **Brack i Schmidt** — przełożeni szkoły w 1872 roku
+
+**Korn, Wiese, Laude i Hoppe** — sołtys, gospodarz, nauczyciel i służący gromadzki w 1873 roku
 
 **Lorenz Remer** — nauczyciel, organista i dyrygent
 
@@ -778,6 +794,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 88. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1904](https://archive.org/details/kpbc.umk.pl.589_konitz_konigliches_1904_001_211685/page/n19) · DE  
    S. 20: maturzyści, 24 września 1903 i 16 marca 1904. — Odczyt ze skanu · XII 2026
+
+89. [Uebersicht über die Geschäftsthätigkeit des Preußischen Hauses der Abgeordneten, II. Session 1875](https://www.digitale-sammlungen.de/de/view/bsb11309225?page=22) · DE  
+   S. 12–13 i 50 oraz wykaz mówców, s. 34: 23 IV 1875 sejm unieważnił wybór elektorów Badtkego z Peterswalde i Streitza z Heinrichswalde i zażądał nowych wyborów. — Odczyt ze skanu · XII 2026
+
+90. [Verhandlungen des Hauses der Abgeordneten, II. Session 1875, druk nr 246, s. 4](https://www.digitale-sammlungen.de/de/view/bsb11309219?page=844) · DE  
+   Sprawozdanie o wyborach z 1873 roku w powiatach chojnickim i człuchowskim. W Heinrichswalde nie ogłoszono, że lista wyborców jest wyłożona. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
