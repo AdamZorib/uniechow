@@ -50,7 +50,7 @@ Według późniejszego opracowania w 1612 roku chłopi z Uniechowa i czterec
 
 ### Zasadzka jako opowiadanie
 
-W 1936 roku kalendarz powiatu wałeckiego zrobił z zasadzki z 1612 roku opowiadanie. Żołnierze plądrują w nocy zagrody w Uniechowie. Potem sołtys z Uniechowa bije się razem z innymi przy młynie. Na końcu sąd uniewinnia chłopów. [95](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1936_300.173371465/page/n61)
+Kalendarz powiatu wałeckiego na 1936 rok zrobił z zasadzki z 1612 roku opowiadanie. Żołnierze plądrują w nocy zagrody w Uniechowie. Potem sołtys z Uniechowa bije się razem z innymi przy młynie. Na końcu sąd uniewinnia chłopów. [95](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1936_300.173371465/page/n61)
 
 To literatura, nie dowód. Rozmowy i większość postaci autor najpewniej wymyślił. Pisał w czasach nazizmu i winni są u niego głównie Polacy.
 
@@ -240,7 +240,7 @@ W 1925 roku gmina razem ze Skowarnkami miała 1004 mieszkańców. [45](http://
 
 ### Doktor z zegarkiem
 
-W 1925 roku w Uniechowie leczył zwierzęta doktor Metschies. Sprawdzał nowy zastrzyk na kolkę, czyli groźny ból brzucha u koni. 25 maja koń jednego z gospodarzy nagle rzucił się na ziemię w czasie pracy w polu. Doktor zrobił zastrzyk. Koniowi masowano brzuch i trochę go przegoniono. Po godzinie zwierzę było zdrowe. [94](https://archive.org/details/dtw-35/page/n860)
+W 1925 roku w Uniechowie leczył zwierzęta doktor Metschies. Sprawdzał nowy zastrzyk na kolkę, czyli groźny ból brzucha u koni. 25 maja koń jednego z właścicieli ziemskich nagle rzucił się na ziemię w czasie pracy w polu. Doktor zrobił zastrzyk. Koniowi masowano brzuch i trochę go przegoniono. Po godzinie zwierzę było zdrowe. [94](https://archive.org/details/dtw-35/page/n860)
 
 ![Koń, który padł w polu](assets/u_konie1925.webp)
 
