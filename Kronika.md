@@ -122,6 +122,10 @@ Ernst Sauer był kowalem i sam nauczył się budować organy. Taką samą fabry
 
 15 sierpnia 1847 roku parobek Gottfried Pinski poszedł się kąpać i zaczął tonąć. Uratował go wiejski chłopak, Franz Schwanz, choć sam ryzykował życie. Urząd wydrukował mu za to pochwałę. [24](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=738)
 
+### Profesor teologii
+
+Dwóch chłopaków z Uniechowa zdało maturę w Chojnicach, Michael Flatau w 1854, a Andreas Templin w 1857 roku. Obaj wybrali naukę na księdza w Pelplinie. Michael był potem profesorem teologii, a w 1866 roku proboszczem. [82](https://archive.org/details/kpbc.umk.pl.549_konitz_jahresberichtuber_1854_001_212523/page/n41) [83](https://archive.org/details/kpbc.umk.pl.551_konitz_jahresberichtuber_1857_001_212525/page/n38) [84](https://archive.org/details/kpbc.umk.pl.560_konitz_jahresberichtuber_1866_001_213442/page/n32)
+
 ### Wieś i samotne zagrody
 
 W 1821 roku wieś i majątek miały razem 286 mieszkańców. W grudniu 1867 roku było ich już 746, a cztery lata później 792. [18](https://www.digitale-sammlungen.de/de/view/bsb10000946?page=170) [74](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) Nie wszyscy mieszkali przy wiejskiej ulicy. Mapa z pomiaru w 1874 roku pokazuje w polach wokół Uniechowa mnóstwo samotnych zagród. [27](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._nnvmklZ_BN_Sygn.ZZK_S-4_547.jpg)
@@ -150,6 +154,8 @@ Katolicki chór prowadził nauczyciel Lorenz Remer. W 1873 roku śpiewało osi
 
 Sprawozdanie organisty Remera w piśmie o muzyce kościelnej. [29](https://www.digitale-sammlungen.de/de/view/bsb11179855?page=44)
 
+Syn nauczyciela, Johannes Remer, urodził się w Uniechowie 18 maja 1879 roku. W 1898 roku zdał maturę w Chojnicach i wybrał teologię. [85](https://archive.org/details/kpbc.umk.pl.584_konitz_konigliches_1898_001_211624/page/n12)
+
 ### Parafia bez księdza
 
 Zimą 1876/77 parafia była „osierocona”. Rząd pruski walczył wtedy z Kościołem katolickim i zakazywał księżom zastępstw. Stara, ciężko chora kobieta z Cierzni kazała się zawieźć wozem po sakramenty aż do [Chrząstowa](https://adamzorib.github.io/chrzastowo/). Zapytano ją, po co się tak męczy. Odpowiedziała, że bez sakramentów umrzeć nie może. A księdza do siebie nie wezwie, bo zostałby za to ukarany. Pisano o tym w Bawarii. [30](https://www.digitale-sammlungen.de/de/view/bsb11351371?page=21)
@@ -169,6 +175,10 @@ W 1900 roku Johann Schöneberg sprzedawał karczmę, którą prowadził trzydz
 ![Cztery telefony](assets/telefony1914.webp)
 
 Hahlweg, Hennecke, Lewy i Sauer w spisie centrali w Cierzniach. [43](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n227/mode/1up)
+
+### Profesor, sędzia, prawnik
+
+Paul Richert, syn właściciela majątku, urodził się w Uniechowie w 1858 roku. W 1907 roku był profesorem w jednej ze szkół średnich Berlina. [86](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n47) Ernst Hahlweg, urodzony tu w 1874 roku, był wtedy sędzią w Pölitz, dzisiejszych Policach. [87](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n59) Salliego Hirscha, syna kupca, zwolniono w 1904 roku z egzaminu ustnego. Jego ojciec już wtedy nie żył. [88](https://archive.org/details/kpbc.umk.pl.589_konitz_konigliches_1904_001_211685/page/n19)
 
 ### Gość u Hahlwega
 
@@ -747,6 +757,27 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 81. [Das Bauernhaus der nördlichen Grenzmark, 1938](https://polona.pl/preview/d8f149d5-cb39-4520-860b-a1205d5c8030) · DE  
    S. 5: napisy na dzwonach w powiecie człuchowskim, między innymi „in Heinrichswalde 1524”. — Odczyt ze skanu · XII 2026
+
+82. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1854](https://archive.org/details/kpbc.umk.pl.549_konitz_jahresberichtuber_1854_001_212523/page/n41) · DE  
+   S. 18: maturzyści, 15 marca oraz 24 i 25 lipca 1854. — Odczyt ze skanu · XII 2026
+
+83. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1857](https://archive.org/details/kpbc.umk.pl.551_konitz_jahresberichtuber_1857_001_212525/page/n38) · DE  
+   S. 19: maturzyści z 1857 roku. — Odczyt ze skanu · XII 2026
+
+84. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1866](https://archive.org/details/kpbc.umk.pl.560_konitz_jahresberichtuber_1866_001_213442/page/n32) · DE  
+   S. 33: spis dawnych maturzystów z zawodami. — Odczyt ze skanu · XII 2026
+
+85. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1898](https://archive.org/details/kpbc.umk.pl.584_konitz_konigliches_1898_001_211624/page/n12) · DE  
+   S. 13: maturzyści, 16 września 1897 i 28 lutego 1898. — Odczyt ze skanu · XII 2026
+
+86. [Program gimnazjum w Szczecinku (Neustettin), 1907](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n47) · DE  
+   S. 46: spis maturzystów gimnazjum w Szczecinku (Th. Beyer, Verzeichnis der Abiturienten). — Odczyt ze skanu · XII 2026
+
+87. [Program gimnazjum w Szczecinku (Neustettin), 1907](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n59) · DE  
+   S. 58: spis maturzystów gimnazjum w Szczecinku (Th. Beyer, Verzeichnis der Abiturienten). — Odczyt ze skanu · XII 2026
+
+88. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1904](https://archive.org/details/kpbc.umk.pl.589_konitz_konigliches_1904_001_211685/page/n19) · DE  
+   S. 20: maturzyści, 24 września 1903 i 16 marca 1904. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
