@@ -58,17 +58,17 @@ Opis kościoła i dzwonów w spisie zabytków z 1887 roku. [11](https://polo
 
 ### Siedmiu z trzydziestu pięciu
 
-W 1664 roku, po wojnie ze Szwedami, wieś opisali urzędnicy króla. „Gburow bywało 35”, zapisali. [Gbur](https://adamzorib.github.io/czarne/slownik.html#gbur) to był bogatszy chłop. Zostało ich siedmiu, a czterech miało po pół gospodarstwa. „Insze gburstwa pusto leżą”. Dwie z trzech karczem były w ruinie. Mieszkał tu krawiec, który musiał szyć dla zamku, kiedy było trzeba. [76](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+W 1664 roku, po wojnie ze Szwedami, wieś opisali urzędnicy króla. „Gburow bywało 35”, zapisali. [Gbur](https://adamzorib.github.io/czarne/slownik.html#gbur) to był bogatszy chłop. Zostało ich siedmiu, a czterech miało po pół gospodarstwa. „Insze gburstwa pusto leżą”. Dwie z trzech karczem były w ruinie. Mieszkał tu krawiec, który musiał szyć dla zamku, kiedy było trzeba. [75](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
 ### Czyje dziesięć włók?
 
-Dziesięć włók trzymali szlachcice: Karol i Aleksander Ciecholewscy oraz Piotr Bernard Kleist. Mówili, że to ich dziedziczna ziemia. Pokazali poświadczenie z przywilejem króla Zygmunta z 1526 roku. Ludzie księżny, która trzymała starostwo, mówili co innego. Mieli stare spisy, między innymi z 1564 roku. Wynikało z nich, że ziemia jest lemańska, czyli dana za służbę wojskową. [76](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+Dziesięć włók trzymali szlachcice: Karol i Aleksander Ciecholewscy oraz Piotr Bernard Kleist. Mówili, że to ich dziedziczna ziemia. Pokazali poświadczenie z przywilejem króla Zygmunta z 1526 roku. Ludzie księżny, która trzymała starostwo, mówili co innego. Mieli stare spisy, między innymi z 1564 roku. Wynikało z nich, że ziemia jest lemańska, czyli dana za służbę wojskową. [75](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
 ![„Sprawę tę na sejm przyszły”](assets/lemani1664.webp)
 
-Spór o dziesięć włók w opisie królewskich dóbr, druk z 1938 roku. [76](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+Spór o dziesięć włók w opisie królewskich dóbr, druk z 1938 roku. [75](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
-Dawniej było tych włók dwanaście. Tyle samo dostał w 1445 roku Mertyn, właśnie za służbę konno i w zbroi. To najpewniej ta sama ziemia. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Urzędnicy nie chcieli rozstrzygać. „Sprawę tę na sejm przyszły (…) odsyłamy”, zapisali. Co postanowił sejm, nie wiemy. [76](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+Dawniej było tych włók dwanaście. Tyle samo dostał w 1445 roku Mertyn, właśnie za służbę konno i w zbroi. To najpewniej ta sama ziemia. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Urzędnicy nie chcieli rozstrzygać. „Sprawę tę na sejm przyszły (…) odsyłamy”, zapisali. Co postanowił sejm, nie wiemy. [75](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
 ### Ryby na pański stół
 
@@ -88,7 +88,7 @@ W 1741 roku stanął nowy drewniany kościół. W 1758 roku Johannes von Jun
 
 ![Wieża, która przetrwała pożar](assets/wieza.webp)
 
-Fot. Gdaniec, Wikimedia Commons, CC BY 3.0. [72](https://commons.wikimedia.org/wiki/File:Uniech%C3%B3w_ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Bart%C5%82omieja,_Aposto%C5%82a_(4).jpg)
+Fot. Gdaniec, Wikimedia Commons, CC BY 3.0. [71](https://commons.wikimedia.org/wiki/File:Uniech%C3%B3w_ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Bart%C5%82omieja,_Aposto%C5%82a_(4).jpg)
 
 ## 1772–1871 · Organmistrz, który sprzedawał młocarnie
 
@@ -124,7 +124,7 @@ Ernst Sauer był kowalem i sam nauczył się budować organy. Taką samą fabry
 
 ### Wieś i samotne zagrody
 
-W 1821 roku wieś i majątek miały razem 286 mieszkańców. W grudniu 1867 roku było ich już 746, a cztery lata później 792. [18](https://www.digitale-sammlungen.de/de/view/bsb10000946?page=170) [75](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) Nie wszyscy mieszkali przy wiejskiej ulicy. Mapa z pomiaru w 1874 roku pokazuje w polach wokół Uniechowa mnóstwo samotnych zagród. [27](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._nnvmklZ_BN_Sygn.ZZK_S-4_547.jpg)
+W 1821 roku wieś i majątek miały razem 286 mieszkańców. W grudniu 1867 roku było ich już 746, a cztery lata później 792. [18](https://www.digitale-sammlungen.de/de/view/bsb10000946?page=170) [74](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) Nie wszyscy mieszkali przy wiejskiej ulicy. Mapa z pomiaru w 1874 roku pokazuje w polach wokół Uniechowa mnóstwo samotnych zagród. [27](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._nnvmklZ_BN_Sygn.ZZK_S-4_547.jpg)
 
 ![Wieś i samotne zagrody](assets/kdr160.webp)
 
@@ -136,7 +136,7 @@ Mapa sztabowa 1∶100 000. [27](http://maps.mapywig.org/m/German_maps/series/100
 
 Jak pisał zarząd szkoły, dzieci ewangelickie i katolickie chodziły w Uniechowie do jednej szkoły. Potem, za sprawą proboszcza, je rozdzielono. Pięćdziesięcioro małych katolików dostało nowy budynek. Dziewięćdziesięcioro ewangelików zostało w starym. [26](https://www.digitale-sammlungen.de/de/view/bsb11022516?page=476)
 
-Zarząd szkoły poskarżył się ministrowi, a potem pruskiemu parlamentowi. Wtedy wyszła na jaw dziwna rzecz. Przed Bożym Narodzeniem 1871 roku dwaj przełożeni szkoły, katolik Brack i ewangelik Schmidt, na prośbę księdza „coś podpisali”. Nikt im tego nie przeczytał. Była to petycja o rozdzielenie szkoły. Obaj oświadczyli potem, że chcą szkoły wspólnej. Komisja już wcześniej poparła skargę zarządu szkoły, sześcioma głosami przeciw trzem. [26](https://www.digitale-sammlungen.de/de/view/bsb11022516?page=476) Samej decyzji nie znaleźliśmy, ale wiemy, jak się skończyło. W 1887 roku szkoła była znowu jedna. Ewangelik Wilhelm Mahlke i katolik Lorenz Remer uczyli w niej razem 170 dzieci. [77](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n90/mode/1up) W 1927 roku nadal była wspólna. [46](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n80/mode/1up)
+Zarząd szkoły poskarżył się ministrowi, a potem pruskiemu parlamentowi. Wtedy wyszła na jaw dziwna rzecz. Przed Bożym Narodzeniem 1871 roku dwaj przełożeni szkoły, katolik Brack i ewangelik Schmidt, na prośbę księdza „coś podpisali”. Nikt im tego nie przeczytał. Była to petycja o rozdzielenie szkoły. Obaj oświadczyli potem, że chcą szkoły wspólnej. Komisja już wcześniej poparła skargę zarządu szkoły, sześcioma głosami przeciw trzem. [26](https://www.digitale-sammlungen.de/de/view/bsb11022516?page=476) Samej decyzji nie znaleźliśmy, ale wiemy, jak się skończyło. W 1887 roku szkoła była znowu jedna. Ewangelik Wilhelm Mahlke i katolik Lorenz Remer uczyli w niej razem 170 dzieci. [76](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n90/mode/1up) W 1927 roku nadal była wspólna. [46](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n80/mode/1up)
 
 ![„Coś podpisali”](assets/szkola1872.webp)
 
@@ -196,11 +196,11 @@ W 1925 roku gmina razem ze Skowarnkami miała 1004 mieszkańców. [45](http://
 
 ### Sześćdziesięciu jeńców
 
-Pod koniec września 1944 roku w okręgu Uniechów było 60 francuskich jeńców. Przysłał ich [obóz w Czarnem](https://adamzorib.github.io/czarne/jency.html), Stalag II B. Okręg mógł obejmować też sąsiednie wsie. U kogo pracowali, wykaz nie podaje. [81](http://stalag2b.free.fr/KO5caen%20063.jpg)
+Pod koniec września 1944 roku w okręgu Uniechów było 60 francuskich jeńców. Przysłał ich [obóz w Czarnem](https://adamzorib.github.io/czarne/jency.html), Stalag II B. Okręg mógł obejmować też sąsiednie wsie. U kogo pracowali, wykaz nie podaje. [80](http://stalag2b.free.fr/KO5caen%20063.jpg)
 
 ### 24 lutego 1945 roku
 
-Wieś miał obsadzić batalion francuskich ochotników z dywizji SS „Charlemagne”. Szedł drogą tak rozmiękłą, że koła grzęzły po piasty. Z naprzeciwka jechali uciekinierzy. Około dziewiętnastej okazało się, że Rosjanie są już w środku. Francuzi doszli do połowy wsi, stracili wielu ludzi i w nocy się wycofali. [50](https://archive.org/details/33rd-waffen-grenadier-division) [51](https://archive.org/details/axe-allies-hs-01-des-francais-dans-la-ss) Radzieckiej strony tej nocy prawie nie znamy. Wiemy, że wieś zajęła 19. armia, a dzień później Uniechów wymieniono w wojennym komunikacie. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70796)
+Wieś miał obsadzić batalion francuskich ochotników z dywizji SS „Charlemagne”. Szedł drogą tak rozmiękłą, że koła grzęzły po piasty. Z naprzeciwka jechali uciekinierzy. Około dziewiętnastej okazało się, że Rosjanie są już w środku. Francuzi doszli do połowy wsi, stracili wielu ludzi i w nocy się wycofali. [50](https://archive.org/details/33rd-waffen-grenadier-division) [51](https://archive.org/details/axe-allies-hs-01-des-francais-dans-la-ss) Radzieckiej strony tej nocy prawie nie znamy. Wiemy, że wieś zajęła 19. armia, a dzień później Uniechów wymieniono w wojennym komunikacie. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70796)
 
 ### Tabor z Uniechowa
 
@@ -214,7 +214,7 @@ Mieszkańcy uciekali wozami. Według gazety z 1967 roku ich kolumnę stratowa�
 
 ### Sto sześćdziesiąt sześć rodzin
 
-We wrześniu 1947 roku mieszkało tu 114 rodzin polskich i 52 ukraińskie. Ukraińców wojsko wysiedliło z południowego wschodu Polski w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [74](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Dwie społeczności zamieszkały obok siebie i zostały. W 2010 roku proboszcz mówił, że grekokatolicy są związani z tutejszym kościołem, bo przez lata przyjmowali w nim sakramenty. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82603)
+We wrześniu 1947 roku mieszkało tu 114 rodzin polskich i 52 ukraińskie. Ukraińców wojsko wysiedliło z południowego wschodu Polski w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [73](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) Dwie społeczności zamieszkały obok siebie i zostały. W 2010 roku proboszcz mówił, że grekokatolicy są związani z tutejszym kościołem, bo przez lata przyjmowali w nim sakramenty. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82603)
 
 ### Ogłoszenie z 1948 roku
 
@@ -258,7 +258,7 @@ Około 1992 roku gmina Debrzno podpisała umowę o partnerstwie z niemiecką 
 
 W 2010 roku mieszkańcy opowiadali gazecie o swoich planach. Najważniejsze było jezioro w środku wsi. Miało znowu tętnić życiem, z boiskiem i aleją do spacerów. Właścicielem był wtedy Polski Związek Wędkarski. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82642) Od zdania „jezioro jest wspólne dla wszystkich” minęło ponad sześćset czterdzieści lat.
 
-W 2021 roku w Uniechowie mieszkały 264 osoby. [71](https://www.polskawliczbach.pl/wies_Uniechow)
+W 2021 roku w Uniechowie mieszkały 264 osoby. [78](https://www.polskawliczbach.pl/wies_Uniechow)
 
 ## Kalendarium
 
@@ -276,7 +276,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1636** — Dzwon z nazwiskami sołtysa, radnego i karczmarza. [11](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9)
 
-**1664** — Z trzydziestu pięciu gburów zostaje siedmiu. Spór o dziesięć włók idzie na sejm. [76](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+**1664** — Z trzydziestu pięciu gburów zostaje siedmiu. Spór o dziesięć włók idzie na sejm. [75](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
 **1696** — Jakub Sampolski może łowić na jeziorku. [12](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
@@ -312,7 +312,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 V 1927** — 154 uczniów w jednej szkole. [46](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n80/mode/1up)
 
-**IX 1944** — 60 francuskich jeńców w okręgu Uniechów. [81](http://stalag2b.free.fr/KO5caen%20063.jpg)
+**IX 1944** — 60 francuskich jeńców w okręgu Uniechów. [80](http://stalag2b.free.fr/KO5caen%20063.jpg)
 
 **24 II 1945** — Walka o wieś. [50](https://archive.org/details/33rd-waffen-grenadier-division)
 
@@ -320,7 +320,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **27 V 1947** — Urzędowa nazwa Uniechów. [54](https://archive.org/details/jbc.bj.uj.edu.pl.0008_NDIGCZAS038538_106406089)
 
-**14 IX 1947** — 114 rodzin polskich i 52 ukraińskie. [74](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+**14 IX 1947** — 114 rodzin polskich i 52 ukraińskie. [73](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
 **12 II 1948** — Ogłoszenie w sprawie Anastazji Kopackiej. [55](https://polona.pl/preview/31f129d2-2d07-428f-abcb-45283e9ef640)
 
@@ -344,18 +344,18 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 |---|---|---|
 | 1821 | 286 | Wieś 268, majątek 18. [18](https://www.digitale-sammlungen.de/de/view/bsb10000946?page=170) |
 | przed 1867 | 689 | Wieś i majątek razem. W druku ich wiersze są najpewniej zamienione. Druk z 1868 roku. [25](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n217/mode/1up) |
-| 1867 | 746 | Wieś 653, majątek 93. [75](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
-| 1871 | 792 | 82 domy. Wieś 676, z leśniczówką Schönwerder, majątek 116. 540 ewangelików, 240 katolików, 12 Żydów. [75](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
+| 1867 | 746 | Wieś 653, majątek 93. [74](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
+| 1871 | 792 | 82 domy. Wieś 676, z leśniczówką Schönwerder, majątek 116. 540 ewangelików, 240 katolików, 12 Żydów. [74](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1885 | 722 | 81 domów. 440 ewangelików, 270 katolików, 12 Żydów. [31](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) |
 | 1895 | 768 | 86 domów. [34](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) |
 | 1905 | 793 | 93 domy. [39](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n68/mode/1up) |
 | 1910 | 814 | 808 osób podało język niemiecki, 5 polski, jedna oba. [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) |
 | 1925 | 1004 | Razem ze Skowarnkami. [45](http://web.archive.org/web/2016/http://gemeinde.heinrichswalde.kreis-schlochau.de/) |
-| 1933 | 928 | Spis powszechny. Cała gmina, najpewniej ze Skowarnkami. W 1925 roku ten wykaz ma 836 osób, najpewniej bez nich. [78](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
-| 1939 | 913 | Spis powszechny. Cała gmina, ze Skowarnkami. [78](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [49](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/pr-friedland) |
-| 2002 | 310 | Spis powszechny. [79](https://www.polskawliczbach.pl/wies_Uniechow) |
+| 1933 | 928 | Spis powszechny. Cała gmina, najpewniej ze Skowarnkami. W 1925 roku ten wykaz ma 836 osób, najpewniej bez nich. [77](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1939 | 913 | Spis powszechny. Cała gmina, ze Skowarnkami. [77](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) [49](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/pr-friedland) |
+| 2002 | 310 | Spis powszechny. [78](https://www.polskawliczbach.pl/wies_Uniechow) |
 | 2010 | 348 | Sołectwo z Pokrzywami, według gazety. [70](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82642) |
-| 2021 | 264 | Spis powszechny. [71](https://www.polskawliczbach.pl/wies_Uniechow) |
+| 2021 | 264 | Spis powszechny. [78](https://www.polskawliczbach.pl/wies_Uniechow) |
 
 ### Imiona i nazwiska
 
@@ -413,7 +413,7 @@ W niemieckich wykazach szukaj zestawu *Heinrichswalde, Kreis Schlochau*. Uważa
 
 W 1910 roku urząd stanu cywilnego i parafia ewangelicka były w Barkowie. Katolicy mieli parafię na miejscu. [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) Należały do niej także Cierznie i inne okoliczne wsie. [14](https://www.digitale-sammlungen.de/de/view/bsb10014310?page=386) W tym samym spisie zapisano do niej katolików z [Bińcza](https://adamzorib.github.io/bincze/), [Biernatki](https://adamzorib.github.io/biernatka/), [Krzemieniewa](https://adamzorib.github.io/krzemieniewo/) i [Sierpowa](https://adamzorib.github.io/sierpowo/). [40](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [80](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [79](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -715,37 +715,34 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 70. [Dziennik Bałtycki, wydanie człuchowskie, 27 VIII 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82642) · PL  
    „Jezioro to nasz największy atut”; 348 mieszkańców, dożynki. — Tekst rozpoznany maszynowo · XII 2026
 
-71. [Wieś Uniechów w liczbach (dane GUS)](https://www.polskawliczbach.pl/wies_Uniechow) · PL  
-   264 mieszkańców w spisie z 2021 r.; 80 gospodarstw domowych w 2002 r.; położenie. — Sprawdzono ze źródłem · XII 2026
-
-72. [Wieża kościoła w Uniechowie, fot. Gdaniec](https://commons.wikimedia.org/wiki/File:Uniech%C3%B3w_ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Bart%C5%82omieja,_Aposto%C5%82a_(4).jpg) · PL  
+71. [Wieża kościoła w Uniechowie, fot. Gdaniec](https://commons.wikimedia.org/wiki/File:Uniech%C3%B3w_ko%C5%9Bci%C3%B3%C5%82_%C5%9Bw._Bart%C5%82omieja,_Aposto%C5%82a_(4).jpg) · PL  
    Wikimedia Commons, licencja CC BY 3.0. — Sprawdzono ze źródłem · XII 2026
 
-73. [Głos Słupski, nr 55 z 24 II 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
+72. [Głos Słupski, nr 55 z 24 II 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
    Kalendarz walk z 1945 roku: miejscowości i dni ich zajęcia. — Tekst rozpoznany maszynowo · XII 2026
 
-74. [R. Drozd, artykuł o ludności ukraińskiej, Słupskie Studia Historyczne 5, 1997](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) · PL  
+73. [R. Drozd, artykuł o ludności ukraińskiej, Słupskie Studia Historyczne 5, 1997](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) · PL  
    S. 236–238, tabela 1, za sprawozdaniem starostwa w Człuchowie: Uniechów: 114 rodzin polskich i 52 ukraińskie. — Odczyt ze skanu · XII 2026
 
-75. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) · DE  
+74. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 XII 1871, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) · DE  
    S. 484–485, nr 40, i s. 488–489, nr 127 „Heinrichswalde”: część królewska 676 osób, szlachecka 116, razem 82 domy; w 1867 roku 653 i 93 osoby. Część szlachecka stoi na obrazie 502. — Odczyt ze skanu · XII 2026
 
-76. [Opis królewszczyzn w województwach chełmińskim, pomorskim i malborskim w roku 1664, wyd. J. Paczkowski, Toruń 1938](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) · PL  
+75. [Opis królewszczyzn w województwach chełmińskim, pomorskim i malborskim w roku 1664, wyd. J. Paczkowski, Toruń 1938](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2) · PL  
    S. 168–169 (obrazy 186–187): „Wieś Henrichsfeld” i spór o dziesięć włók. — Odczyt ze skanu · XII 2026
 
-77. [Schul-Schematismus der Provinz Westpreußen, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n90/mode/1up) · DE  
+76. [Schul-Schematismus der Provinz Westpreußen, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n90/mode/1up) · DE  
    S. 83, nr 16: szkoła wspólna dla wyznań, 2 klasy, 2 nauczycieli, 170 uczniów; Wilhelm Mahlke i Lorenz Remer. — Odczyt ze skanu · XII 2026
 
-78. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+77. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
    Mieszkańcy gminy Heinrichswalde: 1925: 836, 1933: 928, 1939: 913. — Sprawdzono ze źródłem · XII 2026
 
-79. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Uniechow) · PL  
+78. [Polska w liczbach, strona miejscowości, za spisami GUS](https://www.polskawliczbach.pl/wies_Uniechow) · PL  
    Mieszkańcy w spisach powszechnych: 310 w 2002 roku i 264 w 2021 roku. — Sprawdzono ze źródłem · XII 2026
 
-80. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+79. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
-81. [Francuski wykaz jeńców Stalagu II B, archiwum w Caen](http://stalag2b.free.fr/KO5caen%20063.jpg) · FR  
+80. [Francuski wykaz jeńców Stalagu II B, archiwum w Caen](http://stalag2b.free.fr/KO5caen%20063.jpg) · FR  
    S. 3: okręgi („Bezirk”), stan na koniec września 1944 roku: Heinrichswalde 60. Skan na stronie rodzin jeńców; ten sam wynik w drugim zestawieniu. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
