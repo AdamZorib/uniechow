@@ -432,6 +432,12 @@ W październiku 1995 roku gazeta wydrukowała zdjęcie z ruchomych wydm nad m
 
 Kilka dni wcześniej gazeta pisała o szosie koło Uniechowa. Drogowcy wypróbowywali na niej nową nawierzchnię. Wystarczała warstwa półtora centymetra. Sposób sprowadzono z Niemiec. [137](https://bibliotekacyfrowa.eu/dlibra/publication/edition/83682)
 
+### Boisko bez ławek
+
+W sierpniu 2002 roku drużyna Juve Uniechów zaczynała pierwszy sezon w klasie A. Gazeta opisała wtedy, co znalazła na boiskach komisja związku piłkarskiego. Uniechów pochwalono za duży postęp. Miejsca było dla dwustu widzów, ale tylko na stojąco. Brakowało też szatni. [149](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67410) W grudniu gazeta podała, że we wsi remontuje się budynek dla klubu piłkarskiego i świetlicę. Podłoga w świetlicy leżała dotąd na gołej ziemi. [150](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67440)
+
+Z Uniechowa pochodził Mirosław Maszczak, urodzony w 1949 roku. W 1968 roku założył zespół piłkarski Sokół w [Wyczechach](https://adamzorib.github.io/wyczechy/). [153](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82044) Od 1980 roku kierował gminą [Przechlewo](https://adamzorib.github.io/przechlewo/), najpierw jako naczelnik, potem jako wójt. [152](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81774)
+
 ### Szkoła z ostoją
 
 W 2001 roku szkole groziło zamknięcie. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67571) Dwa lata później uczyło się w niej stu dwóch uczniów, wielu dowożonych z Cierzni, Barkowa, Uniechówka i Skowarnek. Za szkołą rodzice pomogli posadzić drzewa i krzewy. Nazwali to miejsce ostoją przyrody. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74543)
@@ -439,6 +445,10 @@ W 2001 roku szkole groziło zamknięcie. [66](https://bibliotekacyfrowa.eu/dli
 ### Niedziela pod napięciem
 
 W niedzielę 30 maja 2004 roku w Uniechowie, Cierzniach i sąsiednich wsiach zaczęły dymić telewizory, a żarówki „dosłownie strzelały”. Kto był ostrożniejszy, wynosił sprzęt przed dom. Napięcie w sieci było zbyt wysokie. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78234)
+
+### Najpierw gospodarstwo, potem buda
+
+W 1980 roku pewne małżeństwo przejęło w Uniechowie gospodarstwo. Miało 10,5 hektara i kilka świnek. W 2004 roku gospodarowało już na 130 hektarach i sprzedawało dwa tysiące świń rocznie. Dopłaty z Unii Europejskiej chciało wydać na własne potrzeby, bo zwykle wszystko szło na gospodarstwo. „Najważniejsze jest gospodarstwo, później buda dla psa, na końcu nasze potrzeby”, mówił gospodarz. „W naszej pracy nie ma urlopów”, dodawali oboje. [151](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78239)
 
 ### Cztery lampy
 
@@ -453,6 +463,12 @@ Zimą 2006 roku świetlica w Uniechowie i stowarzyszenie z Debrzna dostały 
 We wrześniu 2007 roku gazeta opisała dożynki w Uniechowie. Najpierw była msza. Potem korowód przeszedł z kościoła do świetlicy, gdzie podzielono chleb z nowej mąki. Bawiono się do białego rana. Święto łączyło zwyczaje polskie i ukraińskie, bo wielu mieszkańców to potomkowie ludzi przesiedlonych w akcji „Wisła”. [140](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82263) Jakie to były zwyczaje, gazeta nie napisała.
 
 Potem mieszkańcy wygrali konkurs na wieniec. Dzięki temu w 2010 roku dożynki całej gminy odbyły się u nich. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82642) Wystąpiły zespoły ludowe, a bawiono się „na chłopską nutę z Boryną i Jagną”. [141](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82645)
+
+### Kominek bez prądu
+
+Jesienią 2010 roku mieszkaniec Uniechowa wrócił zmęczony z nocnej zmiany i rozpalił w kominku. Usłyszał dziwne odgłosy w instalacji. Pompa nie działała, bo nie było prądu. Szybko wygasił ogień i zaczął wyrzucać popiół. Bał się, że rozsadzi mu kominek i grzejniki. [154](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82648)
+
+Zadzwonił do energetyki. Usłyszał, że wyłączenie było zaplanowane, a kartki wisiały w sklepie i na słupach. „Na słupach nic nie widziałem”, powiedział gazecie. „W sklepie nie byłem, zresztą chyba nie mam obowiązku tam chodzić”. Rzeczniczka energetyki odpowiedziała, że firma musi uprzedzić o wyłączeniu co najmniej pięć dni wcześniej. Robi to w radiu, w internecie i na kartkach. [154](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82648)
 
 ### „Nasz największy atut”
 
@@ -574,13 +590,19 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **X 1995** — Gazeta o uczniach z Uniechowa na wydmach nad morzem. [138](https://bibliotekacyfrowa.eu/dlibra/publication/edition/83811)
 
+**VIII 2002** — Gazeta podaje wyniki przeglądu boisk, także w Uniechowie. [149](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67410)
+
 **2004** — Awaria sieci: dymią telewizory. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78234)
+
+**VII 2004** — Gazeta rozmawia z gospodarzami, którzy pracują na 130 hektarach. [151](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78239)
 
 **IX 2007** — Gazeta o dożynkach, które łączyły zwyczaje polskie i ukraińskie. [140](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82263)
 
 **VIII 2010** — Gazeta pyta o plany na jezioro. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82642)
 
 **IX 2010** — Gazeta o dożynkach gminy Debrzno w Uniechowie. [141](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82645)
+
+**X 2010** — Gazeta o kominku rozpalonym w czasie przerwy w prądzie. [154](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82648)
 
 ## Liczby, nazwy, osoby
 
@@ -925,10 +947,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 52. [Heimatkreis Schlochau, Pr. Friedland und umliegende Gemeinden](https://www.schlochau.de/index.php/kreis-schlochau/gemeinden/pr-friedland) · DE  
    Uniechów z przysiółkami, w tym Schönwerder: 3286 ha, 915 mieszkańców, 200 gospodarstw domowych. — Opracowanie wtórne · odczyt XII 2026
 
-53. [33rd Waffen Grenadier Division – opracowanie o dywizji „Charlemagne” (po angielsku)](https://archive.org/details/33rd-waffen-grenadier-division) · DE  
+53. [33rd Waffen Grenadier Division – opracowanie o dywizji „Charlemagne” (po angielsku)](https://archive.org/details/33rd-waffen-grenadier-division) · EN  
    Walka o Uniechów wieczorem 24 II 1945. — Tekst rozpoznany maszynowo · XII 2026
 
-54. [Axe et Alliés, wydanie specjalne 1: Des Français dans la SS (po francusku)](https://archive.org/details/axe-allies-hs-01-des-francais-dans-la-ss) · DE  
+54. [Axe et Alliés, wydanie specjalne 1: Des Français dans la SS (po francusku)](https://archive.org/details/axe-allies-hs-01-des-francais-dans-la-ss) · FR  
    Druga relacja o walce batalionu Feneta pod Uniechowem. — Tekst rozpoznany maszynowo · XII 2026
 
 55. [Głos Koszaliński, 14 XII 1967](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66928) · PL  
@@ -1212,6 +1234,24 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 148. [Konitzer Tageblatt, nr 39, 15 II 1889](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) · DE  
    Wiadomość z Człuchowa z 13 lutego: dziesięć związków rolników. W trzecim Strzeczona, Barkowo i Uniechów. — Odczyt ze skanu · XII 2026
+
+149. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 23 VIII 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67410) · PL  
+   S. 13: „W drodze do Europy”, przegląd boisk, s. 16: zapowiedź rozgrywek. — Tekst rozpoznany maszynowo · XII 2026
+
+150. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 6 XII 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67440) · PL  
+   S. 2: remonty w gminie Debrzno, świetlica i budynek klubu w Uniechowie. — Tekst rozpoznany maszynowo · XII 2026
+
+151. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 9 VII 2004](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78239) · PL  
+   S. 5: „Buda na drugim miejscu”, gospodarstwo w Uniechowie. — Tekst rozpoznany maszynowo · XII 2026
+
+152. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 18 III 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81774) · PL  
+   S. 2: „To był nasz tata”, pożegnanie wójta Przechlewa Mirosława Maszczaka. — Tekst rozpoznany maszynowo · XII 2026
+
+153. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 16 III 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82044) · PL  
+   S. 11: życiorys Mirosława Maszczaka. — Tekst rozpoznany maszynowo · XII 2026
+
+154. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 8 X 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82648) · PL  
+   S. 10: skarga mieszkańca Uniechowa na wyłączenie prądu. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
