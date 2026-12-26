@@ -252,9 +252,9 @@ Dlaczego właśnie tutaj? Jego matka Klara była z domu Hennecke. [93](https://
 
 ### Listy strat
 
-W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 131 wpisów z miejscem Heinrichswalde w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Heinrichwalde. To 108 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 33 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [101](https://doi.org/10.5281/zenodo.18330751)
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 132 wpisy z miejscem Heinrichswalde w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Heinrichwalde. To 109 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 33 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [101](https://doi.org/10.5281/zenodo.18330751)
 
-Na listach z 1914 roku: Walter Gomoll, Paul Müller. Z 1915 roku: Friedrich Flatow, Albert Kraatz, Heinrich Schwegmann, Johann Panknin, Albert Frank, Willi Lewy, Willy Lewy, August Engel II, Eduard Bahrke. Z 1916 roku: Karl Schulz, Martin Sawallich, Andreas Klingbeil, Bernhard Konitzer. Z 1917 roku: Albert Templin, Albert Bonin, Fritz Handt, Leo Budnick, Wilhelm Ueckert, Heinrich Krämer, Heinrich Völz, Ernst Krause. Z 1918 roku: Gustav Voigt, Johann Stolpmann, Emil Binkowski, Felix Stolpmann, August Schütt, August Sawallich, Eduard Korn, Wilhelm Molkenthin, Otto Abraham. Z 1919 roku: Johann Werner. [101](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
+Na listach z 1914 roku: Walter Gomoll, Paul Müller. Z 1915 roku: Friedrich Flatow, Albert Kraatz, Heinrich Schwegmann, Johann Panknin, Albert Frank, Willi Lewy, Willy Lewy, August Engel II, Eduard Bahrke. Z 1916 roku: Karl Schulz, Martin Sawallich, Andreas Klingbeil, Bernhard Konitzer. Z 1917 roku: Albert Templin, Albert Bonin, Fritz Handt, Leo Budnick, Wilhelm Ueckert, Heinrich Krämer, Heinrich Völz, Ernst Krause. Z 1918 roku: Gustav Voigt, Johann Stolpmann, Emil Binkowski, Felix Stolpmann, August Schütt, August Sawallich, Eduard Korn, Wilhelm Molkenthin, Otto Abraham. Z 1919 roku: Johann Werner. Przy nazwisku Johann Panknin stoi „tot”, ale dwa miesiące później, w marcu 1915 roku, podano, że jest ranny. Najpewniej przeżył. Heinrich Schwegmann nie był stąd. W grudniu 1917 roku sprostowano, że pochodził z Hollage w powiecie Osnabrück. Przy nazwisku Paul Müller „tot” stoi na dwóch listach, z różnymi pułkami. To najpewniej dwóch ludzi. [101](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
 Johann Stolpmann był ranny na listach z marca 1915 i z maja 1916 roku. W sierpniu 1918 roku podano, że nie żyje. Czy Willi Lewy i Willy Lewy to jeden człowiek, nie wiemy. [101](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
@@ -918,7 +918,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    Relacja z manewrów: bitwa za Uniechowem 13 września — Odczyt ze skanu · XII 2026
 
 101. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
-   Indeks niemieckich list strat: 131 wpisów z miejscem Heinrichswalde, Kreis Schlochau, 108 różnych nazwisk z imieniem, 33 ze słowem „tot”. Także z przekręconą nazwą, na przykład Heinrichwalde. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+   Indeks niemieckich list strat: 132 wpisy z miejscem Heinrichswalde, Kreis Schlochau, 109 różnych nazwisk z imieniem, 33 ze słowem „tot”. Także z przekręconą nazwą, na przykład Heinrichwalde. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
