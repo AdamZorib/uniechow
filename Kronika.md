@@ -226,6 +226,14 @@ Hahlweg, Hennecke, Lewy i Sauer w spisie centrali w Cierzniach. [43](https://
 
 Paul Richert, syn właściciela majątku, urodził się w Uniechowie w 1858 roku. W 1907 roku był profesorem w jednej ze szkół średnich Berlina. [86](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n47) Ernst Hahlweg, urodzony tu w 1874 roku, był wtedy sędzią w Pölitz, dzisiejszych Policach. [87](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n59) Salliego Hirscha, syna kupca, zwolniono w 1904 roku z egzaminu ustnego. Jego ojciec już wtedy nie żył. [88](https://archive.org/details/kpbc.umk.pl.589_konitz_konigliches_1904_001_211685/page/n19)
 
+### Ćwierć wieku sołtysa
+
+Na początku grudnia 1911 roku Eduard Korn świętował dwadzieścia pięć lat pracy. Tak długo był sołtysem Uniechowa. Gazeta napisała, że mieszkańcy bardzo go lubią i szanują. [104](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_292_166454/page/n5) Został nim więc około 1886 roku. Ale sołtys o nazwisku Korn był tu już w 1873 roku. [90](https://www.digitale-sammlungen.de/de/view/bsb11309219?page=844) Czy byli rodziną, nie wiemy.
+
+![„Sein 25jähriges Amtsjubiläum”](assets/u_korn1911.webp)
+
+Po polsku: dwudziestopięciolecie na urzędzie. Heinrichswalde to dawna nazwa Uniechowa. [104](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_292_166454/page/n5)
+
 ### Gość u Hahlwega
 
 We wrześniu 1912 roku pod wsią ćwiczyło wojsko. W drodze z [Bińcza](https://adamzorib.github.io/bincze/) do Barkowa następca tronu Wilhelm zauważył działa, których nikt nie pilnował od tyłu. Kazał huzarom je zdobyć. Kanonierzy obracali armaty, pomagali im nawet oficerowie. Nie zdążyli. [42](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_215_166713/page/n1/mode/1up)
@@ -409,6 +417,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **IX 1899** — Piorun uderza w wieżę. [35](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_215_259460)
 
 **8 III 1900** — Wyrok na koniokrada. [36](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_057_260156)
+
+**XII 1911** — Eduard Korn jest sołtysem od 25 lat. [104](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_292_166454/page/n5)
 
 **6 IX 1912** — Następca tronu ma kwaterę u Hahlwega. [41](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_213_166711)
 
@@ -933,6 +943,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 103. [Obraz katolickich szkół elementarnych, 1867](https://polona.pl/preview/7bbaca1b-c971-48cf-b257-d04c3bd444a9) · PL  
    S. 77: Heinrichswalde, ks. Schweinefuss. — Tekst rozpoznany maszynowo · XII 2026
+
+104. [„Die Presse”, Toruń, nr 292, 1911](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_292_166454/page/n5) · DE  
+   Wiadomość z Debrzna z 8 grudnia: jubileusz sołtysa Korna — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
