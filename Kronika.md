@@ -228,7 +228,9 @@ We wrześniu 1912 roku pod wsią ćwiczyło wojsko. W drodze z [Bińcza](https
 
 „Die Presse” o manewrach i kwaterze następcy tronu. [42](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_215_166713/page/n1/mode/1up)
 
-Wilhelm mieszkał u gospodarza Hahlwega. Mieszkańcy chcieli urządzić mu pochód z pochodniami. Podziękował i stanowczo odmówił. [41](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_213_166711) Rodzinie zostawił portret z podpisem, a pannie Rehmer złotą broszkę. Służba kuchenna dostała po dwadzieścia marek. [42](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_215_166713/page/n1/mode/1up)
+W piątek 6 września Wilhelm stanął na kwaterze u gospodarza Hahlwega. Potem wrócił na poligon pod [Czarnem](https://adamzorib.github.io/czarne/miasto/). Mieszkańcy chcieli urządzić mu pochód z pochodniami. Podziękował i stanowczo odmówił. [41](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_213_166711) Rodzinie zostawił portret z podpisem, a pannie Rehmer złotą broszkę. Służba kuchenna dostała po dwadzieścia marek. [42](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_215_166713/page/n1/mode/1up)
+
+Tydzień później, 13 września, główna ćwiczebna bitwa dnia rozegrała się za Uniechowem. Żadna strona nie wygrała. [100](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_219_166717/page/n1)
 
 ### Jedna owca
 
@@ -392,7 +394,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **8 III 1900** — Wyrok na koniokrada. [36](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_057_260156)
 
-**IX 1912** — Następca tronu mieszka u Hahlwega. [41](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_213_166711)
+**6 IX 1912** — Następca tronu ma kwaterę u Hahlwega. [41](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_213_166711)
+
+**13 IX 1912** — Ćwiczebna bitwa za wsią, bez zwycięzcy. [100](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_219_166717/page/n1)
 
 **9 VII 1916** — Pożar u Henneckego. [44](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_161_169796/page/n1/mode/1up)
 
@@ -899,6 +903,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 99. [„Der Gesellige”, Grudziądz, nr 214, 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_214_245786/page/n1) · DE  
    Wiadomość z Debrzna z 11 września: manewry za wsią — Odczyt ze skanu · XII 2026
+
+100. [„Die Presse”, Toruń, nr 219, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_219_166717/page/n1) · DE  
+   Relacja z manewrów: bitwa za Uniechowem 13 września — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
