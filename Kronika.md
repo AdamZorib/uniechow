@@ -146,6 +146,12 @@ W 1821 roku wieś i majątek miały razem 286 mieszkańców. W grudniu 1867�
 
 Mapa sztabowa 1∶100 000. [27](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._nnvmklZ_BN_Sygn.ZZK_S-4_547.jpg)
 
+### Proboszcz zapisuje się na kolej
+
+Na przełomie 1869 i 1870 roku szukano chętnych na udziały w kolei z Węgorzyna do Chojnic. Z Uniechowa zapisali się dwaj: gospodarz J. Weise i proboszcz B. Schweinefuß. Każdy na 200 talarów. [102](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56) Lista nie podaje powiatu, ale obok stoją Barkowo i Biskupnica. Księdza Schweinefussa z Uniechowa wymienia też spis szkół z 1867 roku. [103](https://polona.pl/preview/7bbaca1b-c971-48cf-b257-d04c3bd444a9)
+
+Czy zapłacili, nie wiemy, bo według świadków wielu podpisanych dostało pisma, które zwalniały z wpłaty. [102](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56) Kolej zbudowano, ale Uniechów ominęła. [48](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg) Później planowano tu dwie inne.
+
 ## 1871–1918 · Trzy soprany i jedna owca
 
 ### Podpisali „coś”
@@ -385,6 +391,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **8 I 1844** — Ogłoszenie fabryki maszyn Ernsta Sauera. [21](https://www.digitale-sammlungen.de/de/view/bsb10694676?page=93)
 
 **15 VIII 1847** — Franz Schwanz ratuje tonącego. [24](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=738)
+
+**IV 1870** — Lista zapisów na udziały w kolei, a na niej proboszcz Schweinefuß. [102](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56)
 
 **27 II 1872** — Brack i Schmidt odwołują podpisy. [26](https://www.digitale-sammlungen.de/de/view/bsb11022516?page=476)
 
@@ -919,6 +927,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 101. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
    Indeks niemieckich list strat: 132 wpisy z miejscem Heinrichswalde, Kreis Schlochau, 109 różnych nazwisk z imieniem, 33 ze słowem „tot”. Także z przekręconą nazwą, na przykład Heinrichwalde. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+
+102. [Haus der Abgeordneten, sesja 1873/74, druk nr 11, lista udziałowców kolei Wangerin–Konitz](https://www.digitale-sammlungen.de/de/view/bsb11177518?page=56) · DE  
+   S. 46, poz. 271–272: J. Weise, Besitzer, i B. Schweinefuß, Pfarrer. Obaj Heinrichswalde, po 200 talarów. Podpisy zbierano po odezwie z listopada 1869 roku, listę poświadczono w Berlinie 14 kwietnia 1870 roku (s. 64) i w tym samym miesiącu oddano ministrowi (s. 26). Lista nie podaje powiatów. Na s. 28: według świadków wielu podpisanych dostało pisma zwalniające z wpłaty. — Odczyt ze skanu · XII 2026
+
+103. [Obraz katolickich szkół elementarnych, 1867](https://polona.pl/preview/7bbaca1b-c971-48cf-b257-d04c3bd444a9) · PL  
+   S. 77: Heinrichswalde, ks. Schweinefuss. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
