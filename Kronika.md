@@ -22,7 +22,7 @@ Tak komtur Ludolf Hake napisał o warunkach, które obiecał jego poprzednik. D
 
 ### Jezioro dla wszystkich
 
-Jest tam też zdanie, które brzmi jak dzisiejsze. Jezioro za wsią ma być wspólne dla wszystkich mieszkańców. Nikt nie może drugiemu przeszkadzać w łowieniu ryb. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Za to zboże trzeba było mleć w cudzym młynie, w Strzeczonie. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+W najstarszym przywileju jest też zdanie o jeziorze za wsią. Ma być wspólne dla wszystkich mieszkańców. Nikt nie może drugiemu przeszkadzać w łowieniu ryb. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Za to zboże trzeba było mleć w cudzym młynie, w Strzeczonie. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ### Skarga Mertyna
 
@@ -36,9 +36,9 @@ Początek dokumentu wielkiego mistrza dla sołtysa, druk z 1921 roku. [4](http
 
 ## 1454–1772 · Trzy nazwiska na dzwonie
 
-### Rok 1570
+### Czterej szlachcice
 
-Poborca naliczył siedemdziesiąt zamieszkanych włók i trzy karczmy. Podatek płacili tu także czterej szlachcice, każdy z kilku włók: Jacob Hoppe, Michael Mrowski, Matthias Schmit i Urbanus Rost. [8](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n241/mode/1up)
+W 1570 roku poborca naliczył siedemdziesiąt zamieszkanych włók i trzy karczmy. Podatek płacili tu także czterej szlachcice, każdy z kilku włók: Jacob Hoppe, Michael Mrowski, Matthias Schmit i Urbanus Rost. [8](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n241/mode/1up)
 
 ![Hinrichswaldt w rejestrze](assets/pobor1570.webp)
 
@@ -74,11 +74,11 @@ Dziesięć włók trzymali szlachcice: Karol i Aleksander Ciecholewscy oraz Pio
 
 Spór o dziesięć włók w opisie królewskich dóbr, druk z 1938 roku. [78](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
-Dawniej było tych włók dwanaście. Tyle samo dostał w 1445 roku Mertyn, właśnie za służbę konno i w zbroi. To najpewniej ta sama ziemia. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Urzędnicy nie chcieli rozstrzygać. „Sprawę tę na sejm przyszły (…) odsyłamy”, zapisali. Co postanowił sejm, nie wiemy. [78](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+Dawniej było tych włók dwanaście. Tyle samo miał w 1445 roku sołtys Mertyn, właśnie za służbę konno i w zbroi. To najpewniej ta sama ziemia. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Urzędnicy nie chcieli rozstrzygać. „Sprawę tę na sejm przyszły (…) odsyłamy”, zapisali. Co postanowił sejm, nie wiemy. [78](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
 ### Ryby na pański stół
 
-W 1696 roku Jakub Sampolski ze Strzeczony dostał prawo łowienia na jeziorkach człuchowskim, barkowskim „y Henryxfaldskim na swoy stół”. [12](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Czy ktoś w Uniechowie pamiętał jeszcze, że jezioro miało być wspólne, dokument nie mówi.
+W 1696 roku Jakub Sampolski ze Strzeczony dostał prawo łowienia na jeziorkach człuchowskim, barkowskim „y Henryxfaldskim na swoy stół”. [12](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Według najstarszego przywileju jezioro było wspólne dla wszystkich mieszkańców. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ### Pusta zagroda
 
@@ -100,7 +100,11 @@ Fot. Gdaniec, Wikimedia Commons, CC BY 3.0. [74](https://commons.wikimedia.org/w
 
 ### 33 domy z paleniskiem
 
-W 1789 roku Uniechów był królewską wsią z katolickim kościołem. Miał 33 dymy, czyli domy z paleniskiem. [15](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=223) Wielką drogą prowadzono też więźniów. Pod wsią uciekł 29 kwietnia 1817 roku czeladnik piekarski Christian Brehm. Miał 28 lat i był podejrzany o kradzież. Prowadzono go z Grudziądza do Czarnego. Szukano blondyna w niebieskim surducie, ale nagrody za niego nie wyznaczono. [17](https://www.digitale-sammlungen.de/de/view/bsb10001613?page=256) Latem 1839 roku urząd wydzierżawił owoce z drzew rosnących przy szosie do [Barkowa](https://adamzorib.github.io/barkowo/). [20](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=449)
+W 1789 roku Uniechów był królewską wsią z katolickim kościołem. Miał 33 dymy, czyli domy z paleniskiem. [15](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=223)
+
+### Na wielkiej drodze
+
+Wielką drogą prowadzono więźniów. Pod wsią uciekł 29 kwietnia 1817 roku czeladnik piekarski Christian Brehm. Miał 28 lat i był podejrzany o kradzież. Prowadzono go z Grudziądza do Czarnego. Szukano blondyna w niebieskim surducie, ale nagrody za niego nie wyznaczono. [17](https://www.digitale-sammlungen.de/de/view/bsb10001613?page=256) Latem 1839 roku urząd wydzierżawił owoce z drzew rosnących przy szosie do [Barkowa](https://adamzorib.github.io/barkowo/). [20](https://www.digitale-sammlungen.de/de/view/bsb10014911?page=449)
 
 ![Heinrichswalde na mapie Schroettera](assets/mapa1800.webp)
 
@@ -112,9 +116,9 @@ W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich woj
 
 Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [94](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=35) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
 
-### Noc z 8 na 9 lutego 1834 roku
+### Kradzież w kościele
 
-Złodzieje weszli do kościoła i wynieśli, co się dało. Lista ma piętnaście pozycji. Jest na niej kielich, kilka ornatów, srebrny krzyż i dziewięć funtowych świec. Jest też wielki miedziany kocioł na wodę oraz jedwabne nakrycie ołtarza „zszyte z samych kawałków”. [19](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=93) Ktoś je kiedyś cierpliwie zszywał. Czy złodziei złapano, nie wiemy.
+W nocy z 8 na 9 lutego 1834 roku złodzieje weszli do kościoła i wynieśli, co się dało. Lista ma piętnaście pozycji. Jest na niej kielich, kilka ornatów, srebrny krzyż i dziewięć funtowych świec. Jest też wielki miedziany kocioł na wodę oraz jedwabne nakrycie ołtarza „zszyte z samych kawałków”. [19](https://www.digitale-sammlungen.de/de/view/bsb10014906?page=93) Czy złodziei złapano, nie wiemy.
 
 ![Piętnaście skradzionych rzeczy](assets/kradziez1834.webp)
 
@@ -180,7 +184,7 @@ Skarga trafiła do Berlina i zaczęto pytać świadków. Hoppe, służący grom
 
 Sprawozdanie komisji sejmowej. Rozstrzelonym drukiem nazwiska: Hartwig, Korn, Wiese, nauczyciel Laude i służący gromadzki Hoppe. [93](https://www.digitale-sammlungen.de/de/view/bsb11309219?page=844)
 
-Komisja sejmowa uznała skargę za „w pełni uzasadnioną”. [93](https://www.digitale-sammlungen.de/de/view/bsb11309219?page=844) 23 kwietnia 1875 roku sejm unieważnił wybór elektora Streitza, którego dotyczyła, i zażądał nowych wyborów. [92](https://www.digitale-sammlungen.de/de/view/bsb11309225?page=22) Z podpisami był tu już kłopot niecałe dwa lata wcześniej. Dwaj inni mieszkańcy podpisali petycję w sprawie szkoły, której nikt im nie przeczytał.
+Komisja sejmowa uznała skargę za „w pełni uzasadnioną”. [93](https://www.digitale-sammlungen.de/de/view/bsb11309219?page=844) 23 kwietnia 1875 roku sejm unieważnił wybór elektora Streitza, którego dotyczyła, i zażądał nowych wyborów. [92](https://www.digitale-sammlungen.de/de/view/bsb11309225?page=22)
 
 ### Kryzys w chórze
 
@@ -194,7 +198,7 @@ Syn nauczyciela, Johannes Remer, urodził się w Uniechowie 18 maja 1879 roku.
 
 ### Parafia bez księdza
 
-Zimą 1876/77 parafia była „osierocona”. Rząd pruski walczył wtedy z Kościołem katolickim i zakazywał księżom zastępstw. Stara, ciężko chora kobieta z Cierzni kazała się zawieźć wozem po sakramenty aż do [Chrząstowa](https://adamzorib.github.io/chrzastowo/). Zapytano ją, po co się tak męczy. Odpowiedziała, że bez sakramentów umrzeć nie może. A księdza do siebie nie wezwie, bo zostałby za to ukarany. Pisano o tym w Bawarii. [31](https://www.digitale-sammlungen.de/de/view/bsb11351371?page=21)
+Zimą 1876/77 parafia była „osierocona”. Rząd pruski walczył wtedy z Kościołem katolickim i zakazywał księżom zastępstw. Stara, ciężko chora kobieta [z Cierzni](https://adamzorib.github.io/cierznie/#podroz) kazała się zawieźć wozem po sakramenty aż do [Chrząstowa](https://adamzorib.github.io/chrzastowo/). Zapytano ją, po co się tak męczy. Odpowiedziała, że bez sakramentów umrzeć nie może. A księdza do siebie nie wezwie, bo zostałby za to ukarany. Pisano o tym w Bawarii. [31](https://www.digitale-sammlungen.de/de/view/bsb11351371?page=21)
 
 ### Bitwa za wsią
 
@@ -214,17 +218,15 @@ Ogłoszenie agenta Kamkego z listopada 1891 roku. „Barkenfelde-Heinrichswald
 
 W 1894 roku drewniany kościół spłonął, ale wieża ocalała. Wiemy o tym tylko z gazety z 2010 roku. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82603) Rok później do starej wieży dobudowano nową ceglaną nawę. [59](https://polona.pl/preview/d8b1be25-ff1b-44ed-ab09-9727f5fb5e60) We wrześniu 1899 roku w wieżę uderzył piorun. Tym razem obyło się bez ognia, choć szkoda była spora. [38](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_215_259460)
 
-### Dwaj z czternastu
+### Konkurs gospodarstw
 
 Latem 1895 roku komisja objechała powiat i oceniła czternaście gospodarstw. Dwa z nich były w Uniechowie, u Remera i u Mielkego. Nagród nie zdobyli, ale każdy miał dostać od dwudziestu do trzydziestu marek na porządną gnojownię. Komisja martwiła się, że gnojówka spływa z podwórzy, a potem gospodarze za tysiące marek kupują nawozy. [99](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9)
 
 ### Kasa księdza Hackerta
 
-Pod koniec listopada 1895 roku gazeta wymieniła nowe [kasy Raiffeisena](https://adamzorib.github.io/czarne/slownik.html#raiffeisen) w Prusach Zachodnich. Jedna powstała w Uniechowie. Przewodniczył jej ksiądz August Hackert, katolicki proboszcz z Uniechowa. [114](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_277_257604/page/n4) [112](https://www.digitale-sammlungen.de/de/view/bsb11575910?page=228) Zimą 1876/77 parafia nie miała księdza. On dostał ją 31 grudnia 1883 roku. [113](https://www.digitale-sammlungen.de/de/view/bsb11459112?page=40)
+Pod koniec listopada 1895 roku gazeta wymieniła nowe [kasy Raiffeisena](https://adamzorib.github.io/czarne/slownik.html#raiffeisen) w Prusach Zachodnich. Jedna powstała w Uniechowie. Jej statut ma datę 10 listopada 1895 roku. [142](https://www.deutsche-digitale-bibliothek.de/newspaper/item/L3RJEGGTBGO2BVM7T6MEXYRBOWASPPHR?issuepage=24) Przewodniczył jej ksiądz August Hackert, katolicki proboszcz z Uniechowa. [114](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_277_257604/page/n4) [112](https://www.digitale-sammlungen.de/de/view/bsb11575910?page=228) Zimą 1876/77 parafia nie miała księdza. Hackert dostał ją 31 grudnia 1883 roku. [113](https://www.digitale-sammlungen.de/de/view/bsb11459112?page=40)
 
-Statut kasy miał datę 10 listopada 1895 roku. [142](https://www.deutsche-digitale-bibliothek.de/newspaper/item/L3RJEGGTBGO2BVM7T6MEXYRBOWASPPHR?issuepage=24)
-
-### Czterysta dyszli
+### Hennecke i czterysta dyszli
 
 W marcu 1897 roku Hennecke z Uniechowa ogłosił w gazecie, że ma do sprzedania czterysta [dyszli](https://adamzorib.github.io/czarne/slownik.html#dyszel). Były brzozowe i suche. [116](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_068_264267/page/n9)
 
@@ -236,9 +238,13 @@ Hennecke miał tu majątek. Jesienią 1895 roku sejmik powiatu wybrał go do iz
 
 Wcześniej, w styczniu 1889 roku, Hennecke z Uniechowa został zastępcą przewodniczącego w związku rolników z Uniechowa, [Barkowa](https://adamzorib.github.io/barkowo/) i [Strzeczony](https://adamzorib.github.io/strzeczona/#zwiazki1889). Rolnicy mieli razem kupować ziarno do siewu i sztuczne nawozy. [148](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
 
-### Telefon na poczcie
+### Telegraf, poczta i telefon
 
 Telegraf działał we wsi od 1886 roku. [33](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=561) Od 1 kwietnia 1890 roku była tu agencja pocztowa, czyli mała poczta. Wcześniej listy roznoszono z Barkowa. W dni robocze posłaniec wychodził z [Cierzni](https://adamzorib.github.io/cierznie/) o dziewiątej rano i po godzinie był w Uniechowie. O piątej po południu szedł z listami w drugą stronę. [35](https://www.digitale-sammlungen.de/de/view/bsb11575916?page=126) W 1898 roku z poczty w Uniechowie można już było także zadzwonić, na przykład do Debrzna albo Człuchowa. Trzy minuty kosztowały 25 fenigów. Drugie tyle płaciło się za to, że ktoś poszedł po rozmówcę i przyprowadził go do aparatu. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
+
+![Cztery telefony](assets/telefony1914.webp)
+
+Hahlweg, Hennecke, Lewy i Sauer w spisie centrali w Cierzniach. [46](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n227/mode/1up)
 
 ### Dwie koleje na papierze
 
@@ -248,17 +254,13 @@ W 1898 roku w Uniechowie miały się spotkać dwie małe koleje. Jedna miała
 
 W nocy na 9 października, najpewniej 1899 roku, robotnik Paul Wolf ukradł swojemu gospodarzowi konia. Było to pod Sztumem, za Wisłą. Koń był wart ponad 400 marek. Wolf ujechał na nim ponad sto kilometrów i dopiero w Uniechowie go złapano. Żandarmom podał fałszywe nazwisko. Miał za sobą 21 wyroków. Dostał następne pięć lat i trzy miesiące. [39](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_057_260156)
 
-### Karczma, sklep i matura
+### Karczma na sprzedaż
 
-W 1900 roku Johann Schöneberg sprzedawał karczmę, którą prowadził trzydzieści lat. Zachwalał, że stoi tuż przy mleczarni, „gdzie codziennie jest duży ruch”. [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_186_260861) W 1895 roku mieszkało tu piętnastu Żydów, w 1910 roku już tylko sześciu. [37](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) [43](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) Syn jednego z kupców, Salli Hirsch, zdał w 1904 roku maturę w Chojnicach i chciał zostać prawnikiem. [41](https://archive.org/details/kpbc.umk.pl.589_konitz_konigliches_1904_001_211685)
+W 1900 roku Johann Schöneberg sprzedawał karczmę, którą prowadził trzydzieści lat. Zachwalał, że stoi tuż przy mleczarni, „gdzie codziennie jest duży ruch”. [40](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_186_260861) W 1895 roku mieszkało tu piętnastu Żydów, w 1910 roku już tylko sześciu. [37](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) [43](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) Z kupieckiej rodziny był Salli Hirsch. [41](https://archive.org/details/kpbc.umk.pl.589_konitz_konigliches_1904_001_211685)
 
-![Cztery telefony](assets/telefony1914.webp)
+### Profesor, sędzia i maturzysta
 
-Hahlweg, Hennecke, Lewy i Sauer w spisie centrali w Cierzniach. [46](https://archive.org/details/dlibra.bibliotekaelblaska.pl.35204_cz-b_300.46641610/page/n227/mode/1up)
-
-### Profesor, sędzia, prawnik
-
-Paul Richert, syn właściciela majątku, urodził się w Uniechowie w 1858 roku. W 1907 roku był profesorem w jednej ze szkół średnich Berlina. [89](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n47) Ernst Hahlweg, urodzony tu w 1874 roku, był wtedy sędzią w Pölitz, dzisiejszych Policach. [90](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n59) Salliego Hirscha, syna kupca, zwolniono w 1904 roku z egzaminu ustnego. Jego ojciec już wtedy nie żył. [91](https://archive.org/details/kpbc.umk.pl.589_konitz_konigliches_1904_001_211685/page/n19)
+Paul Richert, syn właściciela majątku, urodził się w Uniechowie w 1858 roku. W 1907 roku był profesorem w jednej ze szkół średnich Berlina. [89](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n47) Ernst Hahlweg, urodzony tu w 1874 roku, był wtedy sędzią w Pölitz, dzisiejszych Policach. [90](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n59) Salli Hirsch, syn kupca, zdał w 1904 roku maturę w Chojnicach. Z egzaminu ustnego go zwolniono. Jego ojciec już wtedy nie żył. [91](https://archive.org/details/kpbc.umk.pl.589_konitz_konigliches_1904_001_211685/page/n19) Salli chciał zostać prawnikiem. [41](https://archive.org/details/kpbc.umk.pl.589_konitz_konigliches_1904_001_211685)
 
 ### Ćwierć wieku sołtysa
 
@@ -322,10 +324,6 @@ Wiosną 1920 roku w Uniechowie stał batalion saperów. Wiemy o tym z listu 
 
 W czerwcu ten sam batalion pisał już z [Cierzni](https://adamzorib.github.io/cierznie/) i szukał następnego uciekiniera. Miał osiemnaście lat. [126](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Y4L6AIJLQPU4JQRZH23LXOICGWN65VPL?issuepage=3) Po co saperzy tu przyjechali i jak długo zostali, gazety nie piszą.
 
-### Kolej, której nie było
-
-W 1925 roku gmina razem ze Skowarnkami miała 1004 mieszkańców. [48](http://web.archive.org/web/2016/http://gemeinde.heinrichswalde.kreis-schlochau.de/) W szkole uczyło się 154 dzieci, dokładnie połowa katolików i połowa ewangelików. [49](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n80/mode/1up) W 1930 roku w Berlinie złożono wniosek o budowę kolei z Debrzna przez Uniechów do [Biskupnicy](https://adamzorib.github.io/biskupnica/). [50](https://www.digitale-sammlungen.de/de/view/bsb00000126?page=954) Tej linii też nie zbudowano. [51](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
-
 ### Doktor z zegarkiem
 
 W 1925 roku w Uniechowie leczył zwierzęta doktor Metschies. Sprawdzał nowy zastrzyk na kolkę, czyli groźny ból brzucha u koni. 25 maja koń jednego z właścicieli ziemskich nagle rzucił się na ziemię w czasie pracy w polu. Doktor zrobił zastrzyk. Koniowi masowano brzuch i trochę go przegoniono. Po godzinie zwierzę było zdrowe. [97](https://archive.org/details/dtw-35/page/n860)
@@ -343,6 +341,10 @@ Dwa tygodnie później zachorował koń z powozu, kiedy jego pani była w goś
 Uczestnicy rajdu sami odkopywali przejazd. Ludzie na saniach, które jechały z naprzeciwka, radzili im dać spokój, bo i tak nie przejadą. [130](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AJJLJJLFK7HONCILQVYWAABE2KALD2G5?issuepage=6) W najgorszych miejscach samochody ciągnęły konie. [129](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CAAT377G7W3B5PQTUEDYJSB5UZHV3UV4?issuepage=3) [130](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AJJLJJLFK7HONCILQVYWAABE2KALD2G5?issuepage=6) Około drugiej po południu siedem wozów minęło ostatnią zaspę i ruszyło przez Jastrowie do Berlina. [129](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CAAT377G7W3B5PQTUEDYJSB5UZHV3UV4?issuepage=3)
 
 Czyje to były konie i czy pomagał ktoś z Uniechowa, relacje nie podają. Więcej o tym dniu jest w [kronice Człuchowa](https://adamzorib.github.io/czluchow/#rajd1929).
+
+### Szkoła i jeszcze jeden plan kolei
+
+W 1925 roku gmina razem ze Skowarnkami miała 1004 mieszkańców. [48](http://web.archive.org/web/2016/http://gemeinde.heinrichswalde.kreis-schlochau.de/) W szkole uczyło się 154 dzieci, dokładnie połowa katolików i połowa ewangelików. [49](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n80/mode/1up) W 1930 roku w Berlinie złożono wniosek o budowę kolei z Debrzna przez Uniechów do [Biskupnicy](https://adamzorib.github.io/biskupnica/). [50](https://www.digitale-sammlungen.de/de/view/bsb00000126?page=954) Tej linii też nie zbudowano. [51](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
 
 ### Brzozy przy murze
 
@@ -372,9 +374,9 @@ We wrześniu 1935 roku gazeta napisała o „Żydzie Caminerze” z Jastrowia
 
 Pod koniec września 1944 roku w okręgu Uniechów było 60 francuskich jeńców. Przysłał ich [obóz w Czarnem](https://adamzorib.github.io/czarne/jency.html), Stalag II B. Okręg mógł obejmować też sąsiednie wsie. U kogo pracowali, wykaz nie podaje. [83](http://stalag2b.free.fr/KO5caen%20063.jpg)
 
-### 24 lutego 1945 roku
+### Walka o wieś
 
-Wieś miał obsadzić batalion francuskich ochotników z dywizji SS „Charlemagne”. Szedł drogą tak rozmiękłą, że koła grzęzły po piasty. Z naprzeciwka jechali uciekinierzy. Około dziewiętnastej okazało się, że Rosjanie są już w środku. Francuzi doszli do połowy wsi, stracili wielu ludzi i w nocy się wycofali. [53](https://archive.org/details/33rd-waffen-grenadier-division) [54](https://archive.org/details/axe-allies-hs-01-des-francais-dans-la-ss) Radzieckiej strony tej nocy prawie nie znamy. Wiemy, że wieś zajęła 19. armia, a dzień później Uniechów wymieniono w wojennym komunikacie. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70796)
+24 lutego 1945 roku wieś miał obsadzić batalion francuskich ochotników z dywizji SS „Charlemagne”. Szedł drogą tak rozmiękłą, że koła grzęzły po piasty. Z naprzeciwka jechali uciekinierzy. Około dziewiętnastej okazało się, że Rosjanie są już w środku. Francuzi doszli do połowy wsi, stracili wielu ludzi i w nocy się wycofali. [53](https://archive.org/details/33rd-waffen-grenadier-division) [54](https://archive.org/details/axe-allies-hs-01-des-francais-dans-la-ss) Radzieckiej strony tej nocy prawie nie znamy. Wiemy, że wieś zajęła 19. armia, a dzień później Uniechów wymieniono w wojennym komunikacie. [75](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70796)
 
 ### Tabor z Uniechowa
 
@@ -390,7 +392,7 @@ Wiosną 1945 roku do [Debrzna](https://adamzorib.github.io/debrzno/) przysłano
 
 Krótko po wojnie wieś nazywała się Henryków. Tak przetłumaczono Heinrichswalde, bo Heinrich to po polsku Henryk. Pod tą nazwą jest w marcu 1947 roku na liście niemieckich firm, które przechodziły na własność państwa. Przy głównej szosie stała stacja benzynowa Johanna Nassa. [145](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n13/mode/1up) Na tej samej liście jest spółdzielcza mleczarnia z Uniechowa, zapisana jeszcze po niemiecku. [146](https://archive.org/details/jbc.bj.uj.edu.pl.0006_NDIGCZAS038538_106406086/page/n49/mode/1up)
 
-27 maja 1947 roku ogłoszono urzędową nazwę: Uniechów. [57](https://archive.org/details/jbc.bj.uj.edu.pl.0008_NDIGCZAS038538_106406089) Jesienią 1954 roku wieś weszła do [gromady](https://adamzorib.github.io/czarne/slownik.html#gromada) w [Barkowie](https://adamzorib.github.io/barkowo/). [136](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) Od 1971 roku wieś należy do Debrzna. [61](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410)
+27 maja 1947 roku ogłoszono urzędową nazwę: Uniechów. [57](https://archive.org/details/jbc.bj.uj.edu.pl.0008_NDIGCZAS038538_106406089) Wieś należała do gminy [Strzeczona](https://adamzorib.github.io/strzeczona/#gmina). Jesienią 1954 roku weszła do [gromady](https://adamzorib.github.io/czarne/slownik.html#gromada) w [Barkowie](https://adamzorib.github.io/barkowo/). [136](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) Od 1971 roku wieś należy do Debrzna. [61](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410)
 
 ### Sto sześćdziesiąt sześć rodzin
 
@@ -398,9 +400,9 @@ We wrześniu 1947 roku mieszkało tu 114 rodzin polskich i 52 ukraińskie. Ukr
 
 W latach 1946–1950 parafię prowadził ksiądz Stanisław Krieger. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82603) W lipcu 1948 roku mieszkał nie tutaj, tylko w [Bińczu](https://adamzorib.github.io/bincze/). [147](https://web.archive.org/web/20261214052107/https://poewangelicku.pl/przewodnik/dziedzictwo/de/bincze.html)
 
-### Ogłoszenie z 1948 roku
+### Ogłoszenie o Anastazji Kopackiej
 
-Ludzie przywieźli ze sobą to, co przeżyli. Józef Kopacki, rolnik z Uniechowa, poprosił sąd o uznanie za zmarłą Anastazji Kopackiej z Wołynia, urodzonej w 1923 roku. „Miała zostać zamordowana w środę — trzeci dzień po Wielkanocy w 1943 r. przez banderowców ukraińskich”. [58](https://polona.pl/preview/31f129d2-2d07-428f-abcb-45283e9ef640) Kim dla niego była, ogłoszenie nie mówi.
+W 1948 roku Józef Kopacki, rolnik z Uniechowa, poprosił sąd o uznanie za zmarłą Anastazji Kopackiej z Wołynia, urodzonej w 1923 roku. „Miała zostać zamordowana w środę — trzeci dzień po Wielkanocy w 1943 r. przez banderowców ukraińskich”. [58](https://polona.pl/preview/31f129d2-2d07-428f-abcb-45283e9ef640) Kim dla niego była, ogłoszenie nie mówi.
 
 ![Ogłoszenie sądu](assets/zaginiona1948.webp)
 
@@ -412,11 +414,13 @@ Dzieci uczyły się w dwóch małych izbach. Przychodziły także z pegeerów 
 
 W kwietniu 1969 roku Uniechów wygrał wojewódzki konkurs na najgospodarniejszą wieś. Dostał 150 tysięcy złotych i postanowił powiększyć świetlicę. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69762) [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69799)
 
-W marcu tego samego roku państwowa firma z Koszalina szukała wsi, w których ktoś założy hodowlę jedwabników. Na jej liście był Uniechów, a także Strzeczona. [117](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69617) Piszemy o tym w [kronice Strzeczony](https://adamzorib.github.io/strzeczona/). Wiosną 1973 roku młodzież przygotowała we wsi plac zabaw dla dzieci. [118](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72597)
+### Jedwabniki i plac zabaw
+
+W marcu 1969 roku państwowa firma z Koszalina szukała wsi, w których ktoś założy hodowlę jedwabników. Na jej liście był Uniechów, a także Strzeczona. [117](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69617) Piszemy o tym w [kronice Strzeczony](https://adamzorib.github.io/strzeczona/). Wiosną 1973 roku młodzież przygotowała we wsi plac zabaw dla dzieci. [118](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72597)
 
 ### Sołtys i ulgi
 
-Sołtys Konstanty Czerniak miał jedenaście hektarów i sprawował urząd od kilkunastu lat. Zbierał też podatki, a od nich zależały jego zarobki. Tyle że niemal wszyscy we wsi budowali się i korzystali z ulg. „Zmniejszyły się przez to moje zarobki, jako sołtysa i inkasenta podatków, ale za to wzrosły przywileje”, powiedział gazecie. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69799) Nad jeziorem wyrosła wtedy cała kolonia domów pod czerwoną dachówką. Brakowało w niej tylko prądu. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69799)
+W 1969 roku sołtys Konstanty Czerniak miał jedenaście hektarów i sprawował urząd od kilkunastu lat. Zbierał też podatki, a od nich zależały jego zarobki. Tyle że niemal wszyscy we wsi budowali się i korzystali z ulg. „Zmniejszyły się przez to moje zarobki, jako sołtysa i inkasenta podatków, ale za to wzrosły przywileje”, powiedział gazecie. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69799) Nad jeziorem wyrosła wtedy cała kolonia domów pod czerwoną dachówką. Brakowało w niej tylko prądu. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69799)
 
 ### Żubrem na zabawę
 
@@ -426,7 +430,7 @@ W kwietniu 1970 roku kierowca z Człuchowa przywiózł znajomych na zabawę d
 
 Około 1992 roku gmina Debrzno podpisała umowę o partnerstwie z niemiecką gminą Weinbach. Według gazety zaczęło się od mieszkańca tamtej gminy, który pochodził z Uniechowa i zaproponował Polakom współpracę. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67440)
 
-### Na wydmach
+### Wydmy i nowa nawierzchnia
 
 W październiku 1995 roku gazeta wydrukowała zdjęcie z ruchomych wydm nad morzem. Fotoreporter spotkał tam trzydziestu pięciu uczniów z Uniechowa. Za wycieczkę zapłacili rodzice. Dzieci były też w Smołdzinie i w Klukach. [138](https://bibliotekacyfrowa.eu/dlibra/publication/edition/83811)
 
@@ -435,6 +439,8 @@ Kilka dni wcześniej gazeta pisała o szosie koło Uniechowa. Drogowcy wypróbo
 ### Boisko bez ławek
 
 W sierpniu 2002 roku drużyna Juve Uniechów zaczynała pierwszy sezon w klasie A. Gazeta opisała wtedy, co znalazła na boiskach komisja związku piłkarskiego. Uniechów pochwalono za duży postęp. Miejsca było dla dwustu widzów, ale tylko na stojąco. Brakowało też szatni. [149](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67410) W grudniu gazeta podała, że we wsi remontuje się budynek dla klubu piłkarskiego i świetlicę. Podłoga w świetlicy leżała dotąd na gołej ziemi. [150](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67440)
+
+### Wójt Przechlewa z Uniechowa
 
 Z Uniechowa pochodził Mirosław Maszczak, urodzony w 1949 roku. W 1968 roku założył zespół piłkarski Sokół w [Wyczechach](https://adamzorib.github.io/wyczechy/). [153](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82044) Od 1980 roku kierował gminą [Przechlewo](https://adamzorib.github.io/przechlewo/), najpierw jako naczelnik, potem jako wójt. [152](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81774)
 
@@ -472,7 +478,7 @@ Zadzwonił do energetyki. Usłyszał, że wyłączenie było zaplanowane, a kar
 
 ### „Nasz największy atut”
 
-W 2010 roku mieszkańcy opowiadali gazecie o swoich planach. Najważniejsze było jezioro w środku wsi. Miało znowu tętnić życiem, z boiskiem i aleją do spacerów. Właścicielem był wtedy Polski Związek Wędkarski. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82642) Od zdania „jezioro jest wspólne dla wszystkich” minęło ponad sześćset czterdzieści lat.
+W 2010 roku mieszkańcy opowiadali gazecie o swoich planach. Najważniejsze było jezioro w środku wsi. Miało znowu tętnić życiem, z boiskiem i aleją do spacerów. Właścicielem był wtedy Polski Związek Wędkarski. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82642)
 
 W 2021 roku w Uniechowie mieszkały 264 osoby. [81](https://www.polskawliczbach.pl/wies_Uniechow)
 
@@ -522,13 +528,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1874** — Chór traci trzy sopranistki. [29](https://www.digitale-sammlungen.de/de/view/bsb11179855?page=44)
 
+**14 X 1874** — Król zgadza się połączyć majątek ze wsią w jedną gminę. [30](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=440)
+
+**zima 1876/77** — Parafia nie ma księdza. [31](https://www.digitale-sammlungen.de/de/view/bsb11351371?page=21)
+
 **9 III 1877** — Firma kupca Rubena Lewy’ego trafia do rejestru. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4BS5BBT2CGJEUEPJWQCLUWUU2MOXP3WI?issuepage=13)
 
 **15 XI 1886** — We wsi działa telegraf. [33](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=561)
 
 **1 IV 1890** — Agencja pocztowa w Uniechowie. [35](https://www.digitale-sammlungen.de/de/view/bsb11575916?page=126)
-
-**11 IX 1891** — Wojskowe manewry za wsią. [102](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_214_245786/page/n1)
 
 **1894–1895** — Pożar kościoła i nowa nawa. [72](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82603) [59](https://polona.pl/preview/d8b1be25-ff1b-44ed-ab09-9727f5fb5e60)
 
@@ -546,13 +554,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1914–1919** — Listy strat z wojny. Przy 33 nazwiskach słowo „nie żyje”. [104](https://doi.org/10.5281/zenodo.18330751)
 
-**III 1915** — Pani Treue szuka zarządcy, najlepiej ze znajomością polskiego. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UY7ZFB5XMMQ42JY6CSQFTU5UUR42D7NE?issuepage=11)
-
 **9 VII 1916** — Pożar u Henneckego. [47](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_161_169796/page/n1/mode/1up)
 
 **29 IV 1917** — Ginie porucznik von Ingersleben, później pochowany w Uniechowie. [96](https://archive.org/details/von-schoenermarck-helden-gedenkmappe-des-deutschen-adels-1921/page/n158)
-
-**21 V 1920** — Batalion saperów szuka zbiegłego żołnierza. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/M7PUCU7XCODIOCJQL62R5DBY2KR3XCNU?issuepage=6)
 
 **16 III 1922** — Fritz Caminer przejmuje firmę Lewych. [128](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7Q3HQJU5GRDDH4JDGYXG2J7W2V4ALN6H?issuepage=33)
 
@@ -588,21 +592,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1971** — Wieś przechodzi do Debrzna. [61](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410)
 
-**X 1995** — Gazeta o uczniach z Uniechowa na wydmach nad morzem. [138](https://bibliotekacyfrowa.eu/dlibra/publication/edition/83811)
+**ok. 1992** — Umowa o partnerstwie z niemiecką gminą Weinbach. [67](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67440)
 
-**VIII 2002** — Gazeta podaje wyniki przeglądu boisk, także w Uniechowie. [149](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67410)
+**2001** — Szkole grozi zamknięcie. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67571)
 
-**2004** — Awaria sieci: dymią telewizory. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78234)
-
-**VII 2004** — Gazeta rozmawia z gospodarzami, którzy pracują na 130 hektarach. [151](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78239)
+**30 V 2004** — Awaria sieci: dymią telewizory. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78234)
 
 **IX 2007** — Gazeta o dożynkach, które łączyły zwyczaje polskie i ukraińskie. [140](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82263)
 
 **VIII 2010** — Gazeta pyta o plany na jezioro. [73](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82642)
 
 **IX 2010** — Gazeta o dożynkach gminy Debrzno w Uniechowie. [141](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82645)
-
-**X 2010** — Gazeta o kominku rozpalonym w czasie przerwy w prądzie. [154](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82648)
 
 ## Liczby, nazwy, osoby
 
