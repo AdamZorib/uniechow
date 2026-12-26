@@ -144,7 +144,7 @@ W 1821 roku wieś i majątek miały razem 286 mieszkańców. W grudniu 1867�
 
 ![Wieś i samotne zagrody](assets/kdr160.webp)
 
-Mapa sztabowa 1∶100 000. [27](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._nnvmklZ_BN_Sygn.ZZK_S-4_547.jpg)
+Mapa sztabowa 1∶100 000. [27](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._nnvmklZ_BN_Sygn.ZZK_S-4_547.jpg)
 
 ## 1871–1918 · Trzy soprany i jedna owca
 
@@ -249,6 +249,14 @@ Rudolf von Ingersleben miał być prawnikiem, jak ojciec. W czasie wojny dowodz
 Wpis o poruczniku von Ingerslebenie. W czwartym wierszu: „nach Heinrichswalde, Westpr., überführt”, czyli przewieziony do Uniechowa. [93](https://archive.org/details/von-schoenermarck-helden-gedenkmappe-des-deutschen-adels-1921/page/n158)
 
 Dlaczego właśnie tutaj? Jego matka Klara była z domu Hennecke. [93](https://archive.org/details/von-schoenermarck-helden-gedenkmappe-des-deutschen-adels-1921/page/n158) Tak samo nazywał się właściciel tutejszego majątku. [44](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_161_169796/page/n1/mode/1up) Najpewniej spoczął więc u rodziny matki. Był jedynym synem. Ojciec zmarł dwa lata przed nim. [93](https://archive.org/details/von-schoenermarck-helden-gedenkmappe-des-deutschen-adels-1921/page/n158) Czy jego grób jeszcze istnieje, nie wiemy.
+
+### Listy strat
+
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 131 wpisów z miejscem Heinrichswalde w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Heinrichwalde. To 108 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 33 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [101](https://doi.org/10.5281/zenodo.18330751)
+
+Na listach z 1914 roku: Walter Gomoll, Paul Müller. Z 1915 roku: Friedrich Flatow, Albert Kraatz, Heinrich Schwegmann, Johann Panknin, Albert Frank, Willi Lewy, Willy Lewy, August Engel II, Eduard Bahrke. Z 1916 roku: Karl Schulz, Martin Sawallich, Andreas Klingbeil, Bernhard Konitzer. Z 1917 roku: Albert Templin, Albert Bonin, Fritz Handt, Leo Budnick, Wilhelm Ueckert, Heinrich Krämer, Heinrich Völz, Ernst Krause. Z 1918 roku: Gustav Voigt, Johann Stolpmann, Emil Binkowski, Felix Stolpmann, August Schütt, August Sawallich, Eduard Korn, Wilhelm Molkenthin, Otto Abraham. Z 1919 roku: Johann Werner. [101](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu.
+
+Johann Stolpmann był ranny na listach z marca 1915 i z maja 1916 roku. W sierpniu 1918 roku podano, że nie żyje. Czy Willi Lewy i Willy Lewy to jeden człowiek, nie wiemy. [101](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
 ## 1918–1945 · Droga pełna wozów
 
@@ -397,6 +405,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **6 IX 1912** — Następca tronu ma kwaterę u Hahlwega. [41](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_213_166711)
 
 **13 IX 1912** — Ćwiczebna bitwa za wsią, bez zwycięzcy. [100](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_219_166717/page/n1)
+
+**1914–1919** — Listy strat z wojny. Przy 33 nazwiskach słowo „nie żyje”. [101](https://doi.org/10.5281/zenodo.18330751)
 
 **9 VII 1916** — Pożar u Henneckego. [44](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_161_169796/page/n1/mode/1up)
 
@@ -653,7 +663,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 75 spisu: wieś królewska z kościołem katolickim, 33 dymy. — Odczyt ze skanu · XII 2026
 
 16. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · MAPA  
-   Mapa 1∶150 000 z pomiarów w latach 1796–1802. Uniechów, jeziorko, młyn strzeczoński, trąbka pocztowa w Cierzniach. Zbiór Davida Rumseya, serwis Mapster. — Odczyt ze skanu · XII 2026
+   Mapa 1∶150 000 z pomiarów w latach 1796–1802. Uniechów, jeziorko, młyn strzeczoński, trąbka pocztowa w Cierzniach. Zbiór Davida Rumseya, serwis Mapster. — Odczyt ze skanu · XII 2026
 
 17. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1817](https://www.digitale-sammlungen.de/de/view/bsb10001613?page=256) · DE  
    List gończy: czeladnik piekarski Christian Brehm uciekł 29 IV 1817 pod Uniechowem w czasie transportu. — Tekst rozpoznany maszynowo · XII 2026
@@ -686,7 +696,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 1664–1665: spór o podział szkoły, liczby dzieci, odmowa ministra, oświadczenie Bracka i Schmidta. — Odczyt ze skanu · XII 2026
 
 27. [Karte des Deutschen Reiches 1∶100 000, arkusz 160 Friedland i. Westpr.](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._nnvmklZ_BN_Sygn.ZZK_S-4_547.jpg) · MAPA  
-   Pomiar z 1874 r. z późniejszymi uzupełnieniami, druk bez daty. Biblioteka Narodowa, ZZK S-4 547, serwis Mapster. — Odczyt ze skanu · XII 2026
+   Pomiar z 1874 r. z późniejszymi uzupełnieniami, druk bez daty. Biblioteka Narodowa, ZZK S-4 547, serwis Mapster. — Odczyt ze skanu · XII 2026
 
 28. [Fliegende Blätter für katholische Kirchen-Musik, 1873](https://www.digitale-sammlungen.de/de/view/bsb11034526?page=56) · DE  
    Chór w Uniechowie: 18 śpiewaków, wielu ze służby. — Tekst rozpoznany maszynowo · XII 2026
@@ -906,6 +916,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 100. [„Die Presse”, Toruń, nr 219, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_219_166717/page/n1) · DE  
    Relacja z manewrów: bitwa za Uniechowem 13 września — Odczyt ze skanu · XII 2026
+
+101. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+   Indeks pruskich list strat: 131 wpisów z miejscem Heinrichswalde, Kreis Schlochau, 108 różnych nazwisk z imieniem, 33 ze słowem „tot”. Także z przekręconą nazwą, na przykład Heinrichwalde. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
