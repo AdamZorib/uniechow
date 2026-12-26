@@ -234,6 +234,8 @@ Po polsku: 400 suchych dyszli z brzozy. [116](https://archive.org/details/kpbc.
 
 Hennecke miał tu majątek. Jesienią 1895 roku sejmik powiatu wybrał go do izby rolniczej, która reprezentowała gospodarzy z Prus Zachodnich. Z całego powiatu człuchowskiego weszło do niej dwóch ludzi. [115](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_259_257575/page/n1) W 1916 roku w majątku Henneckego wybuchł pożar. Czy to był wciąż ten sam człowiek, nie wiemy.
 
+Wcześniej, w styczniu 1889 roku, Hennecke z Uniechowa został zastępcą przewodniczącego w związku rolników z Uniechowa, [Barkowa](https://adamzorib.github.io/barkowo/) i [Strzeczony](https://adamzorib.github.io/strzeczona/#zwiazki1889). Rolnicy mieli razem kupować ziarno do siewu i sztuczne nawozy. [148](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
+
 ### Telefon na poczcie
 
 Telegraf działał we wsi od 1886 roku. [33](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=561) Od 1 kwietnia 1890 roku była tu agencja pocztowa, czyli mała poczta. Wcześniej listy roznoszono z Barkowa. W dni robocze posłaniec wychodził z [Cierzni](https://adamzorib.github.io/cierznie/) o dziewiątej rano i po godzinie był w Uniechowie. O piątej po południu szedł z listami w drugą stronę. [35](https://www.digitale-sammlungen.de/de/view/bsb11575916?page=126) W 1898 roku z poczty w Uniechowie można już było także zadzwonić, na przykład do Debrzna albo Człuchowa. Trzy minuty kosztowały 25 fenigów. Drugie tyle płaciło się za to, że ktoś poszedł po rozmówcę i przyprowadził go do aparatu. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
@@ -1207,6 +1209,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 147. [Atlas poewangelicku.pl, Bińcze (kopia z 14 XII 2026)](https://web.archive.org/web/20261214052107/https://poewangelicku.pl/przewodnik/dziedzictwo/de/bincze.html) · DE  
    Streszcza list księdza Kriegera do starostwa z 22 VII 1948. Opracowanie, nie sam dokument. — Sprawdzono ze źródłem · XII 2026
+
+148. [Konitzer Tageblatt, nr 39, 15 II 1889](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) · DE  
+   Wiadomość z Człuchowa z 13 lutego: dziesięć związków rolników. W trzecim Strzeczona, Barkowo i Uniechów. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
