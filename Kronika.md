@@ -410,7 +410,7 @@ Dzieci uczyły się w dwóch małych izbach. Przychodziły także z pegeerów 
 
 W kwietniu 1969 roku Uniechów wygrał wojewódzki konkurs na najgospodarniejszą wieś. Dostał 150 tysięcy złotych i postanowił powiększyć świetlicę. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69762) [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69799)
 
-W marcu tego samego roku państwowa firma z Koszalina szukała wsi, w których ktoś założy hodowlę jedwabników. Na jej liście był Uniechów, a także Strzeczona. [117](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69617) Piszemy o tym w [kronice Strzeczonej](https://adamzorib.github.io/strzeczona/). Wiosną 1973 roku młodzież przygotowała we wsi plac zabaw dla dzieci. [118](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72597)
+W marcu tego samego roku państwowa firma z Koszalina szukała wsi, w których ktoś założy hodowlę jedwabników. Na jej liście był Uniechów, a także Strzeczona. [117](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69617) Piszemy o tym w [kronice Strzeczony](https://adamzorib.github.io/strzeczona/). Wiosną 1973 roku młodzież przygotowała we wsi plac zabaw dla dzieci. [118](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72597)
 
 ### Sołtys i ulgi
 
