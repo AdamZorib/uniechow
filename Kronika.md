@@ -208,6 +208,20 @@ W 1894 roku drewniany kościół spłonął, ale wieża ocalała. Wiemy o tym
 
 Latem 1895 roku komisja objechała powiat i oceniła czternaście gospodarstw. Dwa z nich były w Uniechowie, u Remera i u Mielkego. Nagród nie zdobyli, ale każdy miał dostać od dwudziestu do trzydziestu marek na porządną gnojownię. Komisja martwiła się, że gnojówka spływa z podwórzy, a potem gospodarze za tysiące marek kupują nawozy. [95](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_229_257521/page/n9)
 
+### Kasa księdza Hackerta
+
+Pod koniec listopada 1895 roku gazeta wymieniła nowe [kasy Raiffeisena](https://adamzorib.github.io/czarne/slownik.html#raiffeisen) w Prusach Zachodnich. Jedna powstała w Uniechowie. Przewodniczył jej ksiądz August Hackert, katolicki proboszcz z Uniechowa. [110](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_277_257604/page/n4) [108](https://www.digitale-sammlungen.de/de/view/bsb11575910?page=228) Zimą 1876/77 parafia nie miała księdza. On dostał ją 31 grudnia 1883 roku. [109](https://www.digitale-sammlungen.de/de/view/bsb11459112?page=40)
+
+### Czterysta dyszli
+
+W marcu 1897 roku Hennecke z Uniechowa ogłosił w gazecie, że ma do sprzedania czterysta [dyszli](https://adamzorib.github.io/czarne/slownik.html#dyszel). Były brzozowe i suche. [112](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_068_264267/page/n9)
+
+![„400 Stück trockene, birkene Deichselstangen”](assets/u_dyszle1897.webp)
+
+Po polsku: 400 suchych dyszli z brzozy. [112](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_068_264267/page/n9)
+
+Hennecke miał tu majątek. Jesienią 1895 roku sejmik powiatu wybrał go do izby rolniczej, która reprezentowała gospodarzy z Prus Zachodnich. Z całego powiatu człuchowskiego weszło do niej dwóch ludzi. [111](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_259_257575/page/n1) W 1916 roku w majątku Henneckego wybuchł pożar. Czy to był wciąż ten sam człowiek, nie wiemy.
+
 ### Telefon na poczcie
 
 Telegraf działał we wsi od 1886 roku. [31](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=561) W 1898 roku z poczty w Uniechowie można już było także zadzwonić, na przykład do Debrzna albo Człuchowa. Trzy minuty kosztowały 25 fenigów. Drugie tyle płaciło się za to, że ktoś poszedł po rozmówcę i przyprowadził go do aparatu. [96](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
@@ -340,6 +354,8 @@ Dzieci uczyły się w dwóch małych izbach. Przychodziły także z pegeerów 
 
 W kwietniu 1969 roku Uniechów wygrał wojewódzki konkurs na najgospodarniejszą wieś. Dostał 150 tysięcy złotych i postanowił powiększyć świetlicę. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69762) [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69799)
 
+W marcu tego samego roku państwowa firma z Koszalina szukała wsi, w których ktoś założy hodowlę jedwabników. Na jej liście był Uniechów, a także Strzeczona. [113](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69617) Piszemy o tym w [kronice Strzeczonej](https://adamzorib.github.io/strzeczona/). Wiosną 1973 roku młodzież przygotowała we wsi plac zabaw dla dzieci. [114](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72597)
+
 ### Sołtys i ulgi
 
 Sołtys Konstanty Czerniak miał jedenaście hektarów i sprawował urząd od kilkunastu lat. Zbierał też podatki, a od nich zależały jego zarobki. Tyle że niemal wszyscy we wsi budowali się i korzystali z ulg. „Zmniejszyły się przez to moje zarobki, jako sołtysa i inkasenta podatków, ale za to wzrosły przywileje”, powiedział gazecie. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69799) Nad jeziorem wyrosła wtedy cała kolonia domów pod czerwoną dachówką. Brakowało w niej tylko prądu. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69799)
@@ -421,6 +437,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **11 IX 1891** — Wojskowe manewry za wsią. [98](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_214_245786/page/n1)
 
 **1894–1895** — Pożar kościoła i nowa nawa. [68](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82603) [55](https://polona.pl/preview/d8b1be25-ff1b-44ed-ab09-9727f5fb5e60)
+
+**XI 1895** — Gazeta wymienia nową kasę Raiffeisena w Uniechowie. [110](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_277_257604/page/n4)
 
 **IX 1899** — Piorun uderza w wieżę. [34](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_215_259460)
 
@@ -522,6 +540,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Brack i Schmidt** — przełożeni szkoły w 1872 roku
 
 **Korn, Wiese, Laude i Hoppe** — sołtys, gospodarz, nauczyciel i służący gromadzki w 1873 roku
+
+**August Hackert** — katolicki proboszcz od 31 grudnia 1883 roku, prowadził kasę pożyczkową
+
+**Hennecke** — właściciel majątku, członek izby rolniczej
 
 **Lorenz Remer** — nauczyciel, organista i dyrygent
 
@@ -965,6 +987,27 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 107. [Fliegende Blätter für katholische Kirchen-Musik, 1873](https://www.digitale-sammlungen.de/de/view/bsb11034526?page=56) · DE  
    Chór w Uniechowie: przewodniczy proboszcz Schweinefuß, uczy Remer, osiemnaście osób, wiele ze służby — Odczyt ze skanu · XII 2026
+
+108. [Amtsblatt der Regierung zu Marienwerder (Kwidzyn), 1884](https://www.digitale-sammlungen.de/de/view/bsb11575910?page=228) · DE  
+   S. 32: August Hackert dostaje parafię katolicką w Uniechowie — Tekst rozpoznany maszynowo · XII 2026
+
+109. [„Germania”, Berlin, nr 5, 6 I 1884](https://www.digitale-sammlungen.de/de/view/bsb11459112?page=40) · DE  
+   Wiadomość z 2 stycznia: 31 grudnia ksiądz Hackert objął parafię w Uniechowie — Tekst rozpoznany maszynowo · XII 2026
+
+110. [„Der Gesellige”, Grudziądz, nr 277, 26 XI 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_277_257604/page/n4) · DE  
+   Spis nowych kas Raiffeisena w Prusach Zachodnich — Odczyt ze skanu · XII 2026
+
+111. [„Der Gesellige”, Grudziądz, nr 259, 3 XI 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_259_257575/page/n1) · DE  
+   Sejmik powiatu człuchowskiego wybiera dwóch członków izby rolniczej, wiadomość z 1 listopada — Odczyt ze skanu · XII 2026
+
+112. [„Der Gesellige”, Grudziądz, nr 68, 21 III 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_068_264267/page/n9) · DE  
+   Ogłoszenie Henneckego: 400 brzozowych dyszli — Odczyt ze skanu · XII 2026
+
+113. [„Głos Koszaliński”, nr 59 (5102), 10 III 1969](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69617) · PL  
+   Ogłoszenie: gdzie można jeszcze założyć hodowlę jedwabników — Tekst rozpoznany maszynowo · XII 2026
+
+114. [„Głos Koszaliński”, nr 117, 27 IV 1973](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72597) · PL  
+   Co zrobiły wiosną koła młodzieży w powiecie człuchowskim — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
