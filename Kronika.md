@@ -26,7 +26,7 @@ Jest tam też zdanie, które brzmi jak dzisiejsze. Jezioro za wsią ma być wsp�
 
 ### Skarga Mertyna
 
-1 czerwca 1445 roku do wielkiego mistrza Konrada von Erlichshausena przyszedł w [Człuchowie](https://adamzorib.github.io/czluchow/) sołtys Mertyn. Skarżył się „ze smutkiem w sercu”. Jego dziadek Clauke oddał kiedyś zakonowi całą wieś Remmen, czterdzieści włók, a w zamian dostał dwanaście włók w Uniechowie. Ojciec Mertyna miał na to dokument, ale w czasie ostatnich wojen pismo spłonęło. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+1 czerwca 1445 roku do wielkiego mistrza Konrada von Erlichshausena przyszedł w Człuchowie sołtys Mertyn. Skarżył się „ze smutkiem w sercu”. Jego dziadek Clauke oddał kiedyś zakonowi całą wieś Remmen, czterdzieści włók, a w zamian dostał dwanaście włók w Uniechowie. Ojciec Mertyna miał na to dokument, ale w czasie ostatnich wojen pismo spłonęło. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 Wielki mistrz uwierzył i wystawił nowe. Mertyn miał za to stawać na wojnę konno i w zbroi. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Nazwa Remmen przetrwała koło [Sierpowa](https://adamzorib.github.io/sierpowo/). Nosiła ją tam jeszcze w dziewiętnastym wieku leśniczówka. To najpewniej ślad tamtej wsi.
 
@@ -90,7 +90,7 @@ Zamek w Człuchowie, 23 kwietnia 1712 roku. Druk z 1935 roku. [13](https://p
 
 ### Wieża z 1741 roku
 
-W 1741 roku stanął nowy drewniany kościół. W 1758 roku Johannes von Junk namalował do niego cztery obrazy świętych. [11](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) Obrazki Junka z tego samego roku miał też kościół w [Cierzniach](https://adamzorib.github.io/cierznie/). Konserwator zapisał tam jednak imię Baltazar. [56](https://polona.pl/preview/84def1f1-8289-4f22-8222-a096190e556d) Wieża z 1741 roku stoi do dziś. [55](https://polona.pl/preview/d8b1be25-ff1b-44ed-ab09-9727f5fb5e60)
+W 1741 roku stanął nowy drewniany kościół. W 1758 roku Johannes von Junk namalował do niego cztery obrazy świętych. [11](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9) Obrazki Junka z tego samego roku miał też kościół w Cierzniach. Konserwator zapisał tam jednak imię Baltazar. [56](https://polona.pl/preview/84def1f1-8289-4f22-8222-a096190e556d) Wieża z 1741 roku stoi do dziś. [55](https://polona.pl/preview/d8b1be25-ff1b-44ed-ab09-9727f5fb5e60)
 
 ![Wieża, która przetrwała pożar](assets/wieza.webp)
 
@@ -266,6 +266,14 @@ W piątek 6 września Wilhelm stanął na kwaterze u gospodarza Hahlwega. Pote
 
 Tydzień później, 13 września, główna ćwiczebna bitwa dnia rozegrała się za Uniechowem. Żadna strona nie wygrała. [99](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_219_166717/page/n1)
 
+### Pani Treue szuka zarządcy
+
+We wsi był jeszcze jeden duży majątek, rodziny Treue. Miał 750 mórg, prawie 200 hektarów. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UY7ZFB5XMMQ42JY6CSQFTU5UUR42D7NE?issuepage=11) Na początku wojny właściciel służył w wojsku. Dowodził składem koni i dostał Żelazny Krzyż. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GCKQK6JNW45DN4LU4AXSCQ5CPCTTJ6QE?issuepage=5)
+
+W marcu 1915 roku ogłoszenie do berlińskiej gazety podpisała „Frau Treue”, czyli pani Treue. Szukała zarządcy, godnego zaufania i energicznego. Na końcu dodała: „Polnische Sprache erwünscht”, czyli znajomość polskiego mile widziana. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UY7ZFB5XMMQ42JY6CSQFTU5UUR42D7NE?issuepage=11) Pięć lat wcześniej w całej wsi tylko kilka osób podało w spisie język polski. [39](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) Z kim zarządca miał rozmawiać po polsku, ogłoszenie nie wyjaśnia.
+
+Zarządcy szukał wtedy też drugi dwór. Miał 1000 mórg i maszyny na prąd. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XJPSUT3UDR6XCJMAX2HU4QMLWBBEJKKN?issuepage=4) W lipcu pisał już, że może się zgłosić także inwalida wojenny. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AHMJRTR5SUMO2XY5TGO72WFKXNUNY7CU?issuepage=8) W sierpniu 1916 roku ktoś z rodziny Treue chciał kupić chude gęsi, młode indyki i małe kaczki. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YZ6JXU2QSJ5EXRLQY3HQ2BU2NESOTABL?issuepage=8)
+
 ### Jedna owca
 
 9 lipca 1916 roku, krótko po pierwszej w nocy, wybuchł pożar w majątku Henneckego. Paliło się w czterech miejscach naraz. Spłonęły owczarnia, wozownia i stodoła, a w nich około dwustu owiec. „Uratowano tylko jedną owcę”. Podejrzewano zbiegłego więźnia, który w poprzednich dniach włamywał się w okolicy. [43](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_161_169796/page/n1/mode/1up) Czy to był on, gazeta nie rozstrzyga.
@@ -294,6 +302,12 @@ Johann Stolpmann był ranny na listach z marca 1915 i z maja 1916 roku. W s
 
 ## 1918–1945 · Droga pełna wozów
 
+### Saperzy we wsi
+
+Wiosną 1920 roku w Uniechowie stał batalion saperów. Wiemy o tym z listu gończego. 21 maja jego dowódca kazał szukać żołnierza, który uciekł. Podejrzewano go o kradzież, przywłaszczenie pieniędzy pocztowych i podrobienie dokumentów. Kto go złapie, miał go oddać do wojskowego aresztu w Harburgu nad Łabą albo najbliższej władzy wojskowej. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/M7PUCU7XCODIOCJQL62R5DBY2KR3XCNU?issuepage=6)
+
+W czerwcu ten sam batalion pisał już z [Cierzni](https://adamzorib.github.io/cierznie/) i szukał następnego uciekiniera. Miał osiemnaście lat. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Y4L6AIJLQPU4JQRZH23LXOICGWN65VPL?issuepage=3) Po co saperzy tu przyjechali i jak długo zostali, gazety nie piszą.
+
 ### Kolej, której nie było
 
 W 1925 roku gmina razem ze Skowarnkami miała 1004 mieszkańców. [44](http://web.archive.org/web/2016/http://gemeinde.heinrichswalde.kreis-schlochau.de/) W szkole uczyło się 154 dzieci, dokładnie połowa katolików i połowa ewangelików. [45](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n80/mode/1up) W 1930 roku w Berlinie złożono wniosek o budowę kolei z Debrzna przez Uniechów do [Biskupnicy](https://adamzorib.github.io/biskupnica/). [46](https://www.digitale-sammlungen.de/de/view/bsb00000126?page=954) Tej linii też nie zbudowano. [47](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
@@ -308,6 +322,14 @@ Początek artykułu doktora Metschiesa z Uniechowa. [93](https://archive.org/de
 
 Dwa tygodnie później zachorował koń z powozu, kiedy jego pani była w gościach. Tym razem Metschies patrzył na zegarek. Zastrzyk zadziałał po dziewięciu minutach. Koń wrócił do domu, około sześciu kilometrów, z jeźdźcem na grzbiecie. Nie zawsze się udawało. Pewien właściciel sam podawał klaczy lekarstwo łyżką, a po doktora posłał dopiero po sześciu godzinach. Było za późno. Metschies opisał dziewiętnaście takich koni w piśmie dla weterynarzy. [93](https://archive.org/details/dtw-35/page/n860)
 
+### Osiem godzin z Człuchowa
+
+21 stycznia 1929 roku drogą z [Człuchowa](https://adamzorib.github.io/czluchow/) do Uniechowa jechały samochody rajdowe. Wystartowały w Rydze, a metę miały w Monte Carlo, nad Morzem Śródziemnym. Droga była zasypana śniegiem. W linii prostej to około 17 kilometrów. Przejazd trwał osiem godzin. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CAAT377G7W3B5PQTUEDYJSB5UZHV3UV4?issuepage=3)
+
+Uczestnicy rajdu sami odkopywali przejazd. Ludzie na saniach, które jechały z naprzeciwka, radzili im dać spokój, bo i tak nie przejadą. [126](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AJJLJJLFK7HONCILQVYWAABE2KALD2G5?issuepage=6) W najgorszych miejscach samochody ciągnęły konie. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CAAT377G7W3B5PQTUEDYJSB5UZHV3UV4?issuepage=3) [126](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AJJLJJLFK7HONCILQVYWAABE2KALD2G5?issuepage=6) Około drugiej po południu siedem wozów minęło ostatnią zaspę i ruszyło przez Jastrowie do Berlina. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CAAT377G7W3B5PQTUEDYJSB5UZHV3UV4?issuepage=3)
+
+Czyje to były konie i czy pomagał ktoś z Uniechowa, relacje nie podają. Więcej o tym dniu jest w [kronice Człuchowa](https://adamzorib.github.io/czluchow/#rajd1929).
+
 ### Brzozy przy murze
 
 Kalendarz powiatu wałeckiego na 1930 rok wydrukował wiersz „Cztery groby w Zaduszki”. Napisał go Gregor Remer. Uniechów był jego rodzinną wsią, ale on mieszkał już daleko, pod Düsseldorfem. [91](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1930_300.169168254/page/n33) Pochodził najpewniej z rodziny nauczyciela Remera, tego od chóru.
@@ -317,6 +339,20 @@ Wspominał tutejszy cmentarz. „W jasnych rzędach przy murze stoją brzozy po
 ![Cztery groby w Zaduszki](assets/u_remer1930p.webp)
 
 Pierwsza zwrotka wiersza Gregora Remera, wydrukowana w kalendarzu na 1930 rok. [91](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1930_300.169168254/page/n33)
+
+### Erna Lewy i Fritz Caminer
+
+W marcu 1877 roku sąd wpisał do rejestru firm kupca z Uniechowa. Nazywał się Ruben Lewy. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4BS5BBT2CGJEUEPJWQCLUWUU2MOXP3WI?issuepage=13) Po pierwszej wojnie była tu firma Wolfa Lewy’ego. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7Q3HQJU5GRDDH4JDGYXG2J7W2V4ALN6H?issuepage=33) Czy on i Ruben byli rodziną, nie wiemy.
+
+We wrześniu 1921 roku berlińska gazeta wydrukowała zawiadomienie o zaręczynach. Erna Lewy z Uniechowa miała wyjść za Fritza Caminera. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CO3DRJAALQ6SKD3W32FX4QI7WXQMQGSK?issuepage=10) Pół roku później Fritz przejął firmę. W nazwie zostało nazwisko Lewy: „W. Lewy, Inhaber F. Caminer”, czyli „właściciel F. Caminer”. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7Q3HQJU5GRDDH4JDGYXG2J7W2V4ALN6H?issuepage=33) W styczniu 1926 roku urodził się im w Uniechowie syn Rudi. [129](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BHBS7CNV4UWPK4R2A73IXBDCBIYCFAUY?issuepage=1) W listopadzie 1928 roku firmę wykreślono z rejestru. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TI4Y5YO3IJ4TEXGYQPPN6QC5SOP5K22Z?issuepage=18) Drugi syn, Werner, urodził się w 1932 roku już w Jastrowiu. [129](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BHBS7CNV4UWPK4R2A73IXBDCBIYCFAUY?issuepage=1)
+
+![Erna Lewy i Fritz Caminer](assets/u_caminer1921.webp)
+
+Zawiadomienie o zaręczynach w berlińskiej gazecie. „Verlobte” znaczy „narzeczeni”. Heinrichswalde to Uniechów. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CO3DRJAALQ6SKD3W32FX4QI7WXQMQGSK?issuepage=10)
+
+We wrześniu 1935 roku gazeta napisała o „Żydzie Caminerze” z Jastrowia. Miał uderzyć chłopca z Jungvolku, nazistowskiej organizacji dla dzieci. Najpierw zamknięto go bez sądu, w tak zwanym areszcie ochronnym. Potem sąd w Pile skazał go na miesiąc więzienia. Notatkę rozesłało biuro prasowe nazistowskiej młodzieży, więc znamy tylko tę jedną wersję. [128](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5KOJ5ATSBD34TF6ZNTKKLYMAKLCT3CMC?issuepage=4) Imienia nie podano. Mógł to być Fritz, ale pewności nie ma.
+
+8 listopada 1938 roku urzędowa gazeta wydrukowała listę ludzi, którym odebrano niemieckie obywatelstwo. Są na niej Fritz Caminer, urodzony w [Czarnem](https://adamzorib.github.io/czarne/miasto/), Erna z domu Lewy, urodzona w Uniechowie, i obaj synowie. Rudi miał dwanaście lat, a Werner sześć. [129](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BHBS7CNV4UWPK4R2A73IXBDCBIYCFAUY?issuepage=1) Tak karano ludzi, którzy byli już za granicą. [130](https://de.wikipedia.org/wiki/Gesetz_%C3%BCber_den_Widerruf_von_Einb%C3%BCrgerungen_und_die_Aberkennung_der_deutschen_Staatsangeh%C3%B6rigkeit) Rodzina najpewniej więc wyjechała z Niemiec. Dokąd i co się z nią stało, nie wiemy.
 
 ### Sześćdziesięciu jeńców
 
@@ -432,6 +468,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1874** — Chór traci trzy sopranistki. [28](https://www.digitale-sammlungen.de/de/view/bsb11179855?page=44)
 
+**9 III 1877** — Firma kupca Rubena Lewy’ego trafia do rejestru. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4BS5BBT2CGJEUEPJWQCLUWUU2MOXP3WI?issuepage=13)
+
 **15 XI 1886** — We wsi działa telegraf. [31](https://www.digitale-sammlungen.de/de/view/bsb11575912?page=561)
 
 **11 IX 1891** — Wojskowe manewry za wsią. [98](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_214_245786/page/n1)
@@ -452,13 +490,23 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1914–1919** — Listy strat z wojny. Przy 33 nazwiskach słowo „nie żyje”. [100](https://doi.org/10.5281/zenodo.18330751)
 
+**III 1915** — Pani Treue szuka zarządcy, najlepiej ze znajomością polskiego. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UY7ZFB5XMMQ42JY6CSQFTU5UUR42D7NE?issuepage=11)
+
 **9 VII 1916** — Pożar u Henneckego. [43](https://archive.org/details/kpbc.umk.pl.KM_01427_1916_161_169796/page/n1/mode/1up)
 
 **29 IV 1917** — Ginie porucznik von Ingersleben, później pochowany w Uniechowie. [92](https://archive.org/details/von-schoenermarck-helden-gedenkmappe-des-deutschen-adels-1921/page/n158)
 
+**21 V 1920** — Batalion saperów szuka zbiegłego żołnierza. [121](https://www.deutsche-digitale-bibliothek.de/newspaper/item/M7PUCU7XCODIOCJQL62R5DBY2KR3XCNU?issuepage=6)
+
+**16 III 1922** — Fritz Caminer przejmuje firmę Lewych. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7Q3HQJU5GRDDH4JDGYXG2J7W2V4ALN6H?issuepage=33)
+
 **1 V 1927** — 154 uczniów w jednej szkole. [45](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n80/mode/1up)
 
+**21 I 1929** — Rajd do Monte Carlo grzęźnie w śniegu. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CAAT377G7W3B5PQTUEDYJSB5UZHV3UV4?issuepage=3)
+
 **1930** — Wiersz o cmentarzu w Uniechowie. [91](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1930_300.169168254/page/n33)
+
+**8 XI 1938** — Czworo Caminerów traci niemieckie obywatelstwo. [129](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BHBS7CNV4UWPK4R2A73IXBDCBIYCFAUY?issuepage=1)
 
 **IX 1944** — 60 francuskich jeńców w okręgu Uniechów. [79](http://stalag2b.free.fr/KO5caen%20063.jpg)
 
@@ -556,6 +604,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Rudolf von Ingersleben** — porucznik, poległ w 1917 roku
 
 **dr Metschies** — weterynarz, 1925 rok
+
+**Fritz i Erna Caminerowie** — kupiec i jego żona z domu Lewy, w 1938 roku stracili obywatelstwo
 
 **Gregor Remer** — autor wiersza z 1930 roku
 
@@ -1008,6 +1058,54 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 114. [„Głos Koszaliński”, nr 117, 27 IV 1973](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72597) · PL  
    Co zrobiły wiosną koła młodzieży w powiecie człuchowskim — Tekst rozpoznany maszynowo · XII 2026
+
+115. [„Deutscher Reichsanzeiger”, 12 III 1877](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4BS5BBT2CGJEUEPJWQCLUWUU2MOXP3WI?issuepage=13) · DE  
+   S. 13: wpis firmy „R. Lewy” do rejestru, 9 marca 1877 — Odczyt ze skanu · XII 2026
+
+116. [„Deutsche Tageszeitung”, 16 I 1915](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GCKQK6JNW45DN4LU4AXSCQ5CPCTTJ6QE?issuepage=5) · DE  
+   S. 5: lista odznaczonych, wśród nich J. K. Treue z Heinrichswalde — Odczyt ze skanu · XII 2026
+
+117. [„Deutsche Tageszeitung”, 16 III 1915](https://www.deutsche-digitale-bibliothek.de/newspaper/item/UY7ZFB5XMMQ42JY6CSQFTU5UUR42D7NE?issuepage=11) · DE  
+   S. 11: ogłoszenie pani Treue: posada dla zarządcy — Odczyt ze skanu · XII 2026
+
+118. [„Deutsche Tageszeitung”, 4 V 1915](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XJPSUT3UDR6XCJMAX2HU4QMLWBBEJKKN?issuepage=4) · DE  
+   S. 4: ogłoszenie majątku Heinrichswalde: 1000 mórg i napęd elektryczny — Odczyt ze skanu · XII 2026
+
+119. [„Deutsche Tageszeitung”, 30 VII 1915](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AHMJRTR5SUMO2XY5TGO72WFKXNUNY7CU?issuepage=8) · DE  
+   S. 8: ogłoszenie majątku Heinrichswalde: posada także dla inwalidy wojennego — Odczyt ze skanu · XII 2026
+
+120. [„Deutsche Tageszeitung”, 17 VIII 1916](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YZ6JXU2QSJ5EXRLQY3HQ2BU2NESOTABL?issuepage=8) · DE  
+   S. 8: ogłoszenie: Treue kupi chude gęsi, młode indyki i małe kaczki — Odczyt ze skanu · XII 2026
+
+121. [„Harburger Anzeigen und Nachrichten”, 3 VI 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/M7PUCU7XCODIOCJQL62R5DBY2KR3XCNU?issuepage=6) · DE  
+   S. 6: list gończy, Heinrichswalde, 21 maja 1920 — Odczyt ze skanu · XII 2026
+
+122. [„Harburger Anzeigen und Nachrichten”, 21 VI 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/Y4L6AIJLQPU4JQRZH23LXOICGWN65VPL?issuepage=3) · DE  
+   S. 3: list gończy, Peterswalde, 16 czerwca 1920 — Odczyt ze skanu · XII 2026
+
+123. [„Berliner Tageblatt”, 25 IX 1921](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CO3DRJAALQ6SKD3W32FX4QI7WXQMQGSK?issuepage=10) · DE  
+   S. 10: zaręczyny Erny Lewy i Fritza Caminera — Odczyt ze skanu · XII 2026
+
+124. [„Deutscher Reichsanzeiger”, 1 IV 1922](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7Q3HQJU5GRDDH4JDGYXG2J7W2V4ALN6H?issuepage=33) · DE  
+   S. 33: firma Wolf Lewy przechodzi na Fritza Caminera, wpis z 16 marca 1922 — Odczyt ze skanu · XII 2026
+
+125. [„Deutsche allgemeine Zeitung”, 22 I 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CAAT377G7W3B5PQTUEDYJSB5UZHV3UV4?issuepage=3) · DE  
+   S. 3: relacja z rajdu z Rygi do Monte Carlo, odcinek z Człuchowa do Uniechowa — Odczyt ze skanu · XII 2026
+
+126. [„Berliner Börsen-Zeitung”, 3 II 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AJJLJJLFK7HONCILQVYWAABE2KALD2G5?issuepage=6) · DE  
+   S. 6: wspomnienie uczestnika rajdu, który jechał jednym z samochodów Steyr — Odczyt ze skanu · XII 2026
+
+127. [„Deutscher Reichsanzeiger”, 17 I 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TI4Y5YO3IJ4TEXGYQPPN6QC5SOP5K22Z?issuepage=18) · DE  
+   S. 18: firma W. Lewy, właściciel F. Caminer, wykreślona w listopadzie 1928 roku — Odczyt ze skanu · XII 2026
+
+128. [„Mitteldeutschland. Saale-Zeitung”, 23 IX 1935](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5KOJ5ATSBD34TF6ZNTKKLYMAKLCT3CMC?issuepage=4) · DE  
+   S. 4: notatka biura prasowego Hitlerjugend o wyroku w Pile. Prasa sterowana przez nazistów — Odczyt tekstu maszynowego · XII 2026
+
+129. [„Deutscher Reichsanzeiger”, 8 XI 1938](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BHBS7CNV4UWPK4R2A73IXBDCBIYCFAUY?issuepage=1) · DE  
+   S. 1: lista osób, którym odebrano obywatelstwo, a na niej czworo Caminerów — Odczyt ze skanu · XII 2026
+
+130. [Ustawa z 14 lipca 1933 roku o odbieraniu obywatelstwa, niemiecka Wikipedia](https://de.wikipedia.org/wiki/Gesetz_%C3%BCber_den_Widerruf_von_Einb%C3%BCrgerungen_und_die_Aberkennung_der_deutschen_Staatsangeh%C3%B6rigkeit) · DE  
+   Obywatelstwo można było odebrać ludziom, którzy przebywali za granicą — Opracowanie wtórne · odczyt XII 2026
 
 ## O opracowaniu
 
