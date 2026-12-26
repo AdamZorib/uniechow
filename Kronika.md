@@ -212,6 +212,8 @@ Latem 1895 roku komisja objechała powiat i oceniła czternaście gospodarstw.
 
 Pod koniec listopada 1895 roku gazeta wymieniła nowe [kasy Raiffeisena](https://adamzorib.github.io/czarne/slownik.html#raiffeisen) w Prusach Zachodnich. Jedna powstała w Uniechowie. Przewodniczył jej ksiądz August Hackert, katolicki proboszcz z Uniechowa. [110](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_277_257604/page/n4) [108](https://www.digitale-sammlungen.de/de/view/bsb11575910?page=228) Zimą 1876/77 parafia nie miała księdza. On dostał ją 31 grudnia 1883 roku. [109](https://www.digitale-sammlungen.de/de/view/bsb11459112?page=40)
 
+Statut kasy miał datę 10 listopada 1895 roku. [138](https://www.deutsche-digitale-bibliothek.de/newspaper/item/L3RJEGGTBGO2BVM7T6MEXYRBOWASPPHR?issuepage=24)
+
 ### Czterysta dyszli
 
 W marcu 1897 roku Hennecke z Uniechowa ogłosił w gazecie, że ma do sprzedania czterysta [dyszli](https://adamzorib.github.io/czarne/slownik.html#dyszel). Były brzozowe i suche. [112](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_068_264267/page/n9)
@@ -342,7 +344,7 @@ Pierwsza zwrotka wiersza Gregora Remera, wydrukowana w kalendarzu na 1930 rok. 
 
 ### Erna Lewy i Fritz Caminer
 
-W marcu 1877 roku sąd wpisał do rejestru firm kupca z Uniechowa. Nazywał się Ruben Lewy. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4BS5BBT2CGJEUEPJWQCLUWUU2MOXP3WI?issuepage=13) Po pierwszej wojnie była tu firma Wolfa Lewy’ego. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7Q3HQJU5GRDDH4JDGYXG2J7W2V4ALN6H?issuepage=33) Czy on i Ruben byli rodziną, nie wiemy.
+W marcu 1877 roku sąd wpisał do rejestru firm kupca z Uniechowa. Nazywał się Ruben Lewy. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4BS5BBT2CGJEUEPJWQCLUWUU2MOXP3WI?issuepage=13) Po pierwszej wojnie była tu firma Wolfa Lewy’ego. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7Q3HQJU5GRDDH4JDGYXG2J7W2V4ALN6H?issuepage=33) Czy on i Ruben byli rodziną, nie wiemy. Wiemy tylko, że firma „R. Lewy” przeszła na Wolfa. W lutym 1903 roku dostała nazwę „Wolf Lewy”. [139](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PTFVPWTIA35TW27ZK7GI75LMLA5SANUJ?issuepage=33)
 
 We wrześniu 1921 roku berlińska gazeta wydrukowała zawiadomienie o zaręczynach. Erna Lewy z Uniechowa miała wyjść za Fritza Caminera. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/CO3DRJAALQ6SKD3W32FX4QI7WXQMQGSK?issuepage=10) Pół roku później Fritz przejął firmę. W nazwie zostało nazwisko Lewy: „W. Lewy, Inhaber F. Caminer”, czyli „właściciel F. Caminer”. [124](https://www.deutsche-digitale-bibliothek.de/newspaper/item/7Q3HQJU5GRDDH4JDGYXG2J7W2V4ALN6H?issuepage=33) W styczniu 1926 roku urodził się im w Uniechowie syn Rudi. [129](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BHBS7CNV4UWPK4R2A73IXBDCBIYCFAUY?issuepage=1) W listopadzie 1928 roku firmę wykreślono z rejestru. [127](https://www.deutsche-digitale-bibliothek.de/newspaper/item/TI4Y5YO3IJ4TEXGYQPPN6QC5SOP5K22Z?issuepage=18) Drugi syn, Werner, urodził się w 1932 roku już w Jastrowiu. [129](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BHBS7CNV4UWPK4R2A73IXBDCBIYCFAUY?issuepage=1)
 
@@ -1157,6 +1159,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 137. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 17 IX 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82645) · PL  
    S. 8: dożynki gminy Debrzno w Uniechowie. — Tekst rozpoznany maszynowo · XII 2026
+
+138. [Deutscher Reichsanzeiger, 2 XII 1895](https://www.deutsche-digitale-bibliothek.de/newspaper/item/L3RJEGGTBGO2BVM7T6MEXYRBOWASPPHR?issuepage=24) · DE  
+   S. 24, rejestr spółdzielni sądu w Debrznie: „Heinrichswalder Darlehnskassenverein”, statut z 10 XI 1895. — Odczyt ze skanu · XII 2026
+
+139. [Deutscher Reichsanzeiger, 16 II 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/PTFVPWTIA35TW27ZK7GI75LMLA5SANUJ?issuepage=33) · DE  
+   S. 33, sąd w Debrznie, 7 II 1903: firma „R. Lewy” przeszła na Wolfa Lewy’ego i nazywa się teraz „Wolf Lewy”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
