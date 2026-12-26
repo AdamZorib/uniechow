@@ -368,9 +368,13 @@ Mieszkańcy uciekali wozami. Według gazety z 1967 roku ich kolumnę stratowa�
 
 ## Od 1945 · Majster aż z Grudziądza
 
+### Furmanka dla poczty
+
+Wiosną 1945 roku do [Debrzna](https://adamzorib.github.io/debrzno/) przysłano naczelnika polskiej poczty. [Dwaj listonosze](https://adamzorib.github.io/debrzno/#poczta1945) wozili listy na rowerach aż do Człuchowa. Dopiero po kilku miesiącach udało się zdobyć furmankę. Przyszła z Uniechowa. Odtąd przesyłki jechały wozem do Lipki, a stamtąd pociągiem. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59939) Naczelnik poczty opowiedział o tym po pięćdziesięciu pięciu latach. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59939) Czyja była furmanka, nie wiemy.
+
 ### Uniechów
 
-27 maja 1947 roku ogłoszono urzędową nazwę: Uniechów. [53](https://archive.org/details/jbc.bj.uj.edu.pl.0008_NDIGCZAS038538_106406089) Od 1971 roku wieś należy do Debrzna. [57](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410)
+27 maja 1947 roku ogłoszono urzędową nazwę: Uniechów. [53](https://archive.org/details/jbc.bj.uj.edu.pl.0008_NDIGCZAS038538_106406089) Jesienią 1954 roku wieś weszła do [gromady](https://adamzorib.github.io/czarne/slownik.html#gromada) w [Barkowie](https://adamzorib.github.io/barkowo/). [132](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) Od 1971 roku wieś należy do Debrzna. [57](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410)
 
 ### Sto sześćdziesiąt sześć rodzin
 
@@ -404,17 +408,33 @@ W kwietniu 1970 roku kierowca z Człuchowa przywiózł znajomych na zabawę d
 
 Około 1992 roku gmina Debrzno podpisała umowę o partnerstwie z niemiecką gminą Weinbach. Według gazety zaczęło się od mieszkańca tamtej gminy, który pochodził z Uniechowa i zaproponował Polakom współpracę. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67440)
 
+### Na wydmach
+
+W październiku 1995 roku gazeta wydrukowała zdjęcie z ruchomych wydm nad morzem. Fotoreporter spotkał tam trzydziestu pięciu uczniów z Uniechowa. Za wycieczkę zapłacili rodzice. Dzieci były też w Smołdzinie i w Klukach. [134](https://bibliotekacyfrowa.eu/dlibra/publication/edition/83811)
+
+Kilka dni wcześniej gazeta pisała o szosie koło Uniechowa. Drogowcy wypróbowywali na niej nową nawierzchnię. Wystarczała warstwa półtora centymetra. Sposób sprowadzono z Niemiec. [133](https://bibliotekacyfrowa.eu/dlibra/publication/edition/83682)
+
 ### Szkoła z ostoją
 
 W 2001 roku szkole groziło zamknięcie. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67571) Dwa lata później uczyło się w niej stu dwóch uczniów, wielu dowożonych z Cierzni, Barkowa, Uniechówka i Skowarnek. Za szkołą rodzice pomogli posadzić drzewa i krzewy. Nazwali to miejsce ostoją przyrody. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74543)
 
 ### Niedziela pod napięciem
 
-Prądu bywało też za dużo. W niedzielę 30 maja 2004 roku w Uniechowie, Cierzniach i sąsiednich wsiach zaczęły dymić telewizory, a żarówki „dosłownie strzelały”. Kto był ostrożniejszy, wynosił sprzęt przed dom. Napięcie w sieci było zbyt wysokie. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78234)
+W niedzielę 30 maja 2004 roku w Uniechowie, Cierzniach i sąsiednich wsiach zaczęły dymić telewizory, a żarówki „dosłownie strzelały”. Kto był ostrożniejszy, wynosił sprzęt przed dom. Napięcie w sieci było zbyt wysokie. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78234)
 
 ### Cztery lampy
 
 W 2005 roku spierano się o światło. Na wybudowaniach w stronę Skowarnek stanęły cztery latarnie. Wszystkie na odcinku stu pięćdziesięciu metrów. „Miały być 4 lampy, ale koło poszczególnych gospodarstw”, mówił jeden z mieszkańców. Burmistrz odpowiadał, że lamp nie stawia się przy każdym samotnym domu. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81764)
+
+### Rzeźby ze śniegu
+
+Zimą 2006 roku świetlica w Uniechowie i stowarzyszenie z Debrzna dostały od fundacji dwa tysiące złotych na ferie dla dzieci. Był kulig, bal przebierańców, muzeum w Człuchowie i basen w Chojnicach. Dzieci lepiły rzeźby ze śniegu. Codziennie dostawały zupę z bułką, a na koniec mamy upiekły pączki i chrust. [135](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81571)
+
+### Dwie tradycje
+
+We wrześniu 2007 roku gazeta opisała dożynki w Uniechowie. Najpierw była msza. Potem korowód przeszedł z kościoła do świetlicy, gdzie podzielono chleb z nowej mąki. Bawiono się do białego rana. Święto łączyło zwyczaje polskie i ukraińskie, bo wielu mieszkańców to potomkowie ludzi przesiedlonych w akcji „Wisła”. [136](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82263) Jakie to były zwyczaje, gazeta nie napisała.
+
+Potem mieszkańcy wygrali konkurs na wieniec. Dzięki temu w 2010 roku dożynki całej gminy odbyły się u nich. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82642) Wystąpiły zespoły ludowe, a bawiono się „na chłopską nutę z Boryną i Jagną”. [137](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82645)
 
 ### „Nasz największy atut”
 
@@ -514,11 +534,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **25 II 1945** — Uniechów w radzieckim komunikacie wojennym. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70796)
 
+**1945** — Poczta w Debrznie dostaje, najpewniej jeszcze w tym roku, furmankę z Uniechowa. [131](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59939)
+
 **27 V 1947** — Urzędowa nazwa Uniechów. [53](https://archive.org/details/jbc.bj.uj.edu.pl.0008_NDIGCZAS038538_106406089)
 
 **14 IX 1947** — 114 rodzin polskich i 52 ukraińskie. [72](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
 **12 II 1948** — Ogłoszenie w sprawie Anastazji Kopackiej. [54](https://polona.pl/preview/31f129d2-2d07-428f-abcb-45283e9ef640)
+
+**1954** — Uniechów w gromadzie Barkowo. [132](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
 
 **20 XII 1965** — Wieża w rejestrze zabytków. [55](https://polona.pl/preview/d8b1be25-ff1b-44ed-ab09-9727f5fb5e60)
 
@@ -526,9 +550,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1971** — Wieś przechodzi do Debrzna. [57](https://archive.org/details/jbc.bj.uj.edu.pl.0010_NDIGCZAS038527_106118410)
 
+**X 1995** — Gazeta o uczniach z Uniechowa na wydmach nad morzem. [134](https://bibliotekacyfrowa.eu/dlibra/publication/edition/83811)
+
 **2004** — Awaria sieci: dymią telewizory. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78234)
 
+**IX 2007** — Gazeta o dożynkach, które łączyły zwyczaje polskie i ukraińskie. [136](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82263)
+
 **VIII 2010** — Gazeta pyta o plany na jezioro. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82642)
+
+**IX 2010** — Gazeta o dożynkach gminy Debrzno w Uniechowie. [137](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82645)
 
 ## Liczby, nazwy, osoby
 
@@ -1106,6 +1136,27 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 130. [Ustawa z 14 lipca 1933 roku o odbieraniu obywatelstwa, niemiecka Wikipedia](https://de.wikipedia.org/wiki/Gesetz_%C3%BCber_den_Widerruf_von_Einb%C3%BCrgerungen_und_die_Aberkennung_der_deutschen_Staatsangeh%C3%B6rigkeit) · DE  
    Obywatelstwo można było odebrać ludziom, którzy przebywali za granicą — Opracowanie wtórne · odczyt XII 2026
+
+131. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 17 XI 2000, nr 46 (107)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59939) · PL  
+   S. 8: wspomnienia pierwszego powojennego naczelnika poczty w Debrznie, furmanka z Uniechowa. — Tekst rozpoznany maszynowo · XII 2026
+
+132. [Dziennik Urzędowy Wojewódzkiej Rady Narodowej w Koszalinie, 27 XI 1954, nr 17, poz. 72](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) · PL  
+   Uchwała z 5 X 1954, § 3 pkt 2: gromada Barkowo z dotychczasowych gromad Barkowo i Uniechów z gminy Strzeczona. — Tekst rozpoznany maszynowo · XII 2026
+
+133. [Głos Pomorza, 2 X 1995, nr 228](https://bibliotekacyfrowa.eu/dlibra/publication/edition/83682) · PL  
+   S. 4: nowa nawierzchnia na drodze nr 22 koło Uniechowa. — Tekst rozpoznany maszynowo · XII 2026
+
+134. [Głos Pomorza, 7–8 X 1995, nr 233](https://bibliotekacyfrowa.eu/dlibra/publication/edition/83811) · PL  
+   S. 1: uczniowie z Uniechowa na wydmach w Słowińskim Parku Narodowym. — Tekst rozpoznany maszynowo · XII 2026
+
+135. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 24 II 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81571) · PL  
+   S. 5: ferie w świetlicy w Uniechowie. — Tekst rozpoznany maszynowo · XII 2026
+
+136. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 28 IX 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82263) · PL  
+   S. 12: sołeckie dożynki w Uniechowie, tradycje polskie i ukraińskie. — Tekst rozpoznany maszynowo · XII 2026
+
+137. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 17 IX 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82645) · PL  
+   S. 8: dożynki gminy Debrzno w Uniechowie. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
