@@ -400,6 +400,14 @@ Sołtys Konstanty Czerniak miał jedenaście hektarów i sprawował urząd od k
 
 W kwietniu 1970 roku kierowca z Człuchowa przywiózł znajomych na zabawę do Uniechowa. Służbową ciężarówką marki Żubr. Wracał po alkoholu i uderzył w drzewo. Jedna osoba była ranna, a on dostał dwa lata więzienia. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70644)
 
+### Przyjaźń z Weinbach
+
+Około 1992 roku gmina Debrzno podpisała umowę o partnerstwie z niemiecką gminą Weinbach. Według gazety zaczęło się od mieszkańca tamtej gminy, który pochodził z Uniechowa i zaproponował Polakom współpracę. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67440)
+
+### Szkoła z ostoją
+
+W 2001 roku szkole groziło zamknięcie. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67571) Dwa lata później uczyło się w niej stu dwóch uczniów, wielu dowożonych z Cierzni, Barkowa, Uniechówka i Skowarnek. Za szkołą rodzice pomogli posadzić drzewa i krzewy. Nazwali to miejsce ostoją przyrody. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74543)
+
 ### Niedziela pod napięciem
 
 Prądu bywało też za dużo. W niedzielę 30 maja 2004 roku w Uniechowie, Cierzniach i sąsiednich wsiach zaczęły dymić telewizory, a żarówki „dosłownie strzelały”. Kto był ostrożniejszy, wynosił sprzęt przed dom. Napięcie w sieci było zbyt wysokie. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78234)
@@ -407,14 +415,6 @@ Prądu bywało też za dużo. W niedzielę 30 maja 2004 roku w Uniechowie, Ci
 ### Cztery lampy
 
 W 2005 roku spierano się o światło. Na wybudowaniach w stronę Skowarnek stanęły cztery latarnie. Wszystkie na odcinku stu pięćdziesięciu metrów. „Miały być 4 lampy, ale koło poszczególnych gospodarstw”, mówił jeden z mieszkańców. Burmistrz odpowiadał, że lamp nie stawia się przy każdym samotnym domu. [66](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81764)
-
-### Szkoła z ostoją
-
-W 2001 roku szkole groziło zamknięcie. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67571) Dwa lata później uczyło się w niej stu dwóch uczniów, wielu dowożonych z Cierzni, Barkowa, Uniechówka i Skowarnek. Za szkołą rodzice pomogli posadzić drzewa i krzewy. Nazwali to miejsce ostoją przyrody. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74543)
-
-### Przyjaźń z Weinbach
-
-Około 1992 roku gmina Debrzno podpisała umowę o partnerstwie z niemiecką gminą Weinbach. Według gazety zaczęło się od mieszkańca tamtej gminy, który pochodził z Uniechowa i zaproponował Polakom współpracę. [63](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67440)
 
 ### „Nasz największy atut”
 
