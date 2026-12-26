@@ -589,7 +589,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | Rok | Osoby | Co policzono |
 |---|---|---|
 | 1821 | 286 | Wieś 268, majątek 18. [18](https://www.digitale-sammlungen.de/de/view/bsb10000946?page=170) |
-| przed 1867 | 689 | Wieś i majątek razem. W druku ich wiersze są najpewniej zamienione. Druk z 1868 roku. [26](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n217/mode/1up) |
+| 1864 | 689 | Wieś i majątek razem. W druku ich wiersze są najpewniej zamienione. Druk z 1868 roku. [26](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n217/mode/1up) |
 | 1867 | 746 | Wieś 653, majątek 93. [77](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1871 | 792 | 82 domy. Wieś 676, z leśniczówką Schönwerder, majątek 116. 540 ewangelików, 240 katolików, 12 Żydów. [77](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1885 | 722 | 81 domów. 440 ewangelików, 270 katolików, 12 Żydów. [32](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=174) |
