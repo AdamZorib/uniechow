@@ -450,7 +450,7 @@ W 2001 roku szkole groziło zamknięcie. [66](https://bibliotekacyfrowa.eu/dli
 
 ### Niedziela pod napięciem
 
-W niedzielę 30 maja 2004 roku w Uniechowie, Cierzniach i sąsiednich wsiach zaczęły dymić telewizory, a żarówki „dosłownie strzelały”. Kto był ostrożniejszy, wynosił sprzęt przed dom. Napięcie w sieci było zbyt wysokie. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78234)
+W niedzielę 30 maja 2004 roku w Uniechowie, Cierzniach i sąsiednich wsiach zaczęły dymić telewizory, a żarówki „dosłownie strzelały”. Kto był ostrożniejszy, wynosił sprzęt przed dom. Napięcie w sieci było zbyt wysokie. [69](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78234) Co się popsuło [w Cierzniach](https://adamzorib.github.io/cierznie/#prad), pisze tamtejsza kronika.
 
 ### Najpierw gospodarstwo, potem buda
 
