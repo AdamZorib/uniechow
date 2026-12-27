@@ -16,7 +16,7 @@ Najstarszy dokument wsi nie ma daty. Wydawca umieścił go około 1350 roku. Ko
 
 [Cały dokument z 1350 roku](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-27) · [Cały dokument z 1366 roku](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-87)
 
-Wieś była ogromna. Dostała 114 [włók](https://adamzorib.github.io/czarne/slownik.html#wloka), z czego dwadzieścia sołtys Henning, a cztery ksiądz. Chłopi mieli oddawać żyto, jęczmień, owies i kury, a do tego przepracować trzy dni przy sianie. Sołtys i ksiądz mogli łowić ryby także w stawie młyna w Strzeczonie. Młyn już więc tam stał. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 1 lutego 1366 roku komtur Henryk von Thaba odnowił przywilej. To pierwsza pewna data w dziejach Uniechowa. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Wieś była ogromna. Dostała 114 [włók](https://adamzorib.github.io/czarne/slownik.html#wloka), z czego dwadzieścia sołtys Henning, a cztery ksiądz. Chłopi mieli oddawać żyto, jęczmień, owies i kury, a do tego przepracować trzy dni przy sianie. Sołtys i ksiądz mogli łowić ryby także w stawie młyna w Strzeczonie, ale tylko w swoich granicach i na własny stół. Młyn już więc tam stał. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 1 lutego 1366 roku komtur Henryk von Thaba odnowił przywilej. To pierwsza pewna data w dziejach Uniechowa. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ![„Nie z własnej woli”](assets/przywilej1350.webp)
 
@@ -24,7 +24,7 @@ Tak komtur Ludolf Hake napisał o warunkach, które obiecał jego poprzednik. D
 
 ### Jezioro dla wszystkich
 
-W najstarszym przywileju jest też zdanie o jeziorze za wsią. Ma być wspólne dla wszystkich mieszkańców. Nikt nie może drugiemu przeszkadzać w łowieniu ryb. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Za to zboże trzeba było mleć w cudzym młynie, w Strzeczonie. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+W najstarszym przywileju jest też zdanie o jeziorze za wsią. Ma być wspólne dla wszystkich mieszkańców. Nikt nie może drugiemu przeszkadzać w łowieniu ryb. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Około 1400 roku zboże trzeba było mleć w cudzym młynie, w Strzeczonie. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ### Skarga Mertyna
 
