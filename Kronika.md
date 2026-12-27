@@ -14,6 +14,8 @@ Ludzie bywali tu na długo przed wsią. W ziemi znaleziono krzemienną siekierk
 
 Najstarszy dokument wsi nie ma daty. Wydawca umieścił go około 1350 roku. Komtur człuchowski Ludolf Hake wyjaśnił w nim, skąd wzięły się warunki. Nie ustalił ich „z własnej woli”. Obiecał je jego poprzednik, Jan z Barkowa, ale zmarł, zanim wystawił pismo. Co dokładnie obiecał, opowiedzieli zakonnicy i „inni zacni ludzie”. Hake zapisał wszystko tak, jak mu powtórzyli. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
+[Cały dokument z 1350 roku](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-27) · [Cały dokument z 1366 roku](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-87)
+
 Wieś była ogromna. Dostała 114 [włók](https://adamzorib.github.io/czarne/slownik.html#wloka), z czego dwadzieścia sołtys Henning, a cztery ksiądz. Chłopi mieli oddawać żyto, jęczmień, owies i kury, a do tego przepracować trzy dni przy sianie. Sołtys i ksiądz mogli łowić ryby także w stawie młyna w Strzeczonie. Młyn już więc tam stał. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 1 lutego 1366 roku komtur Henryk von Thaba odnowił przywilej. To pierwsza pewna data w dziejach Uniechowa. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ![„Nie z własnej woli”](assets/przywilej1350.webp)
@@ -26,13 +28,15 @@ W najstarszym przywileju jest też zdanie o jeziorze za wsią. Ma być wspóln
 
 ### Skarga Mertyna
 
-1 czerwca 1445 roku do wielkiego mistrza Konrada von Erlichshausena przyszedł w Człuchowie sołtys Mertyn. Skarżył się „ze smutkiem w sercu”. Jego dziadek Clauke oddał kiedyś zakonowi całą wieś Remmen, czterdzieści włók, a w zamian dostał dwanaście włók w Uniechowie. Ojciec Mertyna miał na to dokument, ale w czasie ostatnich wojen pismo spłonęło. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+1 czerwca 1445 roku do wielkiego mistrza Konrada von Erlichshausena przyszedł w Człuchowie Mertyn Scholtze. „Scholtze” znaczyło sołtys, ale mogło to już być nazwisko. Tak samo nazywał się jego ojciec. Mertyn skarżył się „ze smutkiem w sercu”. Jego dziadek Clauke oddał zakonowi całą wieś Remmen, czterdzieści włók, a w zamian dostał dwanaście włók w Uniechowie. Było to za wielkiego mistrza Michaela Küchmeistra, między 1414 a 1422 rokiem. Ojciec Mertyna, Heyneman, miał na to dokument, ale w czasie ostatnich wojen pismo spłonęło. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-182)
 
 Wielki mistrz uwierzył i wystawił nowe. Mertyn miał za to stawać na wojnę konno i w zbroi. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Nazwa Remmen przetrwała koło [Sierpowa](https://adamzorib.github.io/sierpowo/). Nosiła ją tam jeszcze w dziewiętnastym wieku leśniczówka. To najpewniej ślad tamtej wsi.
 
 ![Dwanaście włók Mertyna](assets/soltys1445.webp)
 
-Początek dokumentu wielkiego mistrza dla sołtysa, druk z 1921 roku. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+Początek dokumentu wielkiego mistrza dla Mertyna, druk z 1921 roku. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ## 1454–1772 · Trzy nazwiska na dzwonie
 
@@ -74,7 +78,7 @@ Dziesięć włók trzymali szlachcice: Karol i Aleksander Ciecholewscy oraz Pio
 
 Spór o dziesięć włók w opisie królewskich dóbr, druk z 1938 roku. [78](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
-Dawniej było tych włók dwanaście. Tyle samo miał w 1445 roku sołtys Mertyn, właśnie za służbę konno i w zbroi. To najpewniej ta sama ziemia. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Urzędnicy nie chcieli rozstrzygać. „Sprawę tę na sejm przyszły (…) odsyłamy”, zapisali. Co postanowił sejm, nie wiemy. [78](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+Dawniej było tych włók dwanaście. Tyle samo miał w 1445 roku Mertyn Scholtze, właśnie za służbę konno i w zbroi. To najpewniej ta sama ziemia. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Urzędnicy nie chcieli rozstrzygać. „Sprawę tę na sejm przyszły (…) odsyłamy”, zapisali. Co postanowił sejm, nie wiemy. [78](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
 ### Ryby na pański stół
 
@@ -490,7 +494,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1 II 1366** — Odnowienie przywileju. Pierwsza pewna data. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-**1 VI 1445** — Nowy dokument dla sołtysa Mertyna. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+**1 VI 1445** — Nowy dokument dla Mertyna Scholtzego. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 **1570** — Rejestr podatkowy: 70 włók i trzy karczmy. [8](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n241/mode/1up)
 
@@ -635,7 +639,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Jan z Barkowa** — komtur, zmarł przed spełnieniem obietnicy
 
-**Clauke, Heyneman i Mertyn** — dziadek, ojciec i syn, sołtys w 1445 roku
+**Clauke vom Remmen, Heyneman i Mertyn Scholtze** — dziadek, ojciec i syn w dokumencie z 1445 roku
 
 **Jacob Hoppe, Michael Mrowski** — szlachcice w 1570 roku
 
@@ -779,7 +783,7 @@ Majątek na skraju mapy. [51](http://maps.mapywig.org/m/German_maps/series/025K_
 
 Uniechów, bis 1945 Heinrichswalde, liegt an der alten Reichsstraße 1 zwischen Barkenfelde und Peterswalde. Die älteste Handfeste ist undatiert, der Herausgeber setzt sie um 1350 an. Der Komtur Ludolf Hake setzte die Bedingungen „nicht aus eigenem Willen“ fest, sondern so, wie sie sein verstorbener Vorgänger versprochen hatte. Der See sollte allen Einwohnern gemeinsam gehören. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-1445 bat der Schulze Mertyn um eine neue Urkunde, weil die alte im Krieg verbrannt war. 1636 wurden Schulze, Ratmann und Krüger auf der Glocke verewigt. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [11](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9)
+1445 bat Mertyn Scholtze um eine neue Urkunde, weil die alte im Krieg verbrannt war. 1636 wurden Schulze, Ratmann und Krüger auf der Glocke verewigt. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [11](https://polona.pl/preview/2a3282ce-7d0e-48de-b32a-7e9df342bfe9)
 
 1844 gründete der Orgelbauer Ernst Sauer, Vater von Wilhelm Sauer, auf dem Gut eine Maschinenfabrik. Im September 1912 wohnte der Kronprinz beim Besitzer Hahlweg. [21](https://www.digitale-sammlungen.de/de/view/bsb10694676?page=93) [23](https://de.wikipedia.org/wiki/Ernst_Sauer_(Orgelbauer)) [45](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_215_166713/page/n1/mode/1up)
 
@@ -801,7 +805,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 164: mieszkańcy Uniechowa i Strzeczony mają mleć w wiatraku w Strzeczonie; dokument bez daty. — Tekst rozpoznany maszynowo · XII 2026
 
 4. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 182](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
-   S. 193–194: wielki mistrz Konrad von Erlichshausen odnawia Mertynowi, sołtysowi z Uniechowa, dokument na 12 łanów, 1 VI 1445. — Odczyt ze skanu · XII 2026
+   S. 193–194: wielki mistrz Konrad von Erlichshausen odnawia Mertynowi Scholtzemu z Uniechowa dokument na 12 łanów, 1 VI 1445. — Odczyt ze skanu · XII 2026
 
 5. [A. Lissauer, Die prähistorischen Denkmäler der Provinz Westpreussen, 1887](https://www.digitale-sammlungen.de/de/view/bsb11470501?page=64) · DE  
    Krzemienna siekierka z Uniechowa. — Tekst rozpoznany maszynowo · XII 2026
@@ -1255,4 +1259,4 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty niemieckie i łacińskie omówiono po polsku. Daty gazet oznaczają dni publikacji. Artykuły z gazet i część druków niemieckich czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Walkę z 24 lutego 1945 roku opisujemy tylko za opracowaniami o stronie francuskiej. Najstarszy przywilej nie ma daty, dlatego nie podajemy roku założenia wsi. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty niemieckie i łacińskie omówiono po polsku. Daty gazet oznaczają dni publikacji. Artykuły z gazet i część druków niemieckich czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Walkę z 24 lutego 1945 roku opisujemy tylko za opracowaniami o stronie francuskiej. Najstarszy przywilej nie ma daty, dlatego nie podajemy roku założenia wsi. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).**Jak zacytować** · A. Birosz, Kronika Uniechowa, w: Ziemia Czarne, https://adamzorib.github.io/uniechow/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
